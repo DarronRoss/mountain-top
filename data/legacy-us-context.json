@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "origin": "Mountain_Top_V034.sqlite / checkpoint 40 index CSV",
-  "status": "provisional archival leads; four institutional context reviews, one primary statute transcription reviewed; no release promotion",
+  "status": "provisional archival leads; five institutional context reviews, one primary statute transcription reviewed; no release promotion",
   "records": [
     {
       "id": "nyc-1800-water",
@@ -64,11 +64,20 @@
       "chapter": 1800,
       "metric": "education",
       "context": "African Free School founded in 1787; institutional example, not citywide enrollment",
-      "url": "https://www.nyhistory.org/web/africanfreeschool/history/history.html",
+      "url": "https://findingaids.library.nyu.edu/nyhs/ms747_african_free_school/",
       "population": "local historical context; no representative household inference",
-      "status": "pending-source-review",
+      "status": "institutional-context-reviewed",
       "reviewDate": "2026-12-10",
-      "reviewNote": "Original URL inaccessible; replacement archival locator needed."
+      "reviewNote": "Finding aid confirms 1787 founding; surviving school collection dates 1817–1832, not direct evidence of enrollment in 1800. Original documents not inspected.",
+      "sourceType": "Archival finding aid; institutional historical note",
+      "locator": "MS 747, Historical Note; Scope and Contents; Use Restrictions",
+      "boundary": "Historic New York City; one institution serving Black children",
+      "license": "Publication of archival images requires rights review; paraphrase only",
+      "primaryLead": {
+        "url": "https://cdm16694.contentdm.oclc.org/digital/collection/p15052coll5/id/30572",
+        "locator": "Manumission Society minutes, January 25 1785–November 21 1797",
+        "status": "catalog located; manuscript not inspected"
+      }
     },
     {
       "id": "nyc-1800-work",
