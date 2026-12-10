@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "origin": "Mountain_Top_V034.sqlite / checkpoint 40 index CSV",
-  "status": "provisional archival leads; three institutional context reviews, one primary statute transcription reviewed; no release promotion",
+  "status": "provisional archival leads; four institutional context reviews, one primary statute transcription reviewed; no release promotion",
   "records": [
     {
       "id": "nyc-1800-water",
@@ -78,7 +78,13 @@
       "context": "Furniture apprenticeships documented in 1792–1794 and 1802; typical wages unknown",
       "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Duncan_Phyfe_Master_Cabinetmaker_in_New_York.pdf#page=57",
       "population": "local historical context; no representative household inference",
-      "status": "pending-source-review"
+      "status": "institutional-context-reviewed",
+      "reviewDate": "2026-12-10",
+      "sourceType": "Metropolitan Museum exhibition catalogue, scholarly retrospective citing original contracts",
+      "locator": "PDF page 57, notes 115–116; William Brown Jr. indenture dated July 28, 1802",
+      "boundary": "historic New York City; furniture trade only",
+      "license": "catalogue reproduction rights not verified; paraphrase only",
+      "reviewNote": "Catalogue documents six boys entering furniture apprenticeships in 1792–1794 and identifies a specific 1802 contract with Duncan Phyfe. Original contracts not inspected; 1802 is nearby-year context, not an observation in 1800. No wage or prevalence inference."
     },
     {
       "id": "nyc-1800-housing",
