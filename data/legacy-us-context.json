@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "origin": "Mountain_Top_V034.sqlite / checkpoint 40 index CSV",
-  "status": "provisional archival leads; three institutional context reviews, no primary-source or release promotion",
+  "status": "provisional archival leads; three institutional context reviews, one primary statute transcription reviewed; no release promotion",
   "records": [
     {
       "id": "nyc-1800-water",
@@ -26,12 +26,22 @@
       "context": "New York State enacted gradual emancipation in 1799; slavery persisted. NPS documents an Eastchester example, not a representative NYC household.",
       "url": "https://www.nps.gov/articles/000/a-long-road-to-freedom-nathaniel-hannah-franklin-and-the-american-revolution.htm",
       "population": "local historical context; no representative household inference",
-      "status": "institutional-context-reviewed",
+      "status": "primary-text-reviewed-provisional",
       "reviewDate": "2026-12-10",
       "sourceType": "NPS retrospective citing historical records, not original statute",
       "locator": "paragraphs on 1799 and 1817 emancipation laws",
       "boundary": "New York State law; Eastchester example outside contemporary NYC",
-      "license": "not independently verified; paraphrase only"
+      "license": "not independently verified; paraphrase only",
+      "primarySource": {
+        "title": "An Act for the Gradual Abolition of Slavery",
+        "date": "1799-03-29",
+        "locator": "NYSA 13036-78, Laws of 1799, chapter 62, opening clause",
+        "url": "https://www.nysarchivestrust.org/education/consider-source/browse-primary-source-documents/slavery/act-gradual-abolition-slavery-1799",
+        "transcription": "https://teachinglegalhistory.unl.edu/s/oer/item/1397",
+        "finding": "Children born to enslaved mothers after July 4, 1799 were legally free at birth but owed compulsory service until age 28 for males and 25 for females. The law did not immediately abolish slavery.",
+        "scope": "New York State; statutory terms, not observed household outcomes",
+        "review": "Archive catalog and full transcription checked 2026-12-10; manuscript image and reproduction rights not inspected; paraphrase only"
+      }
     },
     {
       "id": "nyc-1850-water",
