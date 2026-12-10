@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "origin": "Mountain_Top_V034.sqlite / checkpoint 40 index CSV",
-  "status": "provisional archival leads; five institutional context reviews, one primary statute transcription reviewed; no release promotion",
+  "status": "provisional archival leads; six contextual source reviews, one primary statute transcription reviewed; no release promotion",
   "records": [
     {
       "id": "nyc-1800-water",
@@ -100,10 +100,17 @@
       "geography": "New York City",
       "chapter": 1800,
       "metric": "housing",
-      "context": "Shared tenant dwellings and early nineteenth-century boardinghouses; typical rent unknown",
+      "context": "Shared dwellings and boarding arrangements are documented for early nineteenth-century Manhattan; no exact 1800 prevalence or typical rent established.",
       "url": "https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/2560/files/2015/12/Blackmar-Manhattan-For-Rent.pdf#page=12",
       "population": "local historical context; no representative household inference",
-      "status": "pending-source-review"
+      "status": "institutional-context-reviewed",
+      "reviewDate": "2026-12-10",
+      "sourceType": "Scholarly historical monograph, not primary household records",
+      "locator": "Elizabeth Blackmar, Manhattan for Rent, 1785–1850 (1989), printed pp. 120–121, 128–129, 134–135",
+      "boundary": "Historic Manhattan; chapter covers 1800–1840, not a single-year observation",
+      "license": "Book reproduction rights unverified; paraphrase only",
+      "reviewNote": "Shared artisan/professional dwellings and boarding arrangements described; diary example cited on pp. 134–135 but original diary not inspected. No representative household inference.",
+      "catalog": "https://www.si.edu/object/manhattan-rent-1785-1850-elizabeth-blackmar%3Asiris_sil_390886"
     }
   ]
 }
