@@ -1,0 +1,28 @@
+# Mountain Top — execution control
+Updated 2026-12-10 Eastern · sponsor direction: American-first, simple UI, fact cards with evidence flyouts, continue sequentially · $0 external spend.
+
+## Authoritative build
+- Public application: https://darronross.github.io/mountain-top/carousel.html
+- Source: `carousel.html` on the default branch.
+- Canonical numeric evidence: `data/evidence.js` (56 source-checked observations at initialization). Each numeric observation identifies geography, year, population, group, metric, unit, source and locator. Expand this schema to include boundary/version, review and license details; do not represent the initial registry as full charter compliance.
+- Existing `index.html`, `experience.html` and separate offline V0.33/V0.34 artifacts are preserved as archives/research inputs. Do not create a competing application. Recover relevant SQLite and tests if accessible and reconcile their records into the canonical registry; do not overwrite valid records with provisional numbers.
+- Scope: 1400–2025 in 25-year steps, 2026 epilogue. American default; optional two-country comparison. The old charter's 1475 start and scheduled offline start are superseded for the public pilot. Use existing lightweight HTML/JS until the UX is accepted; avoid framework migration as an end in itself.
+
+## Ordered workstream gates
+| ID | Gate | Current status | Next action / exit evidence |
+|---|---|---|---|
+| P0.1 | One authoritative build | Canonical target selected | All new work uses carousel.html; link archives, recover prior assets without destructive changes |
+| P0.2 | One authoritative evidence model | Initial registry created and consumed by app | Move legacy historical records into reviewed manifests; reconcile SQLite/workbook/CSV, validation and source coverage |
+| P1.1 | American visual pilot | Pending | Choose one documented US household or explicitly labeled context scene, confirm date/location/class scope and asset rights; no invented faces or attire |
+| P1.2 | Headline cards | Partial | BLS group comparison and OECD wages source-checked; complete pilot wages, housing, daily life, leadership, health, education, technology, rights with dated evidence; hide missing values without pretending complete |
+| P1.3 | Complete click path | Code tests passed; device QA pending | Test year, class, fact, more, optional compare, back/close, keyboard, images, reduced motion; 375/390px mobile, desktop and 1920px TV viewport; actual browser screenshots and runtime logs |
+| P1.4 | Family-ready pilot | Not accepted | Verify deployment of exact commit, inspect real page, document gaps and seek user acceptance |
+| P2 | Historical replication | Deferred pending pilot | Repeat validated pattern across dates with accurate era-specific evidence, family representation, progress and regressions |
+| P3 | Global and state opportunity | Deferred pending pilot | Matched global distribution data, 25 origins with provenance, all 50 states × 6 households × 10 assistance categories, realistic access and mobility; no invented ranks |
+
+## Reproducible validation
+- Source BLS 2025 CE release (October 29, 2026), tables 1 and 3; OECD Pensions at a Glance 2025 table 7.5. 20 US consumer-unit observations and 36 wage observations. National wage measures are not class-specific; income means include transfers and other income.
+- Initial canonical update `aef0bc31ea43e95949671c23c01464094c4879d0`: mock-DOM execution succeeded for all 27 dates, US default, income group selection, no class wage substitution, source drawer, optional country comparison. Not actual browser QA.
+- Latest scheduled checkpoint 41 reports ten provisional international income values audited for limitations, 0/16,080 fully validated research queue entries, pilot 13/36 measures. Preserve these distinctions; no unsupported percent complete.
+- Every hourly cycle: fetch current default branch and this log, advance the first unfinished feasible gate, commit source/test/evidence changes (SHA-aware), confirm deployment status when possible, append timestamped log with exact artifacts, tests and blockers; do not fabricate progress or duplicate builds. Continue until verified pilot then subsequent gates, unless user pauses or material cost/approval is needed.
+- Original demo targets missed. No new date commitment; release is evidence-gated.
