@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "origin": "Mountain_Top_V034.sqlite / checkpoint 40 index CSV",
+  "status": "provisional archival leads; not release evidence; no fresh source verification",
+  "records": [
+    {
+      "id": "nyc-1800-water",
+      "geography": "New York City",
+      "chapter": 1800,
+      "metric": "water",
+      "context": "Limited and contaminated water; household access unknown",
+      "url": "https://www.nyc.gov/site/dep/water/history-of-new-york-citys-drinking-water.page",
+      "population": "local historical context; no representative household inference",
+      "status": "pending-source-review"
+    },
+    {
+      "id": "nyc-1800-rights",
+      "geography": "New York City",
+      "chapter": 1800,
+      "metric": "rights",
+      "context": "1799 gradual emancipation law; slavery persisted",
+      "url": "https://www.nps.gov/articles/000/a-long-road-to-freedom-nathaniel-hannah-franklin-and-the-american-revolution.htm",
+      "population": "local historical context; no representative household inference",
+      "status": "pending-source-review"
+    },
+    {
+      "id": "nyc-1850-water",
+      "geography": "New York City",
+      "chapter": 1850,
+      "metric": "water",
+      "context": "1842 Croton water milestone; household connections unknown",
+      "url": "https://www.nyc.gov/site/dep/water/history-of-new-york-citys-drinking-water.page",
+      "population": "local historical context; no representative household inference",
+      "status": "pending-source-review"
+    },
+    {
+      "id": "nyc-1800-education",
+      "geography": "New York City",
+      "chapter": 1800,
+      "metric": "education",
+      "context": "African Free School founded in 1787; institutional example, not citywide enrollment",
+      "url": "https://www.nyhistory.org/web/africanfreeschool/history/history.html",
+      "population": "local historical context; no representative household inference",
+      "status": "pending-source-review"
+    },
+    {
+      "id": "nyc-1800-work",
+      "geography": "New York City",
+      "chapter": 1800,
+      "metric": "work",
+      "context": "Furniture apprenticeships documented in 1792–1794 and 1802; typical wages unknown",
+      "url": "https://resources.metmuseum.org/resources/metpublications/pdf/Duncan_Phyfe_Master_Cabinetmaker_in_New_York.pdf#page=57",
+      "population": "local historical context; no representative household inference",
+      "status": "pending-source-review"
+    },
+    {
+      "id": "nyc-1800-housing",
+      "geography": "New York City",
+      "chapter": 1800,
+      "metric": "housing",
+      "context": "Shared tenant dwellings and early nineteenth-century boardinghouses; typical rent unknown",
+      "url": "https://s3.amazonaws.com/files.commons.gc.cuny.edu/wp-content/blogs.dir/2560/files/2015/12/Blackmar-Manhattan-For-Rent.pdf#page=12",
+      "population": "local historical context; no representative household inference",
+      "status": "pending-source-review"
+    }
+  ]
+}
