@@ -1,8 +1,10 @@
 # Mountain Top — Academic evidence charter
-Version 1.0 | 2026-12-08 | $0 spending authorization
+Version 1.1 | 2026-12-11 | $0 spending authorization
+
+Revision 1.1: reconciles timeline and American-first default with the sponsor-approved execution control; supersedes the original 1475 start without changing evidence requirements.
 
 ## Scope
-1475–2025 inclusive at 25-year intervals (23 stops), plus a separately labelled present-day update. Both perspectives select any supported geography independently; drag/drop and accessible keyboard/touch selectors. Synchronize year, population definition, and units. Prioritize 25 empirically selected US migration-origin geographies, historical colonization and founding-era contexts, and all 50 states. The ranked 25 list is pending data extraction. Modern borders must not be projected backward without explicit historical-geography labels. Indigenous polities and forced migration require distinct coverage. Family scenes are illustrative composites, never identified as actual households unless documented.
+1400–2025 inclusive at 25-year intervals (26 historical stops), plus a separately labelled 2026 epilogue (27 positions total). American view is the default; global comparison is optional. When comparison is enabled, both perspectives select any supported geography independently; drag/drop and accessible keyboard/touch selectors. Synchronize year, population definition, and units. Prioritize 25 empirically selected US migration-origin geographies, historical colonization and founding-era contexts, and all 50 states. The ranked 25 list is pending data extraction. Modern borders must not be projected backward without explicit historical-geography labels. Indigenous polities and forced migration require distinct coverage. Family scenes are illustrative composites, never identified as actual households unless documented.
 
 ## Source hierarchy
 1. Primary statistical series, original censuses, vital registers, laws, treaties, archives and survey microdata.
