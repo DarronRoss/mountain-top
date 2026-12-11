@@ -1,0 +1,16 @@
+{
+  "city":"London","year":1475,"status":"pilot-draft-not-validated",
+  "visual":{"asset":"London 1475 generated concept artwork","classification":"illustrative reconstruction","warning":"All numerical prices, wages, rents, household sizes and exact map features in concept art are unverified and must not be presented as historical facts."},
+  "context":[
+    {"claim":"Edward IV reigned in England in 1475","confidence":"high","source_target":"The National Archives / Oxford Dictionary of National Biography"},
+    {"claim":"London's civic institutions included mayor, aldermen and craft associations","confidence":"high","source_target":"British History Online / City of London archives"},
+    {"claim":"Thames commerce and London Bridge shaped the city economy","confidence":"high","source_target":"London Museum / British History Online"}
+  ],
+  "profiles":[
+    {"id":"laborer","label":"Precarious labor household","work":"casual labor, service, transport or building","assets":"labor capacity, contacts","risks":"interrupted work, sickness, high food costs","mobility":"stable service, skill acquisition, apprenticeship where accessible","numbers":null},
+    {"id":"artisan","label":"Skilled craft household","work":"craft production and sale","assets":"skills, tools, workshop relationships","risks":"demand changes, material costs, restricted market access","mobility":"master status, workshop ownership, apprentices","numbers":null},
+    {"id":"merchant","label":"Prosperous merchant household","work":"trade and credit","assets":"capital, inventories, networks","risks":"credit default, trade disruption, political instability","mobility":"commercial expansion, property, civic connections","numbers":null}
+  ],
+  "data_requirements":["population with date and boundary","wages with occupation and unit","grain and bread prices with unit","housing arrangements from inventories or archaeology","guild access and restrictions","mortality with uncertainty","schooling and literacy evidence","civic rights and obligations"],
+  "acceptance":{"historical_source_validation":"pending","quantitative_data_validation":"pending","artwork_integrated_in_app":"pending","responsive_browser_tests":"pending","publication_approval":"hold"}
+}
