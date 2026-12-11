@@ -16,6 +16,12 @@ window.MT_EVIDENCE = {
       "table": "7.5",
       "coverage": "Gross average adult worker earnings; country coverage varies",
       "limitations": "Not household disposable income; some country definitions differ; non-OECD figures sourced from ILO."
+    },
+    "censusCities": {
+      "title": "U.S. Census Bureau, Second Cities: Keeping Pace with a Booming New York",
+      "url": "https://www.census.gov/dataviz/visualizations/036/508.php",
+      "coverage": "City population as reported at each decennial census",
+      "limitations": "New York boundaries changed, especially the 1898 consolidation; not a constant-boundary series."
     }
   },
   "observations": [
@@ -850,6 +856,57 @@ window.MT_EVIDENCE = {
       "source": "oecd",
       "locator": "Table 7.5",
       "status": "source-checked"
+    },
+    {
+      "id": "NYC-1800-city_population",
+      "geography": "New York City",
+      "year": 1800,
+      "population": "Census-enumerated city residents",
+      "group": "all",
+      "statistic": "count",
+      "metric": "city_population",
+      "value": 60515,
+      "unit": "persons",
+      "source": "censusCities",
+      "locator": "New York City row, corresponding census year",
+      "boundary": "Historic city, Manhattan-centered",
+      "reviewDate": "2026-12-10",
+      "status": "source-checked",
+      "limitations": "Not a household or class-specific measure; changing boundaries preclude simple like-for-like growth comparison."
+    },
+    {
+      "id": "NYC-1850-city_population",
+      "geography": "New York City",
+      "year": 1850,
+      "population": "Census-enumerated city residents",
+      "group": "all",
+      "statistic": "count",
+      "metric": "city_population",
+      "value": 515547,
+      "unit": "persons",
+      "source": "censusCities",
+      "locator": "New York City row, corresponding census year",
+      "boundary": "Historic city, before 1898 consolidation",
+      "reviewDate": "2026-12-10",
+      "status": "source-checked",
+      "limitations": "Not a household or class-specific measure; changing boundaries preclude simple like-for-like growth comparison."
+    },
+    {
+      "id": "NYC-1900-city_population",
+      "geography": "New York City",
+      "year": 1900,
+      "population": "Census-enumerated city residents",
+      "group": "all",
+      "statistic": "count",
+      "metric": "city_population",
+      "value": 3437202,
+      "unit": "persons",
+      "source": "censusCities",
+      "locator": "New York City row, corresponding census year",
+      "boundary": "Consolidated five-borough city",
+      "reviewDate": "2026-12-10",
+      "status": "source-checked",
+      "limitations": "Not a household or class-specific measure; changing boundaries preclude simple like-for-like growth comparison."
     }
   ]
 };
