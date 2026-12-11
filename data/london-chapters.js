@@ -91,9 +91,24 @@ window.MT_LONDON = {
             "id": "G01-1475-lower-scene",
             "type": "proposed source-based composite",
             "status": "not created",
-            "evidenceForObjects": [],
+            "evidenceForObjects": [
+              {
+                "id": "A11532",
+                "label": "Ceramic cooking vessel",
+                "date": "Mid-to-late fifteenth century",
+                "source": "https://www.londonmuseum.org.uk/collections/v/object-39304/jar-cooking-pot/",
+                "limitations": "Catalog evidence for object type; ownership, affordability and household placement unknown. Photograph reuse not authorized."
+              }
+            ],
             "review": "pending",
             "license": null
+          },
+          "stage": {
+            "left": "Worker returns",
+            "center": "Family tends ceramic cooking vessel A11532",
+            "right": "Another family member prepares to serve",
+            "narration": "A day's pay tells us something about work, but not how much this family could afford to eat.",
+            "status": "Illustrative actions; catalog references previously reviewed, independent visual review pending."
           }
         },
         {
@@ -126,9 +141,31 @@ window.MT_LONDON = {
             "id": "G01-1475-middle-scene",
             "type": "proposed source-based composite",
             "status": "not created",
-            "evidenceForObjects": [],
+            "evidenceForObjects": [
+              {
+                "id": "A11532",
+                "label": "Ceramic cooking vessel",
+                "date": "Mid-to-late fifteenth century",
+                "source": "https://www.londonmuseum.org.uk/collections/v/object-39304/jar-cooking-pot/",
+                "limitations": "Catalog evidence for object type; ownership, affordability and household placement unknown. Photograph reuse not authorized."
+              },
+              {
+                "id": "A16801",
+                "label": "Copper-alloy jug",
+                "date": "Fifteenth century",
+                "source": "https://www.londonmuseum.org.uk/collections/v/object-35543/jug/",
+                "limitations": "Catalog evidence for object type; ownership, affordability and household placement unknown. Photograph reuse not authorized."
+              }
+            ],
             "review": "pending",
             "license": null
+          },
+          "stage": {
+            "left": "Craft worker pauses work",
+            "center": "Family gathers around ceramic vessel A11532",
+            "right": "Household member pours from jug A16801",
+            "narration": "Skilled construction work earned more in the surviving wage series; a craft household's actual income remains unknown.",
+            "status": "Illustrative actions; catalog references previously reviewed, independent visual review pending."
           }
         },
         {
@@ -161,9 +198,31 @@ window.MT_LONDON = {
             "id": "G01-1475-upper-scene",
             "type": "proposed source-based composite",
             "status": "not created",
-            "evidenceForObjects": [],
+            "evidenceForObjects": [
+              {
+                "id": "A11532",
+                "label": "Ceramic cooking vessel",
+                "date": "Mid-to-late fifteenth century",
+                "source": "https://www.londonmuseum.org.uk/collections/v/object-39304/jar-cooking-pot/",
+                "limitations": "Catalog evidence for object type; ownership, affordability and household placement unknown. Photograph reuse not authorized."
+              },
+              {
+                "id": "A16801",
+                "label": "Copper-alloy jug",
+                "date": "Fifteenth century",
+                "source": "https://www.londonmuseum.org.uk/collections/v/object-35543/jug/",
+                "limitations": "Catalog evidence for object type; ownership, affordability and household placement unknown. Photograph reuse not authorized."
+              }
+            ],
             "review": "pending",
             "license": null
+          },
+          "stage": {
+            "left": "Merchant returns from business",
+            "center": "Family member pours from jug A16801",
+            "right": "Another tends ceramic vessel A11532",
+            "narration": "Trade could bring resources, but these objects alone cannot establish a merchant family's wealth.",
+            "status": "Illustrative actions; catalog references previously reviewed, independent visual review pending."
           }
         }
       ],
@@ -179,7 +238,16 @@ window.MT_LONDON = {
         "scene": "Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait.",
         "assetStatus": "archival context only; family artwork pending",
         "sceneId": "G01-1475-context",
-        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions.",
+        "contextObjects": [
+          {
+            "id": "5828",
+            "label": "Earlier ceramic cooking vessel",
+            "date": "Late fourteenth to mid-fifteenth century",
+            "source": "https://www.londonmuseum.org.uk/collections/v/object-34715/jar-cooking-pot/",
+            "limitations": "Earlier local context only; not an exact 1475 observation."
+          }
+        ]
       },
       "ux": {
         "question": "How did access to a trade affect opportunity?",
