@@ -22,6 +22,12 @@ window.MT_EVIDENCE = {
       "url": "https://www.census.gov/dataviz/visualizations/036/508.php",
       "coverage": "City population as reported at each decennial census",
       "limitations": "New York boundaries changed, especially the 1898 consolidation; not a constant-boundary series."
+    },
+    "rappaport1989": {
+      "title": "Steve Rappaport, Worlds within Worlds (1989), Appendix 3, pp. 401–407",
+      "url": "https://doi.org/10.1017/CBO9780511522772.013",
+      "coverage": "London skilled and semi-skilled construction wage series, 1457–1471 base period",
+      "limitations": "Period means; not a 1475 observation, percentile, household income or real wage. Original accounts not independently inspected."
     }
   },
   "observations": [
@@ -907,6 +913,42 @@ window.MT_EVIDENCE = {
       "reviewDate": "2026-12-10",
       "status": "source-checked",
       "limitations": "Not a household or class-specific measure; changing boundaries preclude simple like-for-like growth comparison."
+    },
+    {
+      "id": "LON-1457-1471-skilled-nominal_daily_wage",
+      "geography": "London",
+      "year": 1471,
+      "periodStart": 1457,
+      "periodEnd": 1471,
+      "population": "London construction wage records",
+      "group": "skilled",
+      "statistic": "period mean",
+      "metric": "nominal_daily_wage",
+      "value": 8,
+      "unit": "historical pence/day",
+      "source": "rappaport1989",
+      "locator": "Appendix 3 summary; base period 1457–71",
+      "status": "source-checked",
+      "reviewDate": "2026-12-11",
+      "limitations": "Period means; not a 1475 observation, percentile, household income or real wage. Original accounts not independently inspected."
+    },
+    {
+      "id": "LON-1457-1471-semi-skilled-nominal_daily_wage",
+      "geography": "London",
+      "year": 1471,
+      "periodStart": 1457,
+      "periodEnd": 1471,
+      "population": "London construction wage records",
+      "group": "semi-skilled",
+      "statistic": "period mean",
+      "metric": "nominal_daily_wage",
+      "value": 5,
+      "unit": "historical pence/day",
+      "source": "rappaport1989",
+      "locator": "Appendix 3 summary; base period 1457–71",
+      "status": "source-checked",
+      "reviewDate": "2026-12-11",
+      "limitations": "Period means; not a 1475 observation, percentile, household income or real wage. Original accounts not independently inspected."
     }
   ]
 };
