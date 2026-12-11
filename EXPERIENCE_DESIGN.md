@@ -39,3 +39,38 @@ Suggested visual identity: ink charcoal #101B24, warm archival ivory #F3EDDF, mu
 4. Actual browser testing on desktop, iPhone portrait/landscape, TV-size viewport, keyboard, reduced motion and offline/low bandwidth fallbacks. No overflow or broken images.
 5. Measure coverage of 650 city-date positions and 1,950 class-specific positions separately from configuration; no percentage-complete claims based on scaffolding.
 6. Preserve the existing live v0.14 site and data. Build the new pilot independently, test it, then publish only after review. $0 external spending.
+
+## Sponsor-approved experience North Star — Carousel of Progress (2026-12-11)
+
+This is the governing creative reference for every Mountain Top city and all subsequent state experiences. The sponsor's supplied description of Walt Disney's Carousel of Progress (1994-era version) is the inspiration for staged, lived history. It is a design reference, not an independently verified attraction operating history. Do not reproduce Disney characters, dialogue, songs, branding, scenic artwork, or specific gags.
+
+Reference links supplied by the sponsor:
+- Official attraction: https://disneyworld.disney.go.com/attractions/magic-kingdom/walt-disney-carousel-of-progress/
+- Show recording: https://www.youtube.com/watch?v=Cy0KxZJJXDI
+- Historical script reference: https://www.disneyparkscripts.com/carousel-of-progress-magic-kingdom-1994-version/
+
+### Translate the theatrical method, not the proprietary show
+
+The sponsor describes six fixed bays: a load/prologue, four historical acts (turn of the twentieth century, 1920s, 1940s, and contemporary setting), and unload/epilogue; a synchronized audience ring advances 60 degrees between bays. Domestic routines, period technology, changing household environments and family interactions explain change through ordinary life. The source description distinguishes central action, side scenes and a final shared household stage. Mountain Top adopts that storytelling grammar, with its own original visual language and narration.
+
+Mountain Top retains 23 historical stops per Wave 1 city (1475–2025 every 25 years), plus a separately labeled 2026 epilogue where applicable. A prologue explains the historic geography and people before the first stop; an epilogue reflects on evidence and opportunity. Neither is a substitute for a dated chapter. The six-bay reference does not reduce the 23-stop timeline or require a literal six-bay implementation.
+
+### One click = one lived moment
+
+- Shared date, independently chosen cities and household resource scenarios; both stages advance together exactly one 25-year stop. Show actual source dates where they differ from the chapter.
+- Keep camera, room scale, visual style and placement of interactive information consistent across dates and cities. Use restrained original transitions, with reduced-motion and manual navigation. No mandatory music, autoplay or fixed waiting period.
+- Center stage: ordinary family life, home and livelihood. Left zone: domestic work, food, water, health and care. Right zone: education, paid work, transport, community and institutions. These are adaptable storytelling zones, not a required architectural layout or gender assignment.
+- Each chapter must document what stayed the same, what changed since the preceding checkpoint, who could access the change, and who could not. Include invention versus adoption, availability versus affordability, and law versus lived access.
+- Highlight relevant period objects (lighting, water, heating, food storage, tools, transport, schooling, communication) only when their date, location and access are supported. Objects open their own evidence cards.
+- Write original short narration and interactions grounded in actual evidence; avoid copying the attraction's jokes, holidays or dialogue. Select culturally meaningful ordinary routines or events when documented. No fabricated quotes, voices of named historical people, or invented family biographies presented as fact.
+- Three resource lenses must change the scene and relevant data where evidence permits. Historical occupational archetypes are not measured percentiles. Do not equate expensive props with wealth or cleanliness with health.
+- Include displacement, disease, scarcity, coerced labor, discrimination and reversals of progress where supported. Do not romanticize or demean Indigenous peoples or other communities. Before colonization, depict documented Indigenous societies using tribal, archaeological and museum evidence, not European domestic templates imposed on them.
+- Preserve evidence-first comparison: prominent real wages, resources, essential costs, time, health, education, rights and realistic opportunity. A technology's presence does not prove universal ownership. Do not imply all societies follow one path or that progress is inevitable.
+
+### Required per-checkpoint production record
+
+Stable city/date/profile IDs; historic polity and boundary; dated context; original narration outline; scene and camera direction; three household resource scenarios; center/left/right action; period object list with source locators and adoption limitations; before/after changes; hardship and access constraints; quantitative evidence IDs and nulls; hotspot-to-card mapping; comparison question; asset type/creator/license; review status and browser test results. Where evidence is absent, keep the scene or object specification pending rather than silently inventing details. A chapter outline is not a completed illustration.
+
+### Acceptance and sequence
+
+London is the reference implementation. Preserve its 23 chapter IDs and 69 scenario IDs. Apply this North Star to the existing London runbook and canonical carousel before advancing to Plymouth/Boston, then Jamestown/Williamsburg, Amsterdam and Paris. Continue the locked 25-city order and separate 50-state experience. A chapter is not released until content, data, visual accuracy, synchronized interactions, accessibility and actual-device testing satisfy the existing gates. No extra external spending. This design direction supersedes any competing creative interpretation; existing evidence and geographic scope rules remain in force.
