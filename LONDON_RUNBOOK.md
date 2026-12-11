@@ -4,6 +4,10 @@ Version 1.1 · 2026-12-11 · locked production sequence and chapter IDs. Content
 Canonical application: https://darronross.github.io/mountain-top/carousel.html?wave=1
 Machine-readable chapter model: [data/london-chapters.js](data/london-chapters.js). Numeric registry: [data/evidence.js](data/evidence.js). Execution history: [EXECUTION.md](EXECUTION.md).
 
+## Governing creative reference — Carousel of Progress
+
+Sponsor direction, December 11, 2026: apply the staged family-life storytelling method documented in [EXPERIENCE_DESIGN.md — Sponsor-approved experience North Star](EXPERIENCE_DESIGN.md#sponsor-approved-experience-north-star--carousel-of-progress-2026-12-11) to every London checkpoint and subsequent city. Retain the 23 dates and 69 scene IDs. Each chapter requires original center/left/right scene actions, a documented period-object manifest, change from prior date, adoption and affordability limits, original short narration, linked evidence hotspots and synchronized side-by-side navigation. This adds a creative acceptance requirement; existing chapter directions are drafts and have not yet been expanded to complete scene scripts or illustrations. Do not copy Disney's characters, dialogue, music or scenic designs. Do not replace the established data model or historical accuracy rules.
+
 ## Locked design and production rules
 G01 London first; then G02 Plymouth/Boston, G03 Jamestown/Williamsburg, G04 Amsterdam, G05 Paris
 1475–2025 in 25-year steps; 2026 epilogue remains outside locked London chapters
