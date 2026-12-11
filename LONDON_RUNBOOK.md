@@ -71,6 +71,18 @@ earned_income, cash_transfers, tax_tribute, net_resources, housing, food, utilit
 - middle: Craft shop household. Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Craft shop household. Asset G01-1475-middle-scene: not created.
 - upper: Merchant household. Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Merchant household. Asset G01-1475-upper-scene: not created.
 
+**1475 staged household production brief — revision 2026-12-11 (provisional, not release art)**
+
+Object manifest (prior catalog review, not fresh image inspection): London Museum [A11532 cooking pot](https://www.londonmuseum.org.uk/collections/v/object-39304/jar-cooking-pot/), mid-to-late fifteenth century; [A16801 copper-alloy jug](https://www.londonmuseum.org.uk/collections/v/object-35543/jug/), fifteenth century; [5828 cooking pot](https://www.londonmuseum.org.uk/collections/v/object-34715/jar-cooking-pot/), late fourteenth to mid-fifteenth century, earlier local context. These establish object types, not ownership by class. No museum photograph reuse authorized.
+
+| Scenario ID | Left / center / right stage actions (illustrative) | Original narration |
+|---|---|---|
+| G01-1475-lower | Worker returns / family tends ceramic cooking vessel A11532 / another family member prepares to serve | A day's pay tells us something about work, but not how much this family could afford to eat. |
+| G01-1475-middle | Craft worker pauses work / family gathers around ceramic vessel A11532 / household member pours from jug A16801 | Skilled construction work earned more in the surviving wage series; a craft household's actual income remains unknown. |
+| G01-1475-upper | Merchant returns from business / family member pours from jug A16801 / another tends ceramic vessel A11532 | Trade could bring resources, but these objects alone cannot establish a merchant family's wealth. |
+
+Use identical camera and object scale. Actions, family membership, placement and coexistence are hypothetical; do not add undocumented tools, food contents, servants or furnishings as factual claims. No previous Wave 1 date exists; change-from-prior is not applicable. Adoption rates and affordability unknown. Hotspots: vessel and jug link directly to catalog records; wage card links to existing 1457–1471 occupational benchmarks, not household earnings. All three scenes require independent object-shape, setting and rights review before artwork acceptance. No matched price basket or 1475 real wage available.
+
 **Experience:** How did access to a trade affect opportunity? Show source-linked headline cards, chapter details, the selected household scenario and missing-data labels.
 **Gate:** Content draft; data partial or missing; visual pending; browser pending; acceptance pending.
 
