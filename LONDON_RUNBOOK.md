@@ -430,3 +430,6 @@ earned_income, cash_transfers, tax_tribute, net_resources, housing, food, utilit
 All 23 chapter titles and summaries, 69 scenarios, 23 city-context lenses and evidence links are connected to carousel.html. Mock-DOM checks passed 92 chapter/lens combinations, 92 chapter drawers, evidence ID resolution, prior London nominal wages, American landing and Plymouth route. This does not establish actual device QA, deployment, visual authenticity, or academic release readiness.
 
 Next: source-backed individual household evidence and consistent, reviewed illustrations; actual browser QA. Do not mark London released or advance city production before its acceptance gates.
+
+## Visual reference clarification (2026-12-11)
+The Carousel of Progress reference applies primarily to the illustrations and lived-in scenic composition. Prioritize original, historically grounded family tableaux over literal theater rotation or show scripts. Retain all 23 chapter and 69 scenario IDs, fixed visual language and evidence constraints. See EXPERIENCE_DESIGN.md for the governing image standard. Artwork creation and review remain pending.
