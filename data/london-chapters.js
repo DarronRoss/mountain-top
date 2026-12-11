@@ -66,7 +66,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Manual worker",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait.",
+          "sceneDirection": "Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Manual worker.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -86,6 +86,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1475-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -93,7 +101,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Craft shop household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait.",
+          "sceneDirection": "Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Craft shop household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -113,6 +121,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1475-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -120,7 +136,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Merchant household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait.",
+          "sceneDirection": "Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Merchant household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -140,6 +156,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1475-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -153,7 +177,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait.",
-        "assetStatus": "archival context only; family artwork pending"
+        "assetStatus": "archival context only; family artwork pending",
+        "sceneId": "G01-1475-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "How did access to a trade affect opportunity?",
@@ -176,6 +202,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "England",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -194,7 +225,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Porter household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Printing workshop, wood type furniture, hand press, paper and street frontage.",
+          "sceneDirection": "Printing workshop, wood type furniture, hand press, paper and street frontage. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Porter household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -214,6 +245,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1500-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -221,7 +260,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Printer or bookbinder household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Printing workshop, wood type furniture, hand press, paper and street frontage.",
+          "sceneDirection": "Printing workshop, wood type furniture, hand press, paper and street frontage. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Printer or bookbinder household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -241,6 +280,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1500-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -248,7 +295,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Bookseller or merchant household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Printing workshop, wood type furniture, hand press, paper and street frontage.",
+          "sceneDirection": "Printing workshop, wood type furniture, hand press, paper and street frontage. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Bookseller or merchant household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -268,6 +315,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1500-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -280,7 +335,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Printing workshop, wood type furniture, hand press, paper and street frontage.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1500-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Who could afford books and learn to read?",
@@ -303,6 +360,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "England",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -321,7 +383,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Building worker household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Contrast building work with domestic possessions; palace is elite context outside the historic City.",
+          "sceneDirection": "Contrast building work with domestic possessions; palace is elite context outside the historic City. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Building worker household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -341,6 +403,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1525-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -348,7 +418,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Mason or carpenter household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Contrast building work with domestic possessions; palace is elite context outside the historic City.",
+          "sceneDirection": "Contrast building work with domestic possessions; palace is elite context outside the historic City. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Mason or carpenter household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -368,6 +438,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1525-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -375,7 +453,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Court-connected household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Contrast building work with domestic possessions; palace is elite context outside the historic City.",
+          "sceneDirection": "Contrast building work with domestic possessions; palace is elite context outside the historic City. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Court-connected household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -395,6 +473,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1525-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -407,7 +493,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Contrast building work with domestic possessions; palace is elite context outside the historic City.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1525-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Who benefited from elite construction?",
@@ -430,6 +518,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "England",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -448,7 +541,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Casual worker household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Reused religious precinct, modest room and workshop; no presumed household confession.",
+          "sceneDirection": "Reused religious precinct, modest room and workshop; no presumed household confession. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Casual worker household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -468,6 +561,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1550-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -475,7 +576,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Tradesperson household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Reused religious precinct, modest room and workshop; no presumed household confession.",
+          "sceneDirection": "Reused religious precinct, modest room and workshop; no presumed household confession. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Tradesperson household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -495,6 +596,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1550-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -502,7 +611,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Property-owning household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Reused religious precinct, modest room and workshop; no presumed household confession.",
+          "sceneDirection": "Reused religious precinct, modest room and workshop; no presumed household confession. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Property-owning household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -522,6 +631,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1550-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -534,7 +651,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Reused religious precinct, modest room and workshop; no presumed household confession.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1550-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "What happened to support formerly provided by religious institutions?",
@@ -557,6 +676,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "England",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -575,7 +699,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Market porter household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Exchange courtyard in background, goods and ledger; distinguish shop income from assets.",
+          "sceneDirection": "Exchange courtyard in background, goods and ledger; distinguish shop income from assets. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Market porter household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -595,6 +719,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1575-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -602,7 +734,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Shopkeeper household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Exchange courtyard in background, goods and ledger; distinguish shop income from assets.",
+          "sceneDirection": "Exchange courtyard in background, goods and ledger; distinguish shop income from assets. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Shopkeeper household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -622,6 +754,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1575-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -629,7 +769,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Trading merchant household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Exchange courtyard in background, goods and ledger; distinguish shop income from assets.",
+          "sceneDirection": "Exchange courtyard in background, goods and ledger; distinguish shop income from assets. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Trading merchant household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -649,6 +789,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1575-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -661,7 +809,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Exchange courtyard in background, goods and ledger; distinguish shop income from assets.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1575-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Who had capital and access to customers?",
@@ -684,6 +834,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "England",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -702,7 +857,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Waterfront worker household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Thames wharf, scales, textiles; no modern empire-era uniforms or later commodities assumed.",
+          "sceneDirection": "Thames wharf, scales, textiles; no modern empire-era uniforms or later commodities assumed. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Waterfront worker household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -722,6 +877,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1600-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -729,7 +892,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Craft or retail household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Thames wharf, scales, textiles; no modern empire-era uniforms or later commodities assumed.",
+          "sceneDirection": "Thames wharf, scales, textiles; no modern empire-era uniforms or later commodities assumed. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Craft or retail household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -749,6 +912,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1600-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -756,7 +927,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Overseas investor household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Thames wharf, scales, textiles; no modern empire-era uniforms or later commodities assumed.",
+          "sceneDirection": "Thames wharf, scales, textiles; no modern empire-era uniforms or later commodities assumed. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Overseas investor household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -776,6 +947,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1600-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -788,7 +967,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Thames wharf, scales, textiles; no modern empire-era uniforms or later commodities assumed.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1600-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "How did overseas trade distribute gains and risks?",
@@ -811,6 +992,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "England",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -829,7 +1015,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Hired worker household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Early Stuart street and interior; chamber pot, candles and household tools subject to review.",
+          "sceneDirection": "Early Stuart street and interior; chamber pot, candles and household tools subject to review. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Hired worker household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -849,6 +1035,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1625-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -856,7 +1050,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Workshop household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Early Stuart street and interior; chamber pot, candles and household tools subject to review.",
+          "sceneDirection": "Early Stuart street and interior; chamber pot, candles and household tools subject to review. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Workshop household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -876,6 +1070,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1625-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -883,7 +1085,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Professional or property household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Early Stuart street and interior; chamber pot, candles and household tools subject to review.",
+          "sceneDirection": "Early Stuart street and interior; chamber pot, candles and household tools subject to review. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Professional or property household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -903,6 +1105,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1625-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -915,7 +1125,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Early Stuart street and interior; chamber pot, candles and household tools subject to review.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1625-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Who could influence public decisions?",
@@ -938,6 +1150,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "England",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -956,7 +1173,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Wage worker household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Postwar interior and printed notices; avoid assuming individual allegiance.",
+          "sceneDirection": "Postwar interior and printed notices; avoid assuming individual allegiance. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Wage worker household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -976,6 +1193,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1650-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -983,7 +1208,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Artisan household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Postwar interior and printed notices; avoid assuming individual allegiance.",
+          "sceneDirection": "Postwar interior and printed notices; avoid assuming individual allegiance. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Artisan household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1003,6 +1228,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1650-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1010,7 +1243,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Property or professional household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Postwar interior and printed notices; avoid assuming individual allegiance.",
+          "sceneDirection": "Postwar interior and printed notices; avoid assuming individual allegiance. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Property or professional household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1030,6 +1263,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1650-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -1042,7 +1283,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Postwar interior and printed notices; avoid assuming individual allegiance.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1650-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "How did political instability affect livelihoods?",
@@ -1065,6 +1308,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "Commonwealth of England",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -1083,7 +1331,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Displaced renter scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Rebuilding street, brickwork and surviving older buildings; do not depict fire as ongoing in 1675.",
+          "sceneDirection": "Rebuilding street, brickwork and surviving older buildings; do not depict fire as ongoing in 1675. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Displaced renter scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1103,6 +1351,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1675-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1110,7 +1366,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Building craft household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Rebuilding street, brickwork and surviving older buildings; do not depict fire as ongoing in 1675.",
+          "sceneDirection": "Rebuilding street, brickwork and surviving older buildings; do not depict fire as ongoing in 1675. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Building craft household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1130,6 +1386,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1675-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1137,7 +1401,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Property investor scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Rebuilding street, brickwork and surviving older buildings; do not depict fire as ongoing in 1675.",
+          "sceneDirection": "Rebuilding street, brickwork and surviving older buildings; do not depict fire as ongoing in 1675. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Property investor scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1157,6 +1421,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1675-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -1169,7 +1441,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Rebuilding street, brickwork and surviving older buildings; do not depict fire as ongoing in 1675.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1675-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Who could secure housing after a disaster?",
@@ -1192,6 +1466,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "England",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -1210,7 +1489,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Textile wage household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Spitalfields loom, thread and fabric; no ancestry inferred from faces.",
+          "sceneDirection": "Spitalfields loom, thread and fabric; no ancestry inferred from faces. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Textile wage household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1230,6 +1509,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1700-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1237,7 +1524,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Weaver household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Spitalfields loom, thread and fabric; no ancestry inferred from faces.",
+          "sceneDirection": "Spitalfields loom, thread and fabric; no ancestry inferred from faces. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Weaver household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1257,6 +1544,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1700-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1264,7 +1559,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Textile merchant household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Spitalfields loom, thread and fabric; no ancestry inferred from faces.",
+          "sceneDirection": "Spitalfields loom, thread and fabric; no ancestry inferred from faces. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Textile merchant household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1284,6 +1579,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1700-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -1296,7 +1599,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Spitalfields loom, thread and fabric; no ancestry inferred from faces.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1700-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "How did migration and skills open or constrain work?",
@@ -1319,6 +1624,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "England",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -1337,7 +1647,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Laboring household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Coffeehouse or office context, printed prices and domestic account book; note company involvement in slavery separately when sourced.",
+          "sceneDirection": "Coffeehouse or office context, printed prices and domestic account book; note company involvement in slavery separately when sourced. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Laboring household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1357,6 +1667,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1725-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1364,7 +1682,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Clerk or tradesperson household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Coffeehouse or office context, printed prices and domestic account book; note company involvement in slavery separately when sourced.",
+          "sceneDirection": "Coffeehouse or office context, printed prices and domestic account book; note company involvement in slavery separately when sourced. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Clerk or tradesperson household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1384,6 +1702,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1725-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1391,7 +1717,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Investor household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Coffeehouse or office context, printed prices and domestic account book; note company involvement in slavery separately when sourced.",
+          "sceneDirection": "Coffeehouse or office context, printed prices and domestic account book; note company involvement in slavery separately when sourced. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Investor household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1411,6 +1737,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1725-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -1423,7 +1757,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Coffeehouse or office context, printed prices and domestic account book; note company involvement in slavery separately when sourced.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1725-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Who could absorb a financial loss?",
@@ -1446,6 +1782,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "Great Britain",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -1464,7 +1805,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "River or building worker household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "New bridge, walking and water transport; no modern bridge or vehicles.",
+          "sceneDirection": "New bridge, walking and water transport; no modern bridge or vehicles. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: River or building worker household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1484,6 +1825,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1750-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1491,7 +1840,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Retail or craft household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "New bridge, walking and water transport; no modern bridge or vehicles.",
+          "sceneDirection": "New bridge, walking and water transport; no modern bridge or vehicles. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Retail or craft household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1511,6 +1860,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1750-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1518,7 +1875,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Property or trading household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "New bridge, walking and water transport; no modern bridge or vehicles.",
+          "sceneDirection": "New bridge, walking and water transport; no modern bridge or vehicles. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Property or trading household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1538,6 +1895,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1750-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -1550,7 +1915,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "New bridge, walking and water transport; no modern bridge or vehicles.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1750-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "How could a new crossing change access to work?",
@@ -1573,6 +1940,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "Great Britain",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -1591,7 +1963,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Wage-dependent household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Georgian interior with court or legal documents as context; do not invent Somerset's likeness.",
+          "sceneDirection": "Georgian interior with court or legal documents as context; do not invent Somerset's likeness. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Wage-dependent household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1611,6 +1983,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1775-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1618,7 +1998,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Craft or shop household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Georgian interior with court or legal documents as context; do not invent Somerset's likeness.",
+          "sceneDirection": "Georgian interior with court or legal documents as context; do not invent Somerset's likeness. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Craft or shop household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1638,6 +2018,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1775-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1645,7 +2033,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Commercial or legal household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Georgian interior with court or legal documents as context; do not invent Somerset's likeness.",
+          "sceneDirection": "Georgian interior with court or legal documents as context; do not invent Somerset's likeness. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Commercial or legal household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1665,6 +2053,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1775-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -1677,7 +2073,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Georgian interior with court or legal documents as context; do not invent Somerset's likeness.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1775-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "How did formal rights differ from practical freedom?",
@@ -1700,6 +2098,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "Great Britain",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -1718,7 +2121,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Dock worker household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Pre-enclosed-dock waterfront; do not show 1805 dock as completed.",
+          "sceneDirection": "Pre-enclosed-dock waterfront; do not show 1805 dock as completed. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Dock worker household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1738,6 +2141,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1800-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1745,7 +2156,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Small trader household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Pre-enclosed-dock waterfront; do not show 1805 dock as completed.",
+          "sceneDirection": "Pre-enclosed-dock waterfront; do not show 1805 dock as completed. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Small trader household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1765,6 +2176,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1800-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1772,7 +2191,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Dock investor household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Pre-enclosed-dock waterfront; do not show 1805 dock as completed.",
+          "sceneDirection": "Pre-enclosed-dock waterfront; do not show 1805 dock as completed. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Dock investor household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1792,6 +2211,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1800-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -1804,7 +2231,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Pre-enclosed-dock waterfront; do not show 1805 dock as completed.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1800-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Who received the returns from port expansion?",
@@ -1827,6 +2256,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "Great Britain",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -1845,7 +2279,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Laborer household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Gas-lit street, separate domestic lighting by evidence; no universal household gas connection.",
+          "sceneDirection": "Gas-lit street, separate domestic lighting by evidence; no universal household gas connection. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Laborer household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1865,6 +2299,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1825-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1872,7 +2314,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Skilled worker household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Gas-lit street, separate domestic lighting by evidence; no universal household gas connection.",
+          "sceneDirection": "Gas-lit street, separate domestic lighting by evidence; no universal household gas connection. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Skilled worker household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1892,6 +2334,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1825-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1899,7 +2349,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Business owner household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Gas-lit street, separate domestic lighting by evidence; no universal household gas connection.",
+          "sceneDirection": "Gas-lit street, separate domestic lighting by evidence; no universal household gas connection. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Business owner household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1919,6 +2369,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1825-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -1931,7 +2389,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Gas-lit street, separate domestic lighting by evidence; no universal household gas connection.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1825-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Did safer or longer opening hours help every household?",
@@ -1954,6 +2414,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "United Kingdom",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -1972,7 +2437,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Lodging-house renter scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Dense lodging vs modest domestic room vs well-equipped home; Great Exhibition in 1851 only as upcoming event.",
+          "sceneDirection": "Dense lodging vs modest domestic room vs well-equipped home; Great Exhibition in 1851 only as upcoming event. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Lodging-house renter scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -1992,6 +2457,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1850-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -1999,7 +2472,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Clerk or skilled worker household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Dense lodging vs modest domestic room vs well-equipped home; Great Exhibition in 1851 only as upcoming event.",
+          "sceneDirection": "Dense lodging vs modest domestic room vs well-equipped home; Great Exhibition in 1851 only as upcoming event. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Clerk or skilled worker household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2019,6 +2492,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1850-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2026,7 +2507,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Professional or industrial owner household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Dense lodging vs modest domestic room vs well-equipped home; Great Exhibition in 1851 only as upcoming event.",
+          "sceneDirection": "Dense lodging vs modest domestic room vs well-equipped home; Great Exhibition in 1851 only as upcoming event. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Professional or industrial owner household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2046,6 +2527,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1850-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -2056,7 +2545,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Dense lodging vs modest domestic room vs well-equipped home; Great Exhibition in 1851 only as upcoming event.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1850-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "How did industrial expansion affect living standards?",
@@ -2079,6 +2570,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "United Kingdom",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -2097,7 +2593,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Casual worker household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Street drain and water access, distinguish sewer infrastructure from indoor plumbing.",
+          "sceneDirection": "Street drain and water access, distinguish sewer infrastructure from indoor plumbing. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Casual worker household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2117,6 +2613,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1875-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2124,7 +2628,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Skilled wage household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Street drain and water access, distinguish sewer infrastructure from indoor plumbing.",
+          "sceneDirection": "Street drain and water access, distinguish sewer infrastructure from indoor plumbing. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Skilled wage household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2144,6 +2648,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1875-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2151,7 +2663,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Professional household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Street drain and water access, distinguish sewer infrastructure from indoor plumbing.",
+          "sceneDirection": "Street drain and water access, distinguish sewer infrastructure from indoor plumbing. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Professional household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2171,6 +2683,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1875-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -2181,7 +2701,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Street drain and water access, distinguish sewer infrastructure from indoor plumbing.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1875-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Who actually gained access to sanitation?",
@@ -2204,6 +2726,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "United Kingdom",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -2222,7 +2749,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Displaced renter scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Boundary Estate brick buildings as context; do not assume displaced families obtained new homes.",
+          "sceneDirection": "Boundary Estate brick buildings as context; do not assume displaced families obtained new homes. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Displaced renter scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2242,6 +2769,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1900-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2249,7 +2784,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Municipal or private renter scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Boundary Estate brick buildings as context; do not assume displaced families obtained new homes.",
+          "sceneDirection": "Boundary Estate brick buildings as context; do not assume displaced families obtained new homes. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Municipal or private renter scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2269,6 +2804,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1900-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2276,7 +2819,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Professional or owner household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Boundary Estate brick buildings as context; do not assume displaced families obtained new homes.",
+          "sceneDirection": "Boundary Estate brick buildings as context; do not assume displaced families obtained new homes. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Professional or owner household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2296,6 +2839,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1900-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -2306,7 +2857,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Boundary Estate brick buildings as context; do not assume displaced families obtained new homes.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1900-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Did improved housing reach the original residents?",
@@ -2329,6 +2882,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "United Kingdom",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -2347,7 +2905,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Service worker household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Tram, street lighting and period interior; show connection differences only where documented.",
+          "sceneDirection": "Tram, street lighting and period interior; show connection differences only where documented. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Service worker household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2367,6 +2925,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1925-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2374,7 +2940,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Clerical or skilled household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Tram, street lighting and period interior; show connection differences only where documented.",
+          "sceneDirection": "Tram, street lighting and period interior; show connection differences only where documented. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Clerical or skilled household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2394,6 +2960,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1925-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2401,7 +2975,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Professional household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Tram, street lighting and period interior; show connection differences only where documented.",
+          "sceneDirection": "Tram, street lighting and period interior; show connection differences only where documented. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Professional household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2421,6 +2995,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1925-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -2431,7 +3013,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Tram, street lighting and period interior; show connection differences only where documented.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1925-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Who could afford electricity and transport?",
@@ -2454,6 +3038,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "United Kingdom",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -2472,7 +3061,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Renter or migrant worker scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Postwar street and modest interior, repair work and household goods; no invented ethnicity or ration amounts.",
+          "sceneDirection": "Postwar street and modest interior, repair work and household goods; no invented ethnicity or ration amounts. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Renter or migrant worker scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2492,6 +3081,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1950-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2499,7 +3096,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Skilled or public-service household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Postwar street and modest interior, repair work and household goods; no invented ethnicity or ration amounts.",
+          "sceneDirection": "Postwar street and modest interior, repair work and household goods; no invented ethnicity or ration amounts. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Skilled or public-service household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2519,6 +3116,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1950-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2526,7 +3131,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Professional household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Postwar street and modest interior, repair work and household goods; no invented ethnicity or ration amounts.",
+          "sceneDirection": "Postwar street and modest interior, repair work and household goods; no invented ethnicity or ration amounts. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Professional household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2546,6 +3151,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1950-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -2556,7 +3169,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Postwar street and modest interior, repair work and household goods; no invented ethnicity or ration amounts.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1950-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "How did rebuilding and public services affect opportunity?",
@@ -2579,6 +3194,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "United Kingdom",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -2597,7 +3217,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Home pieceworker scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Sewing machine, garment materials, period room; museum oral history is reference, not representative household statistics.",
+          "sceneDirection": "Sewing machine, garment materials, period room; museum oral history is reference, not representative household statistics. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Home pieceworker scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2617,6 +3237,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1975-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2624,7 +3252,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Wage or small business household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Sewing machine, garment materials, period room; museum oral history is reference, not representative household statistics.",
+          "sceneDirection": "Sewing machine, garment materials, period room; museum oral history is reference, not representative household statistics. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Wage or small business household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2644,6 +3272,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1975-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2651,7 +3287,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Business owner household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Sewing machine, garment materials, period room; museum oral history is reference, not representative household statistics.",
+          "sceneDirection": "Sewing machine, garment materials, period room; museum oral history is reference, not representative household statistics. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Business owner household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2671,6 +3307,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-1975-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -2681,7 +3325,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Sewing machine, garment materials, period room; museum oral history is reference, not representative household statistics.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-1975-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "How should unpaid care and home-based paid work be counted?",
@@ -2704,6 +3350,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "United Kingdom",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -2722,7 +3373,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Low-paid service household",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Riverside skyline, period computers and transit; household technologies need adoption evidence.",
+          "sceneDirection": "Riverside skyline, period computers and transit; household technologies need adoption evidence. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Low-paid service household.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2742,6 +3393,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-2000-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2749,7 +3408,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Median-income research scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Riverside skyline, period computers and transit; household technologies need adoption evidence.",
+          "sceneDirection": "Riverside skyline, period computers and transit; household technologies need adoption evidence. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Median-income research scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2769,6 +3428,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-2000-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2776,7 +3443,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "High-income research scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Riverside skyline, period computers and transit; household technologies need adoption evidence.",
+          "sceneDirection": "Riverside skyline, period computers and transit; household technologies need adoption evidence. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: High-income research scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2796,6 +3463,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-2000-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -2806,7 +3481,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Riverside skyline, period computers and transit; household technologies need adoption evidence.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-2000-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "Did redevelopment and employment improve affordability?",
@@ -2829,6 +3506,11 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "United Kingdom",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     },
     {
@@ -2847,7 +3529,7 @@ window.MT_LONDON = {
           "tier": "lower",
           "label": "Bottom 10% research scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Contemporary rented flat, ordinary home and high-resource home; no invented assets or class assignment.",
+          "sceneDirection": "Contemporary rented flat, ordinary home and high-resource home; no invented assets or class assignment. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Bottom 10% research scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2867,6 +3549,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-2025-lower-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2874,7 +3564,7 @@ window.MT_LONDON = {
           "tier": "middle",
           "label": "Median research scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Contemporary rented flat, ordinary home and high-resource home; no invented assets or class assignment.",
+          "sceneDirection": "Contemporary rented flat, ordinary home and high-resource home; no invented assets or class assignment. Focus on the named livelihood, tools or work surface, documented housing and daily routines. Do not imply median income without evidence. Scene subject: Median research scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2894,6 +3584,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-2025-middle-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         },
         {
@@ -2901,7 +3599,7 @@ window.MT_LONDON = {
           "tier": "upper",
           "label": "Top 5% research scenario",
           "status": "creative scenario; not measured or identified family",
-          "sceneDirection": "Contemporary rented flat, ordinary home and high-resource home; no invented assets or class assignment.",
+          "sceneDirection": "Contemporary rented flat, ordinary home and high-resource home; no invented assets or class assignment. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Top 5% research scenario.",
           "assetStatus": "pending",
           "metrics": {
             "earned_income": null,
@@ -2921,6 +3619,14 @@ window.MT_LONDON = {
             "transport": null,
             "technology": null,
             "mobility": null
+          },
+          "asset": {
+            "id": "G01-2025-upper-scene",
+            "type": "proposed source-based composite",
+            "status": "not created",
+            "evidenceForObjects": [],
+            "review": "pending",
+            "license": null
           }
         }
       ],
@@ -2933,7 +3639,9 @@ window.MT_LONDON = {
       },
       "creative": {
         "scene": "Contemporary rented flat, ordinary home and high-resource home; no invented assets or class assignment.",
-        "assetStatus": "family artwork pending"
+        "assetStatus": "family artwork pending",
+        "sceneId": "G01-2025-context",
+        "composition": "Fixed eye-level 16:9 domestic stage; same camera, furniture scale and source caption position for all three versions."
       },
       "ux": {
         "question": "What remains after rent, tax, transport and essential costs?",
@@ -2956,7 +3664,18 @@ window.MT_LONDON = {
         "visual": "pending",
         "browser": "pending",
         "acceptance": "pending"
+      },
+      "historicPolity": "United Kingdom",
+      "geography": {
+        "display": "London",
+        "boundary": "Historical London and named environs; context sources may refer to City, Westminster, wider metropolis or modern region. Do not infer constant-boundary data."
       }
     }
-  ]
+  ],
+  "version": "1.1",
+  "lock": {
+    "sequence": "G01 London first; then G02 Plymouth/Boston, G03 Jamestown/Williamsburg, G04 Amsterdam, G05 Paris",
+    "timeline": "1475–2025 in 25-year steps; 2026 epilogue remains outside locked London chapters",
+    "changeControl": "Preserve IDs; append evidence revisions without changing order or implying validation."
+  }
 };
