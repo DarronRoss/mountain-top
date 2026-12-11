@@ -35,6 +35,12 @@ window.MT_EVIDENCE = {
       "document": "https://inequality.stanford.edu/sites/default/files/media/_media/pdf/Reference%20Media/Broadbery%20and%20Gupta_2006_History%20of%20Inequality.pdf#page=6",
       "locator": "Table 3, printed p. 7, derived from Allen (2001), p. 428; footnote 17",
       "limitations": "50-year periods; index normalized to London 1500–1549 = 100. Commodity-basket-adjusted wages for unskilled building labourers; not household disposable income, observed annual earnings, exact checkpoint year or percentile. Constant paid days assumption limits conclusions."
+    },
+    "onsRent2025": {
+      "title": "ONS, Private rent and house prices, UK: December 2025",
+      "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/december2025",
+      "coverage": "London English region, new and existing private tenancies, November 2025",
+      "limitations": "Published December 2025 vintage; subject to revision. Mean across private rentals, not household expense, bedroom-specific rent, social housing or an income tier."
     }
   },
   "observations": [
@@ -1082,6 +1088,23 @@ window.MT_EVIDENCE = {
       "status": "source-checked",
       "reviewDate": "2026-12-11",
       "limitations": "50-year periods; index normalized to London 1500–1549 = 100. Commodity-basket-adjusted wages for unskilled building labourers; not household disposable income, observed annual earnings, exact checkpoint year or percentile. Constant paid days assumption limits conclusions."
+    },
+    {
+      "id": "LON-2025-11-all-private_rent",
+      "geography": "London",
+      "year": 2025,
+      "month": 11,
+      "population": "private rented homes in London region",
+      "group": "all",
+      "statistic": "mean",
+      "metric": "private_rent",
+      "value": 2271,
+      "unit": "GBP/month",
+      "source": "onsRent2025",
+      "locator": "English regions; November 2025, London",
+      "status": "source-checked",
+      "reviewDate": "2026-12-11",
+      "limitations": "Published December 2025 vintage; subject to revision. Mean across private rentals, not household expense, bedroom-specific rent, social housing or an income tier."
     }
   ]
 };
