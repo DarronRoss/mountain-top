@@ -100,7 +100,7 @@ window.MT_LONDON = {
                 "label": "Ceramic cooking vessel",
                 "date": "Mid-to-late fifteenth century",
                 "source": "https://www.londonmuseum.org.uk/collections/v/object-39304/jar-cooking-pot/",
-                "limitations": "Catalog evidence for object type; ownership, affordability and household placement unknown. Photograph reuse not authorized."
+                "limitations": "Catalog text rechecked 2026-12-12: ceramic, Cheam (Surrey) association, 135 mm high and 210 mm diameter. Exact shape, London household ownership and affordability unverified; museum image not inspected or licensed."
               }
             ],
             "review": "pending",
@@ -150,14 +150,14 @@ window.MT_LONDON = {
                 "label": "Ceramic cooking vessel",
                 "date": "Mid-to-late fifteenth century",
                 "source": "https://www.londonmuseum.org.uk/collections/v/object-39304/jar-cooking-pot/",
-                "limitations": "Catalog evidence for object type; ownership, affordability and household placement unknown. Photograph reuse not authorized."
+                "limitations": "Catalog text rechecked 2026-12-12: ceramic, Cheam (Surrey) association, 135 mm high and 210 mm diameter. Exact shape, London household ownership and affordability unverified; museum image not inspected or licensed."
               },
               {
                 "id": "A16801",
                 "label": "Copper-alloy jug",
                 "date": "Fifteenth century",
                 "source": "https://www.londonmuseum.org.uk/collections/v/object-35543/jug/",
-                "limitations": "Catalog evidence for object type; ownership, affordability and household placement unknown. Photograph reuse not authorized."
+                "limitations": "Catalog text rechecked 2026-12-12: copper alloy, rounded body with curved handle, 160 mm high, maximum diameter 105 mm, no recorded place in catalog. Household ownership and affordability unverified; no image inspected."
               }
             ],
             "review": "pending",
@@ -207,14 +207,14 @@ window.MT_LONDON = {
                 "label": "Ceramic cooking vessel",
                 "date": "Mid-to-late fifteenth century",
                 "source": "https://www.londonmuseum.org.uk/collections/v/object-39304/jar-cooking-pot/",
-                "limitations": "Catalog evidence for object type; ownership, affordability and household placement unknown. Photograph reuse not authorized."
+                "limitations": "Catalog text rechecked 2026-12-12: ceramic, Cheam (Surrey) association, 135 mm high and 210 mm diameter. Exact shape, London household ownership and affordability unverified; museum image not inspected or licensed."
               },
               {
                 "id": "A16801",
                 "label": "Copper-alloy jug",
                 "date": "Fifteenth century",
                 "source": "https://www.londonmuseum.org.uk/collections/v/object-35543/jug/",
-                "limitations": "Catalog evidence for object type; ownership, affordability and household placement unknown. Photograph reuse not authorized."
+                "limitations": "Catalog text rechecked 2026-12-12: copper alloy, rounded body with curved handle, 160 mm high, maximum diameter 105 mm, no recorded place in catalog. Household ownership and affordability unverified; no image inspected."
               }
             ],
             "review": "pending",
