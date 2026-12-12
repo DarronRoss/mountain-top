@@ -21,7 +21,7 @@ window.MT_LONDON = {
       "Every depicted object requires an evidence record; label composites as illustrations.",
       "No generated image may be presented as archival evidence."
     ],
-    "assetStatus": "Only existing 1475 nearby-period manuscript context is integrated; all 69 family illustrations remain pending."
+    "assetStatus": "One original 1475 manual-worker schematic draft exists; independent visual and license review pending. Other 68 family illustrations pending."
   },
   "interaction": {
     "timeline": "One synchronized year, previous/next and direct year selection; preserve original US route.",
@@ -67,7 +67,7 @@ window.MT_LONDON = {
           "label": "Manual worker",
           "status": "creative scenario; not measured or identified family",
           "sceneDirection": "Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait. Focus on the household's named livelihood, documented access to shelter and essentials, visible work and wear. Do not infer hunger, illness or extreme poverty. Scene subject: Manual worker.",
-          "assetStatus": "pending",
+          "assetStatus": "draft created; not accepted",
           "metrics": {
             "earned_income": null,
             "cash_transfers": null,
@@ -89,8 +89,11 @@ window.MT_LONDON = {
           },
           "asset": {
             "id": "G01-1475-lower-scene",
-            "type": "proposed source-based composite",
-            "status": "not created",
+            "type": "original interpretive schematic",
+            "status": "draft created; not accepted",
+            "path": "assets/G01-1475-lower-scene.svg",
+            "credit": "Mountain Top project",
+            "limitations": "Vessel type informed by catalog A11532; shape, room, clothing and gestures hypothetical. Not archival evidence. License and independent visual review pending.",
             "evidenceForObjects": [
               {
                 "id": "A11532",
