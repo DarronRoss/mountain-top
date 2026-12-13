@@ -21,7 +21,7 @@ window.MT_LONDON = {
       "Every depicted object requires an evidence record; label composites as illustrations.",
       "No generated image may be presented as archival evidence."
     ],
-    "assetStatus": "Two original 1475 schematic drafts exist; independent visual and license review pending. Other 67 family illustrations pending."
+    "assetStatus": "Three original 1475 schematic drafts exist; independent visual and license review pending. Other 66 family illustrations pending."
   },
   "interaction": {
     "timeline": "One synchronized year, previous/next and direct year selection; preserve original US route.",
@@ -180,7 +180,7 @@ window.MT_LONDON = {
           "label": "Merchant household",
           "status": "creative scenario; not measured or identified family",
           "sceneDirection": "Timber-fronted street, hearth, river trade; use c.1483 manuscript as context, never a family portrait. Focus on the named livelihood and evidence of property, business or resources; do not imply luxury, servants or a top-percentile rank without records. Scene subject: Merchant household.",
-          "assetStatus": "pending",
+          "assetStatus": "draft created; not accepted",
           "metrics": {
             "earned_income": null,
             "cash_transfers": null,
@@ -202,8 +202,8 @@ window.MT_LONDON = {
           },
           "asset": {
             "id": "G01-1475-upper-scene",
-            "type": "proposed source-based composite",
-            "status": "not created",
+            "type": "original interpretive schematic",
+            "status": "draft created; not accepted",
             "evidenceForObjects": [
               {
                 "id": "A11532",
@@ -221,7 +221,10 @@ window.MT_LONDON = {
               }
             ],
             "review": "pending",
-            "license": null
+            "license": null,
+            "path": "assets/G01-1475-upper-scene.svg",
+            "credit": "Mountain Top project",
+            "limitations": "Fixed stage reused; figures, room, vessel placement and gestures hypothetical. Catalog A11532 and A16801 inform object types only; no merchant ownership, wealth or exact likeness established. License and independent visual review pending."
           },
           "stage": {
             "left": "Merchant returns from business",
