@@ -445,3 +445,14 @@ Next: source-backed individual household evidence and consistent, reviewed illus
 
 ## Visual reference clarification (2026-12-11)
 The Carousel of Progress reference applies primarily to the illustrations and lived-in scenic composition. Prioritize original, historically grounded family tableaux over literal theater rotation or show scripts. Retain all 23 chapter and 69 scenario IDs, fixed visual language and evidence constraints. See EXPERIENCE_DESIGN.md for the governing image standard. Artwork creation and review remain pending.
+
+
+### 2026-12-15 — London 1475 economic source-scope reconciliation
+
+Research increment; no numeric release evidence added. Three source routes checked against the active checkpoint:
+
+- Steve Rappaport, *Worlds within Worlds*, chapter 5, pp. 123–161, https://doi.org/10.1017/CBO9780511522772.006. The publisher's chapter summary identifies London livery-company food purchases and construction wage accounts, with series beginning in 1490. Reject as a direct 1475 observation; retain for the 1500 checkpoint. Company dinner purchases are not household retail baskets.
+- Historical Geography Research Series no. 30 (1993), Appendix IV, London Wheat Prices, https://hgrg.org.uk/wp-content/uploads/2022/11/hgrs-no.30-aug-1993.pdf#page=213. The appendix introduction identifies city bread-assize market purchases and cornmongers' reports as underlying records. No exact 1475 row verified; PDF text search for 1475 returned no match. Retain as a primary-record locator, not a verified price. Grain price alone cannot represent household food expenditure.
+- University of Oregon teaching chart, https://pages.uoregon.edu/dluebke/Reformations441/Prices%26Wages1260-1600.html, identifies Phelps Brown and Hopkins' southern England builders' wage and consumables series, base period 1451–1475. Reject as London-specific or household-class evidence; the base-period index is not a 1475 annual observation. Original compilation and exact series remain to be inspected.
+
+Decision: keep household cost and income fields missing; do not calculate a wage-to-cost ratio from these sources. Three source scopes screened, zero exact matched wage/price pairs verified. No source files copied or license assumed. Next extract dated London market observations and compatible occupational wages, retaining original units, dates, geography and archival locators. This is a merge-ready research note, not release approval.
