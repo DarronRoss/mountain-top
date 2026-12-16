@@ -1,4 +1,8 @@
 # Mountain Top — execution control
+
+## Current governing execution directive — 2026-12-16
+Read [AGENTS.md](AGENTS.md), [CHRONO_TWIN_INTEGRATION.md](CHRONO_TWIN_INTEGRATION.md), [PROJECT_CONTINUITY_2026-12-16.md](PROJECT_CONTINUITY_2026-12-16.md), [EXPERIENCE_DESIGN.md](EXPERIENCE_DESIGN.md), [ACADEMIC_EVIDENCE_STANDARD.md](ACADEMIC_EVIDENCE_STANDARD.md), [LONDON_RUNBOOK.md](LONDON_RUNBOOK.md) and issue #1. Supersedes older conflicting navigation and aesthetic descriptions only. Preserve American-first and locked London-first city sequence, canonical app, evidence registry, 23 regular city chapters and additional planning-only 28 milestone lens. Sponsor requires museum-grade visual composition, not generic card/dashboard layout; real browser screenshots and independent visual/academic acceptance required. Existing logs are historical, not current claims. Advance first feasible London 1475 gate; no duplicate planning, self-approval, new application, migration, paid services or cadence change.
+
 Updated 2026-12-10 Eastern · sponsor direction: American-first, simple UI, fact cards with evidence flyouts, continue sequentially · $0 external spend.
 
 ## Authoritative build
