@@ -1,4 +1,8 @@
 # Mountain Top — Chrono-Twin integration | 2026-12-16
+
+## Creative quality escalation (2026-12-16)
+The governing design standard is now [EXPERIENCE_DESIGN.md — museum-grade Chrono-Twin](EXPERIENCE_DESIGN.md). The sponsor rejects generic dashboard visuals; prioritize original immersive scenes, aligned human comparison and a restrained museum interface. Eight pillars are navigation/semantic groups, not eight mandatory tiles. Youth and scholar modes share the same evidence, with progressive disclosure. Design review requires actual desktop/390px/TV captures, both scene and drawer, before/after comparison, documented visual faults and independent review. Preserve historical fidelity, existing runbooks, release gates, canonical app and zero incremental spend. CT1 first; no speculative framework migration or competing prototype.
+
 Status: sponsor-authorized design and phased execution addendum; not release acceptance. Read with EXECUTION.md, PROJECT_CONTINUITY_2026-12-16.md, ACADEMIC_EVIDENCE_STANDARD.md, EXPERIENCE_DESIGN.md, LONDON_RUNBOOK.md and issue #1. Existing evidence standards and publication gates prevail. Chrono-Twin is the experience architecture, not a project rename. $0 incremental spend; canonical carousel.html and data/evidence.js remain authoritative. No competing app, automatic merge, framework migration or fabricated coverage.
 
 ## Mission and scope
