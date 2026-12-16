@@ -1,5 +1,8 @@
 # Mountain Top — Experience design brief
 
+
+**Editorial release requirement (2026-12-16):** Read [CONTENT_CURRICULUM_STANDARD.md](CONTENT_CURRICULUM_STANDARD.md). Every chapter must engage young learners through a compelling human question, meaningful evidence-mapped stories and objects, comparison and inquiry; expose scholar-level sources and uncertainty. Independent editorial acceptance is required alongside visual, academic and browser QA. London 1475 exemplar is a draft, not new verified research. Preserve existing gates, evidence and $0 incremental spend.
+
 ## Governing creative direction — museum-grade Chrono-Twin (2026-12-16)
 Read [CHRONO_TWIN_INTEGRATION.md](CHRONO_TWIN_INTEGRATION.md) for functional contracts. This section supersedes conflicting presentation suggestions below, not historical or release standards. The sponsor rejects generic dashboard/card-grid aesthetics. Design for a curious 12-year-old, an educator and a scholar using the same evidence.
 
