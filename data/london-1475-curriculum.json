@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "work_id": "CT1-G01-1475-CURRICULUM-01",
+  "chapter_id": "G01-1475",
+  "year": 1475,
+  "status": "draft_pending_independent_review",
+  "guiding_question": "Could learning a trade change your future?",
+  "opening": "Imagine choosing how to prepare for adult life in London. Would you learn a craft, work for someone else, or hope to enter trade? Look at the evidence before deciding which choices might have been available.",
+  "sources": [
+    {
+      "id": "LON-ARCH-APPRENTICE-2026",
+      "title": "Rachel Barrett, Reforming the Recalcitrant Apprentice",
+      "url": "https://www.thelondonarchives.org/blog/reforming-the-recalcitrant-apprentice",
+      "locator": "Opening section, first three paragraphs, 17 June 2026",
+      "type": "institutional historical overview",
+      "accessed": "2026-12-16",
+      "limits": "Broad medieval-to-later historical overview; later complaint books begin in 1786. No specific 1475 contract inspected. Do not transfer later court procedures, typical ages or durations to 1475 as exact observations."
+    },
+    {
+      "id": "A11532",
+      "title": "London Museum, Jar, cooking pot",
+      "url": "https://www.londonmuseum.org.uk/collections/v/object-39304/jar-cooking-pot/",
+      "locator": "Object details A11532: production date, material, related place, dimensions; images and licensing",
+      "type": "museum catalog",
+      "accessed": "2026-12-16",
+      "limits": "Mid-to-late fifteenth-century ceramic object associated with Cheam, Surrey. Ownership and cost unknown; digital image copyright London Museum, no reuse licensed."
+    },
+    {
+      "id": "A16801",
+      "title": "London Museum, Jug",
+      "url": "https://www.londonmuseum.org.uk/collections/v/object-35543/jug/",
+      "locator": "Object details A16801; existing chapter catalog record",
+      "type": "museum catalog",
+      "limits": "Existing model records fifteenth-century copper alloy. Catalog page reopened but object details not freshly inspected in this run; ownership and affordability unknown. No image reuse."
+    },
+    {
+      "id": "rappaport1989",
+      "registry_source_id": "rappaport1989",
+      "locator": "Steve Rappaport, Worlds within Worlds (1989), Appendix 3, pp. 401–407",
+      "limits": "Period means; not a 1475 observation, percentile, household income or real wage. Original accounts not independently inspected."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Apprenticeship was a route into a trade for young people from the medieval period; young women had fewer trades available.",
+      "source_ids": [
+        "LON-ARCH-APPRENTICE-2026"
+      ],
+      "scope": "broad historical context, not a quantified 1475 observation",
+      "status": "source_read_pending_independent_review"
+    },
+    {
+      "id": "C2",
+      "text": "Apprenticeship involved an agreement between a learner and a master, with obligations on both sides.",
+      "source_ids": [
+        "LON-ARCH-APPRENTICE-2026"
+      ],
+      "scope": "general context; exact 1475 terms unverified",
+      "status": "source_read_pending_independent_review"
+    },
+    {
+      "id": "C3",
+      "text": "A surviving ceramic cooking pot is dated to the middle or later fifteenth century.",
+      "source_ids": [
+        "A11532"
+      ],
+      "scope": "object evidence only",
+      "status": "source_read_pending_independent_review"
+    },
+    {
+      "id": "C4",
+      "text": "The existing occupational wage series reports different period means for skilled and semi-skilled London construction work.",
+      "observation_ids": [
+        "LON-1457-1471-semi-skilled-nominal_daily_wage",
+        "LON-1457-1471-skilled-nominal_daily_wage"
+      ],
+      "source_ids": [
+        "rappaport1989"
+      ],
+      "scope": "1457–1471, not household earnings or 1475 wages",
+      "status": "existing_registry_pending_editorial_review"
+    }
+  ],
+  "profiles": [
+    {
+      "profile_id": "G01-1475-lower",
+      "asset_id": "G01-1475-lower-scene",
+      "asset_path": "assets/G01-1475-lower-scene.svg",
+      "status": "interpretive_composite_draft",
+      "opening_question": "How could someone who depends on paid work find time to learn a skill?",
+      "object_ids": [
+        "A11532"
+      ],
+      "household_metrics_status": "all existing 17 metrics null; not newly measured"
+    },
+    {
+      "profile_id": "G01-1475-middle",
+      "asset_id": "G01-1475-middle-scene",
+      "asset_path": "assets/G01-1475-middle-scene.svg",
+      "status": "interpretive_composite_draft",
+      "opening_question": "What would a learner need to enter a workshop and develop a craft?",
+      "object_ids": [
+        "A11532",
+        "A16801"
+      ],
+      "household_metrics_status": "all existing 17 metrics null; not newly measured"
+    },
+    {
+      "profile_id": "G01-1475-upper",
+      "asset_id": "G01-1475-upper-scene",
+      "asset_path": "assets/G01-1475-upper-scene.svg",
+      "status": "interpretive_composite_draft",
+      "opening_question": "What resources or relationships might help someone enter trade?",
+      "object_ids": [
+        "A11532",
+        "A16801"
+      ],
+      "household_metrics_status": "all existing 17 metrics null; not newly measured"
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "G01-1475-HS-POT",
+      "semantic_key": "daily_life",
+      "label": "What can a pot tell us?",
+      "profiles": [
+        "G01-1475-lower",
+        "G01-1475-middle",
+        "G01-1475-upper"
+      ],
+      "object_id": "A11532",
+      "claim_ids": [
+        "C3"
+      ],
+      "narrative": "This ceramic vessel survives from the period. Its material and date help us picture everyday objects. But a pot cannot tell us how much food a family had, who owned it, or what it cost.",
+      "coordinates": null
+    },
+    {
+      "id": "G01-1475-HS-JUG",
+      "semantic_key": "daily_life",
+      "label": "Who could afford a jug?",
+      "profiles": [
+        "G01-1475-middle",
+        "G01-1475-upper"
+      ],
+      "object_id": "A16801",
+      "claim_ids": [],
+      "narrative": "A museum catalog can identify an object. To learn who could afford one, we would need inventories, prices or other household records. The jug in this reconstruction is not proof of merchant wealth.",
+      "coordinates": null
+    },
+    {
+      "id": "G01-1475-HS-TRADE",
+      "semantic_key": "knowledge_culture",
+      "label": "Learning a trade",
+      "profiles": [
+        "G01-1475-lower",
+        "G01-1475-middle",
+        "G01-1475-upper"
+      ],
+      "claim_ids": [
+        "C1",
+        "C2"
+      ],
+      "narrative": "A trade could be learned through apprenticeship. Young people entered agreements with experienced workers, but not everyone had the same choices. Young women had fewer trades open to them. What would you give up to learn a skill?",
+      "coordinates": null,
+      "placement": "nonspatial story card until object and coordinates reviewed"
+    },
+    {
+      "id": "G01-1475-HS-WAGES",
+      "semantic_key": "economy_trade",
+      "label": "What is a skill worth?",
+      "profiles": [
+        "G01-1475-lower",
+        "G01-1475-middle",
+        "G01-1475-upper"
+      ],
+      "claim_ids": [
+        "C4"
+      ],
+      "observation_ids": [
+        "LON-1457-1471-semi-skilled-nominal_daily_wage",
+        "LON-1457-1471-skilled-nominal_daily_wage"
+      ],
+      "narrative": "Compare the earlier recorded daily wage benchmarks. They show a difference between skilled and semi-skilled construction work, not what a whole family earned. Could higher pay buy better living conditions? We still need reliable prices and working-day records.",
+      "coordinates": null,
+      "placement": "nonspatial comparison card"
+    }
+  ],
+  "inquiry": [
+    {
+      "skill": "sourcing",
+      "question": "What can the cooking pot establish, and what can it not establish?",
+      "expected_ids": [
+        "C3"
+      ],
+      "guidance": "Material and period, not ownership, diet or affordability."
+    },
+    {
+      "skill": "comparison",
+      "question": "Does a higher daily wage prove a household lived better?",
+      "expected_ids": [
+        "C4"
+      ],
+      "guidance": "No; compare days worked, prices, household resources and obligations."
+    },
+    {
+      "skill": "causation",
+      "question": "How might access to learning a trade affect opportunity, and who might face barriers?",
+      "expected_ids": [
+        "C1",
+        "C2"
+      ],
+      "guidance": "Consider skills, access and constraints; do not infer an individual outcome."
+    },
+    {
+      "skill": "continuity_change",
+      "question": "What evidence would help compare your training options with those of a London apprentice?",
+      "expected_ids": [
+        "C1",
+        "C2"
+      ],
+      "guidance": "Look for contracts, school access, cost, duties, rights and comparable modern evidence."
+    }
+  ],
+  "cross_city_question": "What evidence would establish who could learn skilled work in another city at the same historical date?",
+  "intergenerational_question": "Could gaining a skill improve opportunities for a future generation, and what evidence would test that idea?",
+  "change_from_prior": "Not applicable: first locked London chapter",
+  "missing": [
+    "exact 1475 apprenticeship contract",
+    "matched wage and price basket",
+    "all 51 household fields",
+    "hotspot coordinates verified against actual render",
+    "independent editorial and artwork review"
+  ],
+  "release": false
+}
