@@ -1,0 +1,301 @@
+{
+  "schema_version": "0.1",
+  "as_of": "2026-12-16",
+  "status": "planning_only",
+  "note": "Sponsor-supplied thematic labels retained verbatim as research prompts, not verified exact-year statements. No city coverage or release acceptance implied. 2027 is a future scenario.",
+  "preserved_timelines": {
+    "global_production": {
+      "start": 1475,
+      "end": 2025,
+      "step": 25
+    },
+    "american": {
+      "start": 1400,
+      "end": 2025,
+      "step": 25,
+      "epilogue": 2026
+    }
+  },
+  "timeline_waypoints": [
+    {
+      "waypoint_id": "CT-1425",
+      "year": 1425,
+      "era_id": "ct-era-1425",
+      "proposed_era_title": "Early Renaissance & Pre-Columbian Peaks",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1453",
+      "year": 1453,
+      "era_id": "ct-era-1453",
+      "proposed_era_title": "Fall of Constantinople & Gutenberg Press",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1492",
+      "year": 1492,
+      "era_id": "ct-era-1492",
+      "proposed_era_title": "Columbian Exchange Ignition",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1517",
+      "year": 1517,
+      "era_id": "ct-era-1517",
+      "proposed_era_title": "Reformation & Global Silver Trade",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1543",
+      "year": 1543,
+      "era_id": "ct-era-1543",
+      "proposed_era_title": "Scientific Revolution Spark (Copernicus/Vesalius)",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1603",
+      "year": 1603,
+      "era_id": "ct-era-1603",
+      "proposed_era_title": "Tokugawa Stability & Joint-Stock Corporations",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1648",
+      "year": 1648,
+      "era_id": "ct-era-1648",
+      "proposed_era_title": "Westphalian Sovereignty & Baroque Urbanism",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1687",
+      "year": 1687,
+      "era_id": "ct-era-1687",
+      "proposed_era_title": "Newtonian Mechanics & Mercantile Empires",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1750",
+      "year": 1750,
+      "era_id": "ct-era-1750",
+      "proposed_era_title": "Proto-Industrialization & Enlightenment Salons",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1776",
+      "year": 1776,
+      "era_id": "ct-era-1776",
+      "proposed_era_title": "Atlantic Revolutions & Steam Engine Commercialization",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1789",
+      "year": 1789,
+      "era_id": "ct-era-1789",
+      "proposed_era_title": "Constitutional Shifts & Early Factory Towns",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1815",
+      "year": 1815,
+      "era_id": "ct-era-1815",
+      "proposed_era_title": "Post-Napoleonic Order & Gaslit Streets",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1848",
+      "year": 1848,
+      "era_id": "ct-era-1848",
+      "proposed_era_title": "Telegraph Networks & Urban Upheaval",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1854",
+      "year": 1854,
+      "era_id": "ct-era-1854",
+      "proposed_era_title": "Sanitary Reform, Cholera Mapping & Global Ports",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1869",
+      "year": 1869,
+      "era_id": "ct-era-1869",
+      "proposed_era_title": "Suez Canal, Transcontinental Rail & Meiji Restoration",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1889",
+      "year": 1889,
+      "era_id": "ct-era-1889",
+      "proposed_era_title": "Electrification, Steel Skyscrapers & World's Fairs",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1903",
+      "year": 1903,
+      "era_id": "ct-era-1903",
+      "proposed_era_title": "Powered Flight, Internal Combustion & Mass Transit",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1914",
+      "year": 1914,
+      "era_id": "ct-era-1914",
+      "proposed_era_title": "Industrialized Global Conflict & Radio Dawn",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1929",
+      "year": 1929,
+      "era_id": "ct-era-1929",
+      "proposed_era_title": "Art Deco Metropolises & Global Economic Shock",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1945",
+      "year": 1945,
+      "era_id": "ct-era-1945",
+      "proposed_era_title": "Atomic Threshold & Post-War Urban Reconstruction",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1957",
+      "year": 1957,
+      "era_id": "ct-era-1957",
+      "proposed_era_title": "Space Age Dawn, Suburbia & Container Shipping",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1969",
+      "year": 1969,
+      "era_id": "ct-era-1969",
+      "proposed_era_title": "Moon Landing, ARPANET & Counterculture Cities",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-1989",
+      "year": 1989,
+      "era_id": "ct-era-1989",
+      "proposed_era_title": "Fall of the Berlin Wall & Early Personal Computing",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-2001",
+      "year": 2001,
+      "era_id": "ct-era-2001",
+      "proposed_era_title": "Globalization Peak & Digital Connectivity",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-2008",
+      "year": 2008,
+      "era_id": "ct-era-2008",
+      "proposed_era_title": "Smartphone Ubiquity & Megacity Tipping Point",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-2020",
+      "year": 2020,
+      "era_id": "ct-era-2020",
+      "proposed_era_title": "Remote Work Shift & Bio-Resilient Urban Design",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-2025",
+      "year": 2025,
+      "era_id": "ct-era-2025",
+      "proposed_era_title": "Generative AI Infrastructure & Microgrid Cities",
+      "theme_verification_status": "pending",
+      "evidence_type": "research_prompt",
+      "source_ids": [],
+      "cities": {}
+    },
+    {
+      "waypoint_id": "CT-2027",
+      "year": 2027,
+      "era_id": "ct-era-2027",
+      "proposed_era_title": "Autonomous Transit, Climate-Adaptive Architecture & Today",
+      "theme_verification_status": "pending",
+      "evidence_type": "future_scenario",
+      "source_ids": [],
+      "cities": {}
+    }
+  ]
+}
