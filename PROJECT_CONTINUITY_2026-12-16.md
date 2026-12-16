@@ -1,5 +1,8 @@
 # Mountain Top — continuity checkpoint, 2026-12-16
 
+
+**Editorial release requirement (2026-12-16):** Read [CONTENT_CURRICULUM_STANDARD.md](CONTENT_CURRICULUM_STANDARD.md). Every chapter must engage young learners through a compelling human question, meaningful evidence-mapped stories and objects, comparison and inquiry; expose scholar-level sources and uncertainty. Independent editorial acceptance is required alongside visual, academic and browser QA. London 1475 exemplar is a draft, not new verified research. Preserve existing gates, evidence and $0 incremental spend.
+
 ## Design escalation and agent instruction checkpoint (2026-12-16)
 Every existing workflow must read current EXECUTION.md, CHRONO_TWIN_INTEGRATION.md, EXPERIENCE_DESIGN.md, ACADEMIC_EVIDENCE_STANDARD.md, LONDON_RUNBOOK.md and issue #1; use AGENTS.md as the repository entry point. Creative direction: a museum exhibit for young learners and scholars, not a KPI dashboard. Research owns source-backed claims and age-appropriate narrative; Creative owns coherent original stage composition and object mapping; Progress/Engineering owns canonical implementation, screenshots and browser evidence; Review owns independent acceptance and documented defects. Plato coordinates unique work IDs and avoids concurrent duplicate edits. No separate application, new agents, paid services or cadence changes. London 1475 first.
 
