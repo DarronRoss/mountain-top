@@ -1,5 +1,9 @@
 # Mountain Top — continuity checkpoint, 2026-12-16
 
+## Design escalation and agent instruction checkpoint (2026-12-16)
+Every existing workflow must read current EXECUTION.md, CHRONO_TWIN_INTEGRATION.md, EXPERIENCE_DESIGN.md, ACADEMIC_EVIDENCE_STANDARD.md, LONDON_RUNBOOK.md and issue #1; use AGENTS.md as the repository entry point. Creative direction: a museum exhibit for young learners and scholars, not a KPI dashboard. Research owns source-backed claims and age-appropriate narrative; Creative owns coherent original stage composition and object mapping; Progress/Engineering owns canonical implementation, screenshots and browser evidence; Review owns independent acceptance and documented defects. Plato coordinates unique work IDs and avoids concurrent duplicate edits. No separate application, new agents, paid services or cadence changes. London 1475 first.
+
+
 This is a planning and handoff record, not a release or change to application code. Existing EXECUTION.md, ACADEMIC_EVIDENCE_STANDARD.md, EXPERIENCE_DESIGN.md, LONDON_RUNBOOK.md and issue #1 govern execution. Read them before work. Preserve the December 11 Start Here handoff and four role prompts; do not replace established instructions or restart planning.
 
 Sponsor direction: consolidate all accessible project history, prior literature, deliverables, feedback and visual concepts; maintain a city/state evidence workbook; make a visually compelling friend-review concept deck. Teach generational sacrifice, migration, historical living conditions and realistic next-generation opportunity; test rather than assume US relative advantage. Include Indigenous histories, forced migration, exclusions and setbacks. King Philip’s War is a proposed teaching case, pending evidence review.
