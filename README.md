@@ -1,5 +1,8 @@
 # Project Mountain Top
 
+
+**Editorial release requirement (2026-12-16):** Read [CONTENT_CURRICULUM_STANDARD.md](CONTENT_CURRICULUM_STANDARD.md). Every chapter must engage young learners through a compelling human question, meaningful evidence-mapped stories and objects, comparison and inquiry; expose scholar-level sources and uncertainty. Independent editorial acceptance is required alongside visual, academic and browser QA. London 1475 exemplar is a draft, not new verified research. Preserve existing gates, evidence and $0 incremental spend.
+
 A free educational history and human opportunity experience. Chrono-Twin is the paired-city museum experience architecture. Current production: London 1475, then the approved city sequence. Existing public application: https://darronross.github.io/mountain-top/carousel.html (not the completed Chrono-Twin release).
 
 ## Start here
