@@ -1,0 +1,15 @@
+# Mountain Top — continuity checkpoint, 2026-12-16
+
+This is a planning and handoff record, not a release or change to application code. Existing EXECUTION.md, ACADEMIC_EVIDENCE_STANDARD.md, EXPERIENCE_DESIGN.md, LONDON_RUNBOOK.md and issue #1 govern execution. Read them before work. Preserve the December 11 Start Here handoff and four role prompts; do not replace established instructions or restart planning.
+
+Sponsor direction: consolidate all accessible project history, prior literature, deliverables, feedback and visual concepts; maintain a city/state evidence workbook; make a visually compelling friend-review concept deck. Teach generational sacrifice, migration, historical living conditions and realistic next-generation opportunity; test rather than assume US relative advantage. Include Indigenous histories, forced migration, exclusions and setbacks. King Philip’s War is a proposed teaching case, pending evidence review.
+
+One director (Plato), four functional roles: historical research/data, experience/visual design, engineering/GitHub, independent historical and QA review. Roles are assignments, not confirmed autonomous agents. Use issue #1 for coordination and unique work IDs; no duplicate writes or self-approval. Each iteration should produce a reviewable evidence record, asset, test or code increment; if blocked record the specific dependency once. Preserve zero external spend and existing authorization gates.
+
+Scope: 25 city entries and 50 states; production matrix 1475–2025 at 25-year intervals, 1,725 planned location-year records, 5,175 planned household profiles. Public American-first timeline 1400–2025 plus 2026 epilogue remains distinct. Modern assistance model requires reconciliation of household archetype versions. London 1475 first, then subsequent London checkpoints and Plymouth/Boston per approved gates. No fabricated observations or implied independent review.
+
+Current bottleneck: London 1475 has three draft briefs/assets, zero accepted illustrations, last reported 0/51 verified household fields, zero matched wage/cost pairs; actual application browser QA and deployment verification pending. Synthetic browser smoke test is not application acceptance. Reconcile master workbook with canonical evidence registry. Preserve prior visual assets and prototypes; label reconstructions. No new application or framework migration.
+
+For daily review: show the existing canonical carousel and clearly label draft versus accepted content; report only changes, evidence links, tests, next dependency and acceptance status. Do not count repeated planning as production.
+
+Archive coverage is partial, not a verbatim transcript. Master Control workbook v1 is a planning ledger, not a validated historical database. See December 11 handoff and issue #1 for detailed role prompts.
