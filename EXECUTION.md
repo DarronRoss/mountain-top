@@ -1,5 +1,8 @@
 # Mountain Top — execution control
 
+
+**Editorial release requirement (2026-12-16):** Read [CONTENT_CURRICULUM_STANDARD.md](CONTENT_CURRICULUM_STANDARD.md). Every chapter must engage young learners through a compelling human question, meaningful evidence-mapped stories and objects, comparison and inquiry; expose scholar-level sources and uncertainty. Independent editorial acceptance is required alongside visual, academic and browser QA. London 1475 exemplar is a draft, not new verified research. Preserve existing gates, evidence and $0 incremental spend.
+
 ## Current governing execution directive — 2026-12-16
 Read [AGENTS.md](AGENTS.md), [CHRONO_TWIN_INTEGRATION.md](CHRONO_TWIN_INTEGRATION.md), [PROJECT_CONTINUITY_2026-12-16.md](PROJECT_CONTINUITY_2026-12-16.md), [EXPERIENCE_DESIGN.md](EXPERIENCE_DESIGN.md), [ACADEMIC_EVIDENCE_STANDARD.md](ACADEMIC_EVIDENCE_STANDARD.md), [LONDON_RUNBOOK.md](LONDON_RUNBOOK.md) and issue #1. Supersedes older conflicting navigation and aesthetic descriptions only. Preserve American-first and locked London-first city sequence, canonical app, evidence registry, 23 regular city chapters and additional planning-only 28 milestone lens. Sponsor requires museum-grade visual composition, not generic card/dashboard layout; real browser screenshots and independent visual/academic acceptance required. Existing logs are historical, not current claims. Advance first feasible London 1475 gate; no duplicate planning, self-approval, new application, migration, paid services or cadence change.
 
