@@ -1,5 +1,8 @@
 # Mountain Top — Chrono-Twin integration | 2026-12-16
 
+
+**Editorial release requirement (2026-12-16):** Read [CONTENT_CURRICULUM_STANDARD.md](CONTENT_CURRICULUM_STANDARD.md). Every chapter must engage young learners through a compelling human question, meaningful evidence-mapped stories and objects, comparison and inquiry; expose scholar-level sources and uncertainty. Independent editorial acceptance is required alongside visual, academic and browser QA. London 1475 exemplar is a draft, not new verified research. Preserve existing gates, evidence and $0 incremental spend.
+
 ## Creative quality escalation (2026-12-16)
 The governing design standard is now [EXPERIENCE_DESIGN.md — museum-grade Chrono-Twin](EXPERIENCE_DESIGN.md). The sponsor rejects generic dashboard visuals; prioritize original immersive scenes, aligned human comparison and a restrained museum interface. Eight pillars are navigation/semantic groups, not eight mandatory tiles. Youth and scholar modes share the same evidence, with progressive disclosure. Design review requires actual desktop/390px/TV captures, both scene and drawer, before/after comparison, documented visual faults and independent review. Preserve historical fidelity, existing runbooks, release gates, canonical app and zero incremental spend. CT1 first; no speculative framework migration or competing prototype.
 
