@@ -5,6 +5,8 @@ No package installation or hosted CI is performed by this script.
 from functools import partial
 from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
 from pathlib import Path
+from shutil import which
+import os
 from threading import Thread
 from playwright.sync_api import sync_playwright, expect
 
@@ -14,7 +16,8 @@ Thread(target=server.serve_forever, daemon=True).start()
 url = f"http://127.0.0.1:{server.server_port}/carousel.html"
 try:
     with sync_playwright() as p:
-        browser = p.chromium.launch()
+        executable = os.environ.get("MOUNTAIN_TOP_CHROMIUM") or which("chromium") or which("chromium-browser")
+        browser = p.chromium.launch(**({"executable_path": executable} if executable else {}))
         page = browser.new_page(viewport={"width": 1440, "height": 900})
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
