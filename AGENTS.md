@@ -1,4 +1,7 @@
 # Mountain Top — agent operating instructions
+
+
+**Editorial release requirement (2026-12-16):** Read [CONTENT_CURRICULUM_STANDARD.md](CONTENT_CURRICULUM_STANDARD.md). Every chapter must engage young learners through a compelling human question, meaningful evidence-mapped stories and objects, comparison and inquiry; expose scholar-level sources and uncertainty. Independent editorial acceptance is required alongside visual, academic and browser QA. London 1475 exemplar is a draft, not new verified research. Preserve existing gates, evidence and $0 incremental spend.
 Current 2026-12-16. Sponsor: Darron Ross. Coordinator: Plato. Original educational museum experience for youth and scholars. Zero incremental spend. Existing role assignments and automations, not a new swarm.
 
 ## Mandatory reading, in order
