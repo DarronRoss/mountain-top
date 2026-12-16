@@ -1,4 +1,9 @@
 # Mountain Top — Academic evidence charter
+
+## Chrono-Twin curriculum and evidence amendment (2026-12-16)
+[Integration specification](CHRONO_TWIN_INTEGRATION.md) adds an event-based 28-stop lens from 1425–2027 to the existing regular tracks; [registry](data/chrono-twin-waypoints.json) is planning-only. Keep actual observation dates distinct from display waypoints; 2027 is future scenario, not historical evidence. Historical themes are research prompts requiring chronology and geographic review. Keep historic city identity, boundaries and polities explicit (e.g. no Kyoto/Tokyo or Florence/Rome equivalence).
+Each object/hotspot, POV, narrative, chart and badge must link exact evidence records or be marked interpretation/composite/unavailable. Primary-source micro-vignettes <=60 words for authored narrative; quotation is genuinely sourced and licensed or omitted. Never fabricate a quote, audio reenactment presented as actual recording, statistical scores or inferred household ranks. Show age-appropriate plain-language story first, scholar-level citations, alternative interpretations, uncertainty and transformations on demand. AP history skills: sourcing, contextualization, comparison, causation, continuity/change; not endorsement. Preserve 17 household measures and 50-state assistance research; do not replace them with the eight interface categories. Comparable metric direction only; no civilization winner. Graphs require compatible units and observation scope, missing gaps visible. No automatic interpolation of missing centuries. Independent evidence reviewer approves each new claim or marks it pending. All existing source and release rules remain.
+
 Version 1.1 | 2026-12-11 | $0 spending authorization
 
 Revision 1.1: reconciles timeline and American-first default with the sponsor-approved execution control; supersedes the original 1475 start without changing evidence requirements.
