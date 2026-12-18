@@ -1,0 +1,7 @@
+# Wave 1 visual review preview
+
+Open `carousel.html?preview=wave1` on this branch. The release path on main is unchanged. Design only: London/Patuxet opens with art on both sides; the paired timeline has 23 positions (1475–2025). The 1625 London/Patuxet route switches the right side to a modern photograph of a Plymouth colony reconstruction; it does not turn the London image into a 1625 scene. Assets retain their actual concept periods at all year settings. None is accepted household imagery. Boston and Williamsburg do not yet have distinct images. Jamestown, Amsterdam and Paris use a labeled London comparison reference.
+
+The five WebP concept assets came from the December 17 sponsor-facing TV reel; illustrative AI-assisted artwork, not archival. `plymouth.webp` is a derivative of Marco Almbauer's 2017 [public-domain photograph](https://commons.wikimedia.org/wiki/File:Plimoth_Plantation_at_Plymouth.jpg#Licensing), depicting a modern reconstruction at a different site. The Patuxet image is a landscape concept, not a reconstructed historical settlement.
+
+Actual Chromium: each of 23 date controls visited on five routes, at 390×844, 1440×900 and 1920×1080; images decoded; phone Both, swap, notes, Escape/focus restoration and desktop Full screen verified. No physical TV test. No new evidence or release. Next: commission evidence-scoped, stylistically matched date-specific sets, keeping unsupported intervals clearly labeled; first London and Patuxet/Plymouth with Boston treated separately.
