@@ -65,23 +65,77 @@ body[data-concept="on"] #historical-app,body[data-concept="on"]>header{display:n
 #cx-drawer{inset:0 0 0 auto}.cx-dialog-close{float:right}
 @media(max-width:700px){.cx-views{display:flex;margin:0 0 8px}.cx-stages{grid-template-columns:minmax(0,1fr)}.cx-stages[data-focus="0"] article:nth-child(2),.cx-stages[data-focus="1"] article:nth-child(1){display:none}.cx-caption button{min-height:36px;padding:5px 8px}.cx-routes button{padding:5px 8px}.cx-tools{display:block}.cx-range{margin:0 0 8px}}
 
-</style></head><body><header><div class="brand"><b>▲</b> MOUNTAIN TOP <span class="sub"> / Humanity through time</span></div><div><a href="?preview=wave1">Wave 1 visual preview</a> · <a href="./">Original site</a></div></header><main id="concept" hidden aria-labelledby="cx-title">
+
+/* Wave 1 museum mode; scoped to the review-only entry point. */
+#concept{--ink:#0c181c;--paper:#f7ecd4;--gold:#d8b875;--sea:#b9e8db;--rust:#ffb79c;max-width:1600px;padding:clamp(12px,2.5vw,38px);margin:auto}
+body[data-concept=on]{background:radial-gradient(ellipse at 50% 12%,#293f40,#14262c 46%,#0a151a 95%)}
+#concept .cx-stage{background:#112229;border:1px solid #607270;display:flex;align-items:stretch;flex-direction:column;min-width:0;min-height:0;padding:clamp(10px,1.5vw,22px);border-radius:16px;aspect-ratio:auto;overflow:hidden;position:relative}
+#concept .cx-stage::after{display:none}
+#concept .cx-label{color:var(--gold);text-transform:uppercase;letter-spacing:.15em;font-size:.72rem;font-weight:800}
+#concept .cx-stage h2{margin:4px 0 1px;font:clamp(23px,3.2vw,44px)/1.05 Georgia,serif;color:var(--paper)}
+#concept .cx-stagehead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+#concept .cx-counter{font-variant-numeric:tabular-nums;color:#c5d6d3;font-size:.75rem}
+#concept .cx-legend{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 10px;margin:12px 0 18px;padding:0;list-style:none}
+#concept .cx-status,#cx-drawer .cx-status{font-size:.7rem;padding:4px 7px;border-radius:4px;border:1px solid #aebfbb80;color:#e2eeeb;font-weight:700;background:#1d3035;display:inline-block;line-height:1.3}
+#concept .cx-status[data-code=period],#cx-drawer .cx-status[data-code=period]{border-color:#75b5a9;color:#b5e3d8}
+#concept .cx-status[data-code=context],#cx-drawer .cx-status[data-code=context]{border-color:#b49b60;color:#ffe1a0}
+#concept .cx-status[data-code=later],#cx-drawer .cx-status[data-code=later]{border-color:#c17f66;color:#ffd0bd}
+#concept .cx-status[data-code=gap],#cx-drawer .cx-status[data-code=gap]{border-style:dashed;color:#d1dbdd}
+#concept .cx-reel{margin:12px 2px 4px;position:relative;isolation:isolate}
+#concept .cx-back{position:absolute;inset:9px 15px 18px;border:1px solid #ba9c6d88;border-radius:10px;background:linear-gradient(125deg,#364c4d,#243635);transform:rotate(-2.6deg);z-index:-2}
+#concept .cx-back+ .cx-back{transform:rotate(2deg);background:linear-gradient(145deg,#3d4a3b,#273636);z-index:-1}
+#concept .cx-hero{position:relative;z-index:1;width:100%;height:clamp(210px,23vw,357px);margin:0;border-radius:8px;border:1px solid #ad987d82;display:grid;grid-template-columns:minmax(0,1.2fr) minmax(132px,1fr);gap:0;padding:0;background:linear-gradient(130deg,#203a3d,#132228 78%);text-align:left;overflow:hidden}
+#concept .cx-hero:not(:has(img)){grid-template-columns:1fr}
+#concept .cx-stage img{position:static;width:100%;height:100%;object-fit:contain;min-height:0;display:block;animation:none;background:#09161a}
+#concept .cx-hero img{padding:7px;border-right:1px solid #cbb18045}
+#concept .cx-hero.cx-gap{grid-template-columns:1fr;background:linear-gradient(150deg,#1f3637,#142528)}
+#concept .cx-hero-inner{padding:clamp(11px,1.5vw,27px);display:flex;min-width:0;flex-direction:column;align-items:flex-start;justify-content:center;gap:7px;overflow-wrap:anywhere}
+#concept .cx-hero-inner strong{font:clamp(17px,2.6vw,36px)/1.05 Georgia,serif;color:var(--paper)}
+#concept .cx-hero-inner p{margin:0;color:#d5e1df;font-size:clamp(.72rem,1.1vw,1rem)}
+#concept .cx-hero-inner small{color:#e4ca97;font-weight:700;font-size:.72rem}
+#concept .cx-hero-inner .cx-journal{margin-top:2px;color:#c3e5db;font-size:.75rem;font-weight:700}
+#concept .cx-film{display:flex;gap:6px;align-items:stretch;padding:10px 3px 8px;overflow:auto;scroll-snap-type:x proximity}
+#concept .cx-film button{position:relative;display:flex;flex:0 0 clamp(78px,8vw,125px);flex-direction:column;align-items:flex-start;justify-content:flex-start;text-align:left;min-height:62px;scroll-snap-align:start;padding:5px 7px 7px;border-color:#74918e;border-radius:7px;background:#263e42;color:#f4eedf;font-size:.7rem;line-height:1.2;word-break:normal;overflow-wrap:anywhere}
+#concept .cx-film button:nth-child(4n+1){transform:translateY(2px) rotate(-1.6deg)}
+#concept .cx-film button:nth-child(4n+2){transform:translateY(-2px) rotate(.5deg)}
+#concept .cx-film button:nth-child(4n+3){transform:translateY(-1px) rotate(1.6deg)}
+#concept .cx-film button:nth-child(4n+4){transform:translateY(2px) rotate(.4deg)}
+#concept .cx-film button[aria-pressed=true]{transform:none;background:#f0d8a8;color:#1c272b;border-color:#fff1ca}
+#concept .cx-film button img{height:36px;padding:2px;margin:0 0 3px;border-radius:3px;object-fit:contain}
+#concept .cx-film button small{font-size:.64rem;color:inherit;margin-top:auto;opacity:.85}
+#concept .cx-rows{margin-top:5px;padding-top:4px;display:grid;gap:4px;border-top:1px solid #b6c0b477}
+#concept .cx-row{display:grid;grid-template-columns:minmax(100px,31%) 1fr;gap:8px;align-items:center;text-align:left;padding:5px 7px;min-height:34px;background:#1a3036;border-radius:5px;border:1px solid #54716d7d;color:#e8eeeb;font-size:.75rem;line-height:1.28}
+#concept .cx-row small{font-size:.68rem;color:#b8ccc8}
+#concept .cx-topic{color:#f1d7a3;font-weight:700}
+#concept .cx-topic svg,#cx-drawer .cx-topic svg{width:17px;height:17px;vertical-align:-4px;margin-right:4px;stroke:currentColor;fill:none;stroke-width:1.6}
+#concept .cx-row[data-proof]:hover{border-color:#ecd3a0}
+#concept .cx-route-caption{margin:0 0 5px;color:#bcd1cc;text-align:center;font-size:.78rem}
+#concept .cx-links{margin-top:7px}
+#concept .cx-intro{margin-bottom:5px}
+#cx-drawer .cx-limit{border-left:2px solid #cda86e;padding-left:12px;color:#e2d7bf}
+#cx-drawer .cx-prooflist{padding:12px 0;border-block:1px solid #ffffff26}
+#cx-drawer .cx-credit{color:#bdcecc}
+@media(prefers-reduced-motion:no-preference){#concept .cx-stage[data-cx-turn] .cx-reel,#concept .cx-hero[data-cx-focus-turn]{animation:cx-evidence-open .23s ease-out both}@keyframes cx-evidence-open{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}}
+@media(max-width:650px){#concept .cx-stage{padding:10px}#concept .cx-hero{height:228px;grid-template-columns:minmax(0,1.1fr) minmax(110px,1fr)}#concept .cx-status{font-size:.63rem}#concept .cx-legend{margin:8px 0 12px}#concept .cx-row{min-height:44px}#concept .cx-film button{min-width:98px}}
+
+</style></head><body><header><div class="brand"><b>▲</b> MOUNTAIN TOP <span class="sub"> / Humanity through time</span></div><div><a href="?preview=wave1">Wave 1 evidence carousel</a> · <a href="./">Original site</a></div></header><main id="concept" hidden aria-labelledby="cx-title">
  <div class="cx-top"><span class="cx-mark">MOUNTAINTOP / WAVE 1</span><button id="cx-full">Full screen</button></div>
- <h1 id="cx-title">Two places. One timeline.</h1>
- <p class="cx-intro">Concept preview only. Move through 23 dates. Every image keeps its own date or period label, even when the timeline moves.</p>
+ <h1 id="cx-title">What would your family risk<br> for a chance at a better life?</h1>
+ <p class="cx-intro">Wave 1 review · Two galleries, one timeline. Turn the reel to inspect real sources, or select a fact to see its evidence.</p>
  <nav class="cx-routes" aria-label="Wave 1 routes">
   <button data-cx-route="0">London ↔ Patuxet</button><button data-cx-route="1">Patuxet / Plymouth</button><button data-cx-route="2">Jamestown</button><button data-cx-route="3">Amsterdam</button><button data-cx-route="4">Paris</button>
  </nav>
  <div class="cx-views" aria-label="Mobile scene selection"><button data-cx-focus="0">Left</button><button data-cx-focus="1">Right</button><button data-cx-focus="both">Both</button></div>
- <div class="cx-stages" id="cx-stages" data-focus="0"></div>
  <div class="cx-tools">
   <div class="cx-range"><button id="cx-prev" aria-label="Previous checkpoint">‹</button><span>1475</span><input id="cx-time" type="range" min="0" max="22" value="0" aria-label="Shared historical checkpoint"><span>2025</span><button id="cx-next" aria-label="Next checkpoint">›</button></div>
   <div class="cx-links"><strong id="cx-year" class="cx-current" aria-live="polite"></strong><label for="cx-jump">Jump to</label><select id="cx-jump" aria-label="Jump to a checkpoint"></select><button id="cx-swap">Swap sides</button></div>
  </div>
- <p class="cx-notes" id="cx-note"></p>
+ <p class="cx-route-caption" id="cx-note"></p>
+ <ul class="cx-legend" id="cx-legend" aria-label="Evidence status legend"></ul>
+ <div class="cx-stages" id="cx-stages" data-focus="0"></div>
  <div class="cx-links"><a href="https://darronross.github.io/mountain-top/carousel.html?wave=1" id="cx-historical">Open the historical prototype</a><a href="https://github.com/DarronRoss/mountain-top/pull/2">Review build on GitHub</a></div>
 </main>
-<dialog id="cx-drawer" aria-labelledby="cx-drawer-title"><button class="cx-dialog-close" id="cx-close" aria-label="Close scene notes">✕</button><div id="cx-detail"></div></dialog>
+<dialog id="cx-drawer" aria-labelledby="cx-drawer-title"><button class="cx-dialog-close" id="cx-close" aria-label="Close source details">✕</button><div id="cx-detail"></div></dialog>
 <main id="historical-app" class="wrap"><details class="wave-nav" id="wave-picker"><summary id="wave-picker-label">Choose a Wave 1 experience <span id="wave-picked"></span></summary><div class="wave-options"><p>Production sequence, not release status. Unavailable family evidence remains marked. Start in 1475; paired locations are separate historical places.</p><div class="actions"><button data-wave="0" aria-pressed="false">01 London</button><button data-wave="1" aria-pressed="false">02 Plymouth / Boston</button><button data-wave="2" aria-pressed="false">03 Jamestown / Williamsburg</button><button data-wave="3" aria-pressed="false">04 Amsterdam</button><button data-wave="4" aria-pressed="false">05 Paris</button></div><p><a href="https://github.com/DarronRoss/mountain-top/blob/main/EXECUTION.md">Execution record</a> · American experience preserved.</p></div></details><section class="timeline"><div class="year" id="year"></div><p id="subtitle">American life through time</p><p id="paired-note" class="paired-note" hidden>Two rotating stages · one synchronized historical year</p><div class="timebar"><button id="prev" aria-label="Previous era">‹</button><span id="timeStart">1400</span><input id="time" type="range" min="0" max="26" aria-label="Historical year"><span id="timeEnd">2026</span><button id="next" aria-label="Next era">›</button></div><div class="actions"><button data-year="1625">1625</button><button data-year="1800">1800</button><button data-year="1900">1900</button><button data-year="2025">Today</button><button id="mode" aria-pressed="false">Compare countries ›</button><button id="swap" hidden>⇄ Swap</button></div></section><div id="comparison" class="compare" aria-live="polite"></div><div id="phone-stage-nav" class="phone-stage-nav" role="group" aria-label="Comparison scenes" hidden><span id="phone-year" class="phone-year" aria-hidden="true"></span><button data-phone-stage="0" aria-controls="stage-0" aria-pressed="true"></button><button data-phone-stage="1" aria-controls="stage-1" aria-pressed="false"></button><button data-phone-stage="both" aria-controls="stage-0 stage-1" aria-pressed="false">Both</button></div><section class="pair" id="pair"></section><p class="fine">Independent prototype · National benchmarks are not household estimates. Unverified or missing records are not filled with invented values.</p></main><dialog id="drawer" aria-labelledby="drawerTitle"><button class="close" id="close" aria-label="Close details">✕</button><div id="drawerContent"></div></dialog><script src="data/evidence.js"></script><script src="data/london-chapters.js"></script><script>
 function bindSceneImageFailures(){el("pair").querySelectorAll("img").forEach(img=>{let handled=false;const fail=()=>{if(handled)return;handled=true;const scene=img.closest(".scene");img.remove();const caption=scene?.querySelector(".sceneinfo p");if(caption)caption.textContent="Image unavailable; source record remains in Explore records.";const placeholder=scene?.querySelector(".placeholder");if(placeholder)placeholder.textContent="Image unavailable";};img.addEventListener("error",fail,{once:true});if(img.complete&&img.naturalWidth===0)fail();});}
 
@@ -156,44 +210,86 @@ function openDrawer(s,k){const r=records(s),p=photo(s);el("drawerContent").inner
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.phoneStage!==undefined){phoneStage=b.dataset.phoneStage;updatePhoneStage()}else if(b.dataset.wave!==undefined){openWave(+b.dataset.wave);el("wave-picker").open=false;el("wave-picker-label").focus()}else if(b.id==="mode"){clearWaveSelection();state.mode=state.mode==="us"?"compare":"us";if(state.mode==="us")state.side[0].p=0;render()}else if(b.id==="prev"){state.i=Math.max(timelineBounds(state.mode)[0],state.i-1);render()}else if(b.id==="next"){state.i=Math.min(timelineBounds(state.mode)[1],state.i+1);render()}else if(b.id==="swap"){state.side.reverse();render()}else if(b.id==="close")el("drawer").close();else if(b.dataset.year){state.i=years.indexOf(+b.dataset.year);render()}else if(b.dataset.class){const [s,c]=b.dataset.class.split(":").map(Number);state.side[s].c=c;render()}else if(b.dataset.chapter!==undefined)openDrawer(+b.dataset.chapter,"chapter");else if(b.dataset.visual!==undefined)openDrawer(+b.dataset.visual,"visual");else if(b.dataset.more!==undefined)openDrawer(+b.dataset.more);else if(b.dataset.detail){const [s,k]=b.dataset.detail.split(":");openDrawer(+s,k)}});
 document.addEventListener("change",e=>{if(e.target.dataset.place!==undefined){clearWaveSelection();state.side[+e.target.dataset.place].p=+e.target.value;render()}});el("time").addEventListener("input",e=>{state.i=+e.target.value;render()});render();if(new URLSearchParams(location.search).get("wave")==="1")openWave(0);
 </script><script>(() => {
-const q=(id)=>document.getElementById(id), params=new URLSearchParams(location.search);
-if (params.get('preview')!=='wave1' && !window.MT_OFFLINE_PREVIEW) return;
-const imgs=window.MT_CONCEPT_ART||{}, img=(k)=>imgs[k]||'assets/wave1-concept/'+k+'.webp';
-const dates=Array.from({length:23},(_,i)=>1475+i*25);
-const data={
- london:['London','Late medieval · c. 1475','A workshop and hearth','AI-assisted design study, not an archival image or a known household. Historical records in the evidence view are separate.', 'https://github.com/DarronRoss/mountain-top/blob/main/LONDON_RUNBOOK.md'],
- patuxet:['Patuxet / Plymouth region','Pre-contact landscape concept · no exact year','The shore before English settlement','This is a Wampanoag homeland landscape concept. It is not a known 1475 view, village plan, or portrait. Plymouth Colony and Boston are later, different contexts.','https://plimoth.org/plan-your-visit/explore-our-sites/historic-patuxet'],
- plymouth:['Plymouth, Massachusetts','Modern photo · 1625 chapter context','A reconstructed colonial village','Marco Almbauer, 2017; released into the public domain. The museum reconstruction is not on the original village site, and is not a photograph of 1625 or evidence for a particular income group.','https://commons.wikimedia.org/wiki/File:Plimoth_Plantation_at_Plymouth.jpg'],
- jamestown:['Jamestown','Early 1600s concept','Work by the James River','AI-assisted concept only. This is not Williamsburg and not a depiction of an identified family.','https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm'],
- amsterdam:['Amsterdam','c. 1650 concept','A canal-side workshop','AI-assisted concept only. The canal setting is a design study, not an exact address, documented family, or comparison of wages.','https://github.com/DarronRoss/mountain-top/blob/main/EXPERIENCE_DESIGN.md'],
- paris:['Paris','Late 1700s concept','An artisan’s street','AI-assisted concept only. The view is not a known street or an identified household.','https://github.com/DarronRoss/mountain-top/blob/main/EXPERIENCE_DESIGN.md']
+const q=id=>document.getElementById(id), params=new URLSearchParams(location.search);
+if(params.get('preview')!=='wave1'&&!window.MT_OFFLINE_PREVIEW)return;
+const dates=Array.from({length:23},(_,i)=>1475+i*25), places={london:'London',patuxet:'Patuxet',plymouth:'Plymouth Colony',boston:'Boston',jamestown:'Jamestown',williamsburg:'Williamsburg',amsterdam:'Amsterdam',paris:'Paris'};
+const status={period:['◆','Period source'],context:['◈','Nearby-year or place context'],later:['◷','Later account or reconstruction'],gap:['⊘','No comparable record']};
+const topics=[['Work & pay','M3 7h18v12H3zM8 7V4h8v3M3 12h18'],['Cost of living','M4 4h16v16H4zM8 8h8m-8 4h8m-8 4h4'],['Land & home','M2 11l10-8 10 8M5 9v11h14V9m-10 11v-6h6v6'],['Travel & risk','M2 18c4 4 6-4 10 0s6 4 10 0M6 14h12l3-3H3zM11 11V3l6 6h-6'],['Rights & belief','M12 3v17M5 20h14M4 7h16M7 7l-4 7h8zM17 7l-4 7h8z']];
+const art={
+ tower:'https://upload.wikimedia.org/wikipedia/commons/7/72/The_Tower_of_London_-_Poems_of_Charles%2C_Duke_of_Orleans_%28c.1500%29%2C_f.73_-_BL_Royal_MS_16_F_II.jpg',
+ coin:'https://collectionapi.metmuseum.org/api/collection/v1/iiif/32961/1411505/main-image',
+ plymouth:'assets/wave1-concept/plymouth.webp'
 };
-const routes=[
- ['london','patuxet','The opening pair uses a London concept and a Patuxet landscape. At 1625 the right side switches to a modern reconstruction photo, visibly labeled.'],
- ['patuxet','plymouth','Two different contexts in the same region: Indigenous homeland and a later colonial interpretation. Boston does not yet have a separate illustration in this preview.'],
- ['jamestown','london','Williamsburg will get its own scene. London is the clearly labeled visual reference on the other side.'],
- ['amsterdam','london','These are separately dated design studies, not evidence of the two places in the chosen year.'],
- ['paris','london','These are separately dated design studies, not evidence of the two places in the chosen year.']
-];
-let ix=Math.max(0,dates.indexOf(Number(params.get('year')))), route=Math.max(0,Math.min(4,Number.parseInt(params.get('route')||'0',10)||0)), swapped=false, focus='0', opener=null;
+const C={
+ tower:['The Tower and London Bridge','Illuminated manuscript','Late 15th century','British Library · Royal MS 16 F II, f.73r','context','Shows how the artist pictured the Tower and the city beyond.','Not an exact view of 1475 and not a worker’s home.','https://searcharchives.bl.uk/catalog/040-002107213',art.tower,'https://commons.wikimedia.org/wiki/File:The_Tower_of_London_-_Poems_of_Charles,_Duke_of_Orleans_(c.1500),_f.73_-_BL_Royal_MS_16_F_II.jpg'],
+ groat:['A London fourpence','Silver groat','1467–1468','Justine Philip / Museums Victoria · NU 251 · CC BY 4.0','context','This silver groat was minted in London. Its denomination was fourpence.','A coin’s denomination is not someone’s wage, purchase price, or household income.','https://collections.museumsvictoria.com.au/items/76828','https://collections.museumsvictoria.com.au/items/76828/media/376600/medium','https://creativecommons.org/licenses/by/4.0/'],
+ coin:['A gold rose noble','Coin','1461–1483','The Metropolitan Museum of Art · 22.122.8 · Gift of Bashford Dean, 1922','period','A surviving gold coin depicting Edward IV from the period.','The catalogue does not identify who used this coin or what a specific London family owned, earned, or could buy.','https://www.metmuseum.org/art/collection/search/32961',art.coin,'https://www.metmuseum.org/art/collection/search/32961'],
+ candle:['Iron candleholder','Object','15th century','London Museum · A2643','period','This iron object was made to hold a candle.','The record does not establish which household used it or how it was mounted. The collection image is link-only.','https://www.londonmuseum.org.uk/collections/v/object-33876/candle-holder/'],
+ thimble:['A sewing thimble','Object','Late medieval to early Tudor','London Museum · A3574','context','A surviving tool used in sewing.','The catalogue does not establish its exact year, the owner, or whether sewing was paid work. Collection image is link-only.','https://www.londonmuseum.org.uk/collections/v/object-36222/thimble/'],
+ shoe:['A leather shoe','Object','15th century','London Museum · object 405315','period','A surviving example of footwear from the period.','We do not know who wore it or how much they paid. The collection image is link-only.','https://www.londonmuseum.org.uk/collections/v/object-405315/leather-shoe/'],
+ wage:['London construction wages','Scholarly wage series','1457–1471','Steve Rappaport, Worlds within Worlds · Appendix 3, pp. 401–407','context','Mean skilled wage: 8 historical pence/day. Mean semi-skilled wage: 5 historical pence/day.','London construction only. Nominal period means, not exact 1475 figures, shepherds’ pay, household earnings, or purchasing power.','https://doi.org/10.1017/CBO9780511522772.013'],
+ digs:['Evidence beneath Plymouth','Archaeology exhibit','Material from multiple periods','Plimoth Patuxet Museums · History in a New Light','context','Archaeology recovers evidence from Wampanoag Patuxet and the early English settlement.','This exhibit is a collection lead, not a dated image or household record for 1475. No income tiers are inferred from it.','https://plimoth.org/uploaded/uploads/history-in-a-new-light.pdf'],
+ homesite:['The Historic Patuxet Homesite','Modern museum interpretation','Modern interpretation','Plimoth Patuxet Museums','later','The museum interprets Wampanoag domestic life and the wetu, or home.','Not a verified 1475 village view, a period photograph, or proof of one family’s property.','https://plimoth.org/plan-your-visit/explore-our-sites/historic-patuxet'],
+ recon:['A reconstructed Plymouth village','Modern photograph','Photographed in 2017','Marco Almbauer · Wikimedia Commons','later','Shows a present-day museum interpretation of the colonial village.','Not taken in 1625 or at the original settlement site; it cannot identify a household or economic class.','https://commons.wikimedia.org/wiki/File:Plimoth_Plantation_at_Plymouth.jpg',art.plymouth,'https://commons.wikimedia.org/wiki/File:Plimoth_Plantation_at_Plymouth.jpg#Licensing'],
+ parcels:['Planting parcels','Period event in a later manuscript','1623 event','Plimoth Patuxet Museums · Bradford excerpt','context','Bradford describes parcels allotted for planting for present use.','The passage does not establish 1625 property ownership or inheritance, household wealth, or Wampanoag land claims.','https://plimoth.org/yath/unit-3/as-precious-as-silver'],
+ bradford:['Bradford’s history of the colony','Retrospective manuscript','Writing began c. 1630','State Library of Massachusetts · Of Plimoth Plantation','later','An English colonist’s account of migration and settlement, written later.','Not neutral eyewitness evidence for every event, Wampanoag testimony, or an account of anyone’s odds of becoming wealthy.','https://www.mass.gov/info-details/bradfords-manuscript-of-plimoth-plantation'],
+ mourt:['A colonist’s account','Printed English account','Published 1622','Library of Congress · Mourt’s Relation','context','An English account published soon after the settlement records encounters and negotiations.','A colonial account is not a Wampanoag account. It does not establish income or property rights.','https://blogs.loc.gov/law/2017/03/the-treaty-that-made-thanksgiving/'],
+ slate:['Writing on a slate','Excavated object','Well context c. 1608–1610','Historic Jamestowne · James Fort’s first well','context','This surviving tablet carries letters and drawings.','The archaeological context is not the 1625 checkpoint or proof of who owned it. Collection image is link-only.','https://historicjamestowne.org/collections/artifacts/slate/'],
+ town:['The Town Hall on the Dam','Painting','1673','Rijksmuseum · Gerrit Berckheyde','context','A painter’s view of Dam Square and Amsterdam’s town hall.','A city view, not a household survey or a wage record. Dated 1673, not 1675.','https://www.rijksmuseum.nl/en/collection/object/The-Town-Hall-on-the-Dam-Amsterdam--316a2857135675d5776b135c7d8a01ce'],
+ carnival:['Street carnival in Paris','Painting','1757','Musée Carnavalet / Paris Musées · P1744 · Étienne Jeaurat','context','Shows how Jeaurat represented a specific carnival occasion.','Not a typical working day or a household income source. The actual painting date is 1757.','https://parismuseescollections.paris.fr/en/musee-carnavalet/oeuvres/street-carnival-in-paris'],
+ declaration:['Declaration of Independence','Founding document','1776','U.S. National Archives · Record Group 360','context','Announced a break from Britain and articulated liberty and the pursuit of happiness.','Not from 1775, not a local Boston or Plymouth statute, and did not ensure all people could exercise the rights it declared.','https://www.archives.gov/milestone-documents/declaration-of-independence'],
+ faith:['First Amendment','Constitutional amendment','Ratified 1791','U.S. National Archives · Bill of Rights','context','Established constitutional protections including religious exercise and limits on establishment.','Not part of the Declaration, and not a claim that everyone enjoyed those rights equally.','https://www.archives.gov/milestone-documents/bill-of-rights']
+};
+const routes=[['london','patuxet'],['patuxet','plymouth'],['jamestown','williamsburg'],['amsterdam','london'],['paris','london']];
+const cache={
+ 'london:1475':[['tower','groat','coin','candle','shoe','thimble','wage'],{0:['5d and 8d / day','Construction period means · 1457–1471','wage'],2:['Lighting and footwear survive','Objects, not an identified household','candle']}],
+ 'london:1500':[['tower'],{}],
+ 'patuxet:1475':[['digs','homesite'],{2:['Wampanoag homeland','Museum context, not a dated 1475 household','homesite']}],
+ 'patuxet:1625':[['digs','homesite','mourt'],{2:['Read the Indigenous and colonial records separately','Archaeology and museum interpretation','digs']}],
+ 'plymouth:1625':[['recon','parcels','bradford','mourt','digs'],{2:['Planting parcels, not inheritance','1623 event · nearby-year context','parcels'],3:['An account of the voyage and settlement','Later English account · author’s perspective','bradford']}],
+ 'plymouth:1775':[['declaration','faith'],{4:['Independence and religious liberty','National texts · 1776 and 1791 · not 1775','declaration']}],
+ 'jamestown:1625':[['slate'],{}],
+ 'amsterdam:1675':[['town'],{}],
+ 'paris:1750':[['carnival'],{}]
+};
+let ix=Math.max(0,dates.indexOf(+params.get('year'))),route=Math.min(4,Math.max(0,parseInt(params.get('route'),10)||0)),swapped=false,focus='0',active={},opener=null;
 const stage=q('cx-stages'), slider=q('cx-time'), jump=q('cx-jump'), dialog=q('cx-drawer');
 for(const yr of dates)jump.add(new Option(yr,yr));
-function pair(){const year=dates[ix],r=routes[route];const keys=[r[0],route===0&&year===1625?'plymouth':r[1]];return swapped?keys.reverse():keys}
-function paint(){
- const yr=dates[ix], keys=pair();
- q('cx-year').textContent=yr+' · '+(ix+1)+' / '+dates.length;slider.value=ix;slider.setAttribute('aria-valuetext',String(yr));jump.value=yr;q('cx-prev').disabled=ix===0;q('cx-next').disabled=ix===dates.length-1;
- stage.dataset.focus=focus;
- if(stage.dataset.pair!==keys.join(',')){stage.dataset.pair=keys.join(',');stage.innerHTML=keys.map((k,i)=>{const d=data[k];return '<article class="cx-stage"><img src="'+img(k)+'" alt="'+d[2]+'"><span class="cx-badge">'+(k==='plymouth'?'MODERN RECONSTRUCTION PHOTO':'ILLUSTRATIVE CONCEPT')+'</span><div class="cx-caption"><p><strong>'+d[1]+'</strong></p><h2>'+d[0]+'</h2><p>'+d[2]+'</p><button data-cx-inspect="'+k+'" aria-label="Scene notes: '+d[0]+'">Scene notes ›</button></div></article>'}).join('');}
- q('cx-note').textContent=routes[route][2]+' Selected checkpoint: '+yr+'. No matching image is implied for unillustrated dates.';
- document.querySelectorAll('[data-cx-route]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===route)));
- document.querySelectorAll('[data-cx-focus]').forEach((b)=>{b.setAttribute('aria-pressed',String(b.dataset.cxFocus===focus));if(b.dataset.cxFocus!=='both')b.textContent=data[keys[+b.dataset.cxFocus]][0]});
+const tag=k=>'<span class="cx-status" data-code="'+k+'"><span aria-hidden="true">'+status[k][0]+'</span> '+status[k][1]+'</span>';
+q('cx-legend').innerHTML=Object.keys(status).map(k=>'<li>'+tag(k)+'</li>').join('');
+const topic=i=>'<span class="cx-topic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+topics[i][1]+'"/></svg>'+topics[i][0]+'</span>';
+const pair=()=>{const yr=dates[ix], keys=[...routes[route]];if(route===0&&yr===1625)keys[1]='plymouth';return swapped?keys.reverse():keys};
+function gallery(place, side, yr) {
+ const [cards,rows]=cache[place+':'+yr] || [[],{}];
+ const id=active[place]&&cards.includes(active[place])?active[place]:cards[0], d=C[id];
+ const hero=d?'<button class="cx-hero" data-cx-inspect="'+id+'" data-cx-place="'+place+'">'+(d[8]?'<img src="'+(window.MT_EVIDENCE_ART?.[id]||d[8])+'" alt="'+d[0]+'">':'')+'<span class="cx-hero-inner">'+tag(d[4])+'<small>'+d[2]+' · '+d[1]+'</small><strong>'+d[0]+'</strong><p>'+d[5]+'</p><span class="cx-journal">Inspect source ↗</span></span></button>':'<div class="cx-hero cx-gap"><div class="cx-hero-inner">'+tag('gap')+'<small>'+places[place]+' · '+yr+'</small><strong>No sourced visual for this stop</strong><p>This checkpoint stays open. It is not filled with a different place, year, or invented scene.</p></div></div>';
+ const strip=cards.length?'<div class="cx-film" role="group" aria-label="'+places[place]+' evidence reel">'+cards.slice(0,12).map(k=>{const c=C[k];return '<button data-cx-piece="'+k+'" data-cx-place="'+place+'" aria-pressed="'+(k===id)+'">'+(c[8]?'<img src="'+(window.MT_EVIDENCE_ART?.[k]||c[8])+'" alt="">':'')+'<strong>'+c[0]+'</strong><small>'+status[c[4]][0]+' '+c[2]+'</small></button>'}).join('')+'</div>':'';
+ const metrics='<div class="cx-rows" aria-label="'+places[place]+' comparison facts">'+topics.map((_,i)=>{const row=rows[i];return row?'<button class="cx-row" data-proof="'+row[2]+'" data-cx-place="'+place+'">'+topic(i)+'<span><strong>'+row[0]+'</strong><br><small>'+row[1]+' · inspect ↗</small></span></button>':'<div class="cx-row">'+topic(i)+'<small>⊘ No comparable record</small></div>'}).join('')+'</div>';
+ return '<article class="cx-stage" data-cx-turn><div class="cx-stagehead"><div><div class="cx-label">'+(side===0?'Gallery A':'Gallery B')+' · '+yr+'</div><h2>'+places[place]+'</h2></div><span class="cx-counter">'+cards.length+' '+(cards.length===1?'source':'sources')+' shown</span></div><div class="cx-reel">'+(d?'<div class="cx-back" aria-hidden="true"></div><div class="cx-back" aria-hidden="true"></div>':'')+hero+'</div>'+strip+metrics+'</article>';
 }
-function setYear(n){ix=Math.max(0,Math.min(dates.length-1,n));paint();}
-slider.oninput=()=>setYear(+slider.value);jump.onchange=()=>setYear(dates.indexOf(+jump.value));q('cx-prev').onclick=()=>setYear(ix-1);q('cx-next').onclick=()=>setYear(ix+1);q('cx-swap').onclick=()=>{swapped=!swapped;paint()};
-q('cx-full').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{q('cx-full').textContent='Use browser full screen';});else q('cx-full').textContent='Use browser full screen';};
+function paint(skip=false){
+ const yr=dates[ix],keys=pair();
+ q('cx-year').textContent=yr+' · '+(ix+1)+' / '+dates.length;slider.value=ix;slider.setAttribute('aria-valuetext',String(yr));jump.value=yr;q('cx-prev').disabled=ix===0;q('cx-next').disabled=ix===22;
+ stage.dataset.focus=focus;
+ if(!skip){stage.innerHTML=keys.map((k,i)=>gallery(k,i,yr)).join('');stage.querySelectorAll('img').forEach(img=>{const fail=()=>{if(img.parentElement?.classList.contains('cx-hero')){const note=img.parentElement.querySelector('.cx-journal');if(note)note.textContent='Image unavailable · inspect source ↗';}img.remove();};img.addEventListener('error',fail,{once:true});if(img.complete&&!img.naturalWidth)fail();});}
+ q('cx-note').textContent=route===0&&yr===1625?'London and Plymouth Colony are compared at the same checkpoint. Plymouth’s museum photograph is from 2017. Missing is not zero.':'Shared checkpoint, separately dated sources. Missing is not zero. These galleries do not imply matched pay, land, or freedoms.';
+ document.querySelectorAll('[data-cx-route]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===route)));
+ document.querySelectorAll('[data-cx-focus]').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.cxFocus===focus));if(b.dataset.cxFocus!=='both')b.textContent=places[keys[+b.dataset.cxFocus]]});
+}
+function open(used,id,place){
+ const d=C[id], rows=(cache[place+':'+dates[ix]]||[[],{}])[1];
+ const links=Object.entries(rows).filter(([i,row])=>row[2]===id);
+ opener=used;
+ q('cx-detail').innerHTML='<h2 id="cx-drawer-title">'+d[0]+'</h2>'+tag(d[4])+'<p><strong>'+d[1]+' · '+d[2]+'</strong></p><p class="cx-credit">'+d[3]+'</p><h3>What this supports</h3><p>'+d[5]+'</p><p class="cx-limit"><strong>What it doesn’t show:</strong> '+d[6]+'</p><p class="cx-prooflist">'+(links.length?links.map(([i,row])=>topic(+i)+' · '+row[0]).join('<br>'):'Gallery context only · no comparison value comes from this item.')+'</p><p><a href="'+d[7]+'" target="_blank" rel="noopener noreferrer">Open collection or source ↗</a></p>'+(d[9]?'<p><a href="'+d[9]+'" target="_blank" rel="noopener noreferrer">Media credit & reuse ↗</a></p>':'');
+ dialog.showModal();
+}
+function setYear(n){const next=Math.max(0,Math.min(22,n));if(next!==ix){active={};ix=next;paint();}}
+slider.oninput=()=>setYear(+slider.value);jump.onchange=()=>setYear(dates.indexOf(+jump.value));q('cx-prev').onclick=()=>setYear(ix-1);q('cx-next').onclick=()=>setYear(ix+1);q('cx-swap').onclick=()=>{swapped=!swapped;if(focus!=='both')focus=focus==='0'?'1':'0';paint();};
+q('cx-full').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{q('cx-full').textContent='Use browser full screen'});else q('cx-full').textContent='Use browser full screen';};
 q('cx-close').onclick=()=>dialog.close();dialog.onclose=()=>opener?.focus();
-q('concept').addEventListener('click',(e)=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.cxRoute!==undefined){route=+b.dataset.cxRoute;swapped=false;focus='0';paint()}if(b.dataset.cxFocus!==undefined){focus=b.dataset.cxFocus;paint()}if(b.dataset.cxInspect){const d=data[b.dataset.cxInspect];opener=b;q('cx-detail').innerHTML='<h2 id="cx-drawer-title">'+d[0]+'</h2><p><strong>'+d[1]+'</strong></p><p>'+d[3]+'</p><p><a href="'+d[4]+'">Context and sources ›</a></p>';dialog.showModal();}});
-document.addEventListener('keydown',(e)=>{if(dialog.open||e.target.matches('input,select,button,a')||!(e.key==='ArrowLeft'||e.key==='ArrowRight'))return;e.preventDefault();setYear(ix+(e.key==='ArrowRight'?1:-1));});
+function selectPiece(place,id){active[place]=id;paint();const b=stage.querySelector('[data-cx-piece="'+id+'"][data-cx-place="'+place+'"]');b?.focus({preventScroll:true});b?.scrollIntoView({block:'nearest',inline:'nearest'});}
+q('concept').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.cxRoute!==undefined){route=+d.cxRoute;swapped=false;focus='0';active={};paint();}else if(d.cxFocus!==undefined){focus=d.cxFocus;paint(true);}else if(d.cxPiece){selectPiece(d.cxPlace,d.cxPiece);}else if(d.cxInspect){open(b,d.cxInspect,d.cxPlace);}else if(d.proof){active[d.cxPlace]=d.proof;paint();open(stage.querySelector('[data-proof="'+d.proof+'"][data-cx-place="'+d.cxPlace+'"]'),d.proof,d.cxPlace);}});
+document.addEventListener('keydown',e=>{if(dialog.open||!(e.key==='ArrowLeft'||e.key==='ArrowRight'))return;const off=e.key==='ArrowRight'?1:-1;if(e.target.matches('[data-cx-piece]')){const items=[...e.target.parentElement.querySelectorAll('button')],i=items.indexOf(e.target),n=items[i+off];if(n){e.preventDefault();selectPiece(n.dataset.cxPlace,n.dataset.cxPiece);}return;}if(e.target.matches('input,select,button,a'))return;e.preventDefault();setYear(ix+off);});
 document.body.dataset.concept='on';q('concept').hidden=false;paint();
 })();
 </script></body></html>
