@@ -1,0 +1,81 @@
+{
+  "schema": 1,
+  "status": "Independent source and scope checks passed for private link-only draft; not approved imagery, household metrics, or public release.",
+  "rowFields": [
+    "slug",
+    "city",
+    "checkpoint",
+    "geography",
+    "title",
+    "actualDate",
+    "institution",
+    "url",
+    "claim",
+    "limits",
+    "topic",
+    "dateStatus",
+    "alternate"
+  ],
+  "rows": {
+    "06:1750": [
+      "philadelphia",
+      "Philadelphia",
+      1750,
+      "Philadelphia and surrounding area, Province of Pennsylvania",
+      "A map of Philadelphia and its surroundings",
+      "1752",
+      "Library of Congress Geography and Map Division",
+      "https://www.loc.gov/item/98690000",
+      "A published map by Nicholas Scull and colleagues depicts the region and includes a State House view; the catalog indexes landowners.",
+      "A selective map made two years after the checkpoint, not a census, representative land-ownership record or household wealth measure.",
+      "home",
+      "context",
+      "https://www.loc.gov/resource/g3824p.ct000294/?st=list"
+    ],
+    "07:1750": [
+      "new-york",
+      "New York City",
+      1750,
+      "Colonial New York City (not the modern five boroughs)",
+      "Wards and landmarks on a colonial map",
+      "Circa 1755 publication",
+      "Library of Congress Geography and Map Division",
+      "https://www.loc.gov/item/73691802/",
+      "A plan from Francis W. Maerschalck’s survey outlines wards and indexes points of interest.",
+      "A nearby-year colonial map, not a record of access to public services, who lived in each ward or household wealth.",
+      "home",
+      "context",
+      "https://www.loc.gov/resource/g3804n.ar110100/"
+    ],
+    "08:1750": [
+      "charleston",
+      "Charleston",
+      1750,
+      "Charles Town and James Island, Province of South Carolina",
+      "A map of Charles Town and its harbor",
+      "1747 map; society’s copy from a 1752 atlas",
+      "South Carolina Historical Society",
+      "https://schistory.org/exhibit/a-marriage-of-science-artistry/",
+      "Emanuel Bowen’s map depicts the town walls and Fort Johnson on James Island.",
+      "The Historical Society says the depiction was already outdated by 1747. It shows a cartographer’s presentation, not infrastructure confirmed in 1750, commerce volumes or household life.",
+      "travel",
+      "context",
+      "https://www.davidrumsey.com/maps5919.html"
+    ],
+    "09:1750": [
+      "new-orleans",
+      "New Orleans",
+      1750,
+      "New Orleans, French Louisiana",
+      "A plan of the colonial town",
+      "1759 publication showing a plan dated 1720 in the title",
+      "Library of Congress Geography and Map Division",
+      "https://www.loc.gov/item/74692199/",
+      "Thomas Jefferys’s published plan labels institutions including a hospital, convent and jail and depicts the town layout.",
+      "Publication postdates the checkpoint and cites an earlier plan. It does not show conditions in 1750, access to institutions or household wealth.",
+      "home",
+      "context",
+      null
+    ]
+  }
+}
