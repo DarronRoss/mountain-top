@@ -68,7 +68,7 @@ concurrency:
 
 jobs:
   profile-contracts:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     outputs:
       dashboard_json: ${{ steps.emit-dashboard.outputs.dashboard_json }}
@@ -125,7 +125,7 @@ jobs:
           key: mountain-top-pipeline-${{ github.run_id }}
 
   global-contracts:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -159,7 +159,7 @@ jobs:
           test "${{ steps.inventory.outcome }}" = success
 
   browser-regression:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
@@ -174,7 +174,7 @@ jobs:
 
   public-source-refresh:
     if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_public_sources)
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     outputs:
       status: ${{ steps.emit-refresh.outputs.status }}
