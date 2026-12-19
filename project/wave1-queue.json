@@ -128,6 +128,42 @@
       "title": "Prevent a false city-rent comparison",
       "artifact": "project/handoffs/W1-REVIEW-02.md",
       "verify": "Compare London ONS and Boston Census metadata at 2025. Verify distinct periods, scopes, units, and mean vs median, and state why direct affordability ratios are not supported. Review, not app change."
+    },
+    {
+      "id": "W1-WEALTH-EARLY-01",
+      "role": "research",
+      "title": "Verify a first batch of five early household profile gaps",
+      "status": "ready",
+      "dependsOn": [],
+      "artifact": "project/handoffs/W1-WEALTH-EARLY-01.md",
+      "verify": "1475 in London, Patuxet/Wampanoag, Indigenous Tidewater, Amsterdam and Paris. Verify the most specific local source, eligible population and exclusion; use archival context only, no wealth P10 without observations."
+    },
+    {
+      "id": "W1-WEALTH-CARDS-01",
+      "role": "creative",
+      "title": "Map five source-linked objects to the bottom-tenth profile",
+      "status": "ready",
+      "dependsOn": [],
+      "artifact": "project/handoffs/W1-WEALTH-CARDS-01.md",
+      "verify": "Use original artefacts, work and homes. Every card needs actual image date and rights; images do not establish wealth rank. Deliver an evidence-caption table."
+    },
+    {
+      "id": "W1-WEALTH-AUDIT-01",
+      "role": "review",
+      "title": "Independently verify the Amsterdam P10 bound and state source extracts",
+      "status": "ready",
+      "dependsOn": [],
+      "artifact": "project/handoffs/W1-WEALTH-AUDIT-01.md",
+      "verify": "Compute 71,200 / 499,700 from CBS provisional 2025 and verify inequality direction. Recompute Michigan and Mississippi CPH-L-162 shares and cross-check 2024 SIPP Tables 4/4A. Audit no definitive historical or state P10 is inferred."
+    },
+    {
+      "id": "W1-WEALTH-INTEGRATE-01",
+      "role": "progress",
+      "title": "Validate the new research matrix and private profile pilot",
+      "status": "ready",
+      "dependsOn": [],
+      "artifact": "project/handoffs/W1-WEALTH-INTEGRATE-01.md",
+      "verify": "Verify exact 25-city and 50-state roster × 23 locations, record browser exact or static label, and test London 1475 unavailable, Amsterdam 2025 bound, Alaska SIPP suppression and both historical state rows. Do not overwrite previous receipt or deploy canonical Pages."
     }
   ]
 }
