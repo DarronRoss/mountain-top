@@ -11,6 +11,9 @@ Progress should use the revision-specific checker and stage small reviewed batch
 ## Pick the next real piece of work
 Use project/global-cities-queue.json on PR #2. The QA branch is qa/london-1475-accessibility-20261217 in DarronRoss/mountain-top. Keep canonical main, public Pages and the owner-private Site unchanged. Keep the four current schedules; no new agents or spend. Research begins with Philadelphia 2025, then New York City 2025, continuing through all 20 expansion routes before the next starter year (1475). Use the saved firstPassOrder for later rounds. Existing Wave 1 work still runs: in each role's cycle prioritize two expansion runs for every one mature-route/legacy run when both have eligible work. Use the last successful distinct receipt(s) if known; otherwise favor expansion. If your role is waiting on another, take the next independent ready item, then fall back to a useful Wave 1 item. Look at the receipt path before doing any work. Bound discovery to the first few candidates near the last verified item or use the repo file/tree list when available. An unresolved geolocation or dearth of period records is a labeled gap, never a placeholder.
 
+## Interactive owner tracker
+The owner-preview `/progress.html` covers the exact 25 × 23 route/year grid. It derives viewable draft status from the same shipped expansion exhibit data plus the verified baseline. Separately refresh the candidate/gap notes when staged research changes. This dashboard is not the independent historical gate or a claim of release readiness; reconcile deployed version and ledger keys for each batch.
+
 ## Shared exhibit design
 Follow [the shared widescreen and phone templates](EXHIBIT_DESIGN_TEMPLATES.md) for Creative, Independent Review and Progress. Use the media, link-only record or explicit gap treatment based on verified evidence; never substitute a design placeholder for a source.
 
