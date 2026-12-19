@@ -378,10 +378,22 @@
         "24:1825",
         "25:1825"
       ]
+    },
+    {
+      "version": 25,
+      "commit": "ea86b27cd2c1d6979079ab8eaa37a701ebd34e58",
+      "deployment": "appgdep_6b26d32168688191aaa954664a0de674",
+      "viewableKeys": [
+        "06:1750",
+        "07:1750",
+        "08:1750",
+        "09:1750"
+      ],
+      "proof": "Four independently source-checked link-only contextual exhibits. Browser QA verified all four source drawers, exact tracker counts, and Grand Rapids season switch at 390, 1440 and 1920 CSS pixels; no new household data or media-rights acceptance implied."
     }
   ],
   "allStops": 575,
-  "viewable": 315,
-  "remaining": 260,
+  "viewable": 319,
+  "remaining": 256,
   "statesPhase": "Parallel private U.S. build authorized December 19, 2026, 11:22 a.m. ET. State history, modern data, and approval are separately tracked; city coverage still requires independent exact 575-of-575 verification."
 }
