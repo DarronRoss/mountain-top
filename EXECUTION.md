@@ -1,5 +1,10 @@
 # Mountain Top — execution control
 
+**December 19, 2026 · Washington** — Apply the [current profile runbook](project/PROFILE_RUNBOOK.md) first for scope, chronology, controls and handoffs. Keep earlier specialist requirements and release gates. Older counts and coordinator names are historical.
+
+10:54 ET · QA 0699d8e39c6ba133eb7b1112f87f2a96eedea85b. All 75 selectors tested across 23 dates. [Build-specific results and next work](project/GLOBAL_CITIES_PROGRESS.md). No promotion.
+
+
 
 **Editorial release requirement (2026-12-16):** Read [CONTENT_CURRICULUM_STANDARD.md](CONTENT_CURRICULUM_STANDARD.md). Every chapter must engage young learners through a compelling human question, meaningful evidence-mapped stories and objects, comparison and inquiry; expose scholar-level sources and uncertainty. Independent editorial acceptance is required alongside visual, academic and browser QA. London 1475 exemplar is a draft, not new verified research. Preserve existing gates, evidence and $0 incremental spend.
 

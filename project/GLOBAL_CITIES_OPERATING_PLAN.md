@@ -1,4 +1,9 @@
 # Mountaintop global-city operating plan
+
+**December 19, 2026 · Washington** — Apply the [current profile runbook](PROFILE_RUNBOOK.md) first for scope, chronology, controls and handoffs. Keep earlier specialist requirements and release gates. Older counts and coordinator names are historical.
+
+The later all-place request includes state evidence and comparison QA now. Continue city-first production. Treat v16 as a baseline and recalculate from the deployment ledger.
+
 Sponsor: Darron Ross · Scope: the approved 25 city routes, each with the same 23 checkpoints (1475–2025, every 25 years). There are **575 route/checkpoint slots**. 115 are existing Wave 1 drafts; 460 expansion slots are queued. None becomes historically accepted because it was queued or a workflow says completed. The 50-state research model remains separately tracked and is not rescheduled here.
 
 ## Current priority and completion gate — Dec. 19

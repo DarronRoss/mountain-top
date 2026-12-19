@@ -160,7 +160,7 @@
       "id": "W1-WEALTH-INTEGRATE-01",
       "role": "progress",
       "title": "Validate the new research matrix and private profile pilot",
-      "status": "ready",
+      "status": "done",
       "dependsOn": [],
       "artifact": "project/handoffs/W1-WEALTH-INTEGRATE-01.md",
       "verify": "Verify exact 25-city and 50-state roster × 23 locations, record browser exact or static label, and test London 1475 unavailable, Amsterdam 2025 bound, Alaska SIPP suppression and both historical state rows. Do not overwrite previous receipt or deploy canonical Pages."

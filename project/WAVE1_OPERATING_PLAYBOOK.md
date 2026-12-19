@@ -1,5 +1,8 @@
 # Mountaintop: how work moves without a nudge
 
+**December 19, 2026 · Washington** — Apply the [current profile runbook](PROFILE_RUNBOOK.md) first for scope, chronology, controls and handoffs. Keep earlier specialist requirements and release gates. Older counts and coordinator names are historical.
+
+
 The queue is the operating record; the handoff is the project history. The build owner (Progress) integrates. Research, Creative and Review can work in parallel on independent evidence and post a single named receipt each; only Progress edits the canonical app or moves the shared queue. Work IDs are unique. Scheduled agents are bounded runs, not an always-running process. Do not create a duplicate task to increase activity.
 
 ## Use it in 3 steps

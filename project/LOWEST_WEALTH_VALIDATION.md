@@ -1,5 +1,8 @@
 # Mountaintop: lowest-net-wealth research and validation
 
+**December 19, 2026 · Washington** — Apply the [current profile runbook](PROFILE_RUNBOOK.md) first for scope, chronology, controls and handoffs. Keep earlier specialist requirements and release gates. Older counts and coordinator names are historical.
+
+
 ## Sponsor direction
 
 Start each family/profile card with **the lowest 10% by local household net wealth**. Preserve the separate lowest-earner, low disposable-income and poverty lenses. “Poor” is not a measurable cohort until its definition is named. Net wealth is assets minus debts, not annual pay. Display the threshold, not a made-up typical household. If a cutoff or average is unavailable, show an explicit gap, dated evidence or a bound, never an invented figure.
