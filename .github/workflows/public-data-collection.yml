@@ -1,0 +1,98 @@
+name: Daily public Census collection
+
+on:
+  push:
+    branches: [infra-daily-public-data]
+    paths:
+      - .github/workflows/public-data-collection.yml
+      - data/public-refresh-manifest.json
+      - scripts/check_public_data_storage.py
+      - scripts/refresh_public_sources.py
+      - scripts/test_public_data_collection.py
+  pull_request:
+    branches: [main]
+    paths:
+      - .github/workflows/public-data-collection.yml
+      - data/public-refresh-manifest.json
+      - scripts/check_public_data_storage.py
+      - scripts/refresh_public_sources.py
+      - scripts/test_public_data_collection.py
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mountain-top-public-census-collection
+  cancel-in-progress: false
+
+jobs:
+  validate:
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Test the collection pipeline without network access
+        run: python3 -m unittest discover -s scripts -p "test_public_data_collection.py"
+      - name: Check Python syntax
+        run: python3 -m py_compile scripts/check_public_data_storage.py scripts/refresh_public_sources.py scripts/test_public_data_collection.py
+
+  collect:
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - name: Restore bounded Census source cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/mountain-top-public-census
+          key: mountain-top-public-census-v1-${{ hashFiles('data/public-refresh-manifest.json') }}-${{ github.run_id }}
+          restore-keys: |
+            mountain-top-public-census-v1-${{ hashFiles('data/public-refresh-manifest.json') }}-
+      - name: Refresh and validate allowlisted public sources
+        id: refresh
+        continue-on-error: true
+        run: |
+          python3 scripts/refresh_public_sources.py \
+            --manifest data/public-refresh-manifest.json \
+            --cache-dir "$RUNNER_TEMP/mountain-top-public-census" \
+            --output "$RUNNER_TEMP/mountain-top-public-census/collection-report.json"
+      - name: Enforce per-run candidate storage cap
+        id: storage-cap
+        if: always()
+        run: |
+          python3 scripts/check_public_data_storage.py "$RUNNER_TEMP/mountain-top-public-census"
+      - name: Save updated bounded source cache
+        if: steps.refresh.outcome == 'success' && steps.storage-cap.outcome == 'success'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/mountain-top-public-census
+          key: mountain-top-public-census-v1-${{ hashFiles('data/public-refresh-manifest.json') }}-${{ github.run_id }}
+      - name: Store immutable review candidates
+        if: always() && steps.storage-cap.outcome == 'success'
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: census-research-${{ github.run_id }}-${{ github.sha }}
+          path: ${{ runner.temp }}/mountain-top-public-census/
+          if-no-files-found: warn
+          retention-days: 7
+          compression-level: 6
+      - name: Fail the run if any public source failed validation
+        if: always()
+        run: |
+          if [ "${{ steps.refresh.outcome }}" != "success" ]; then
+            echo "::error::Public source collection failed; inspect the run summary and candidate artifact if it passed the storage cap."
+            exit 1
+          fi
+          if [ "${{ steps.storage-cap.outcome }}" != "success" ]; then
+            echo "::error::Candidate output exceeded the hard storage cap; upload was intentionally skipped."
+            exit 1
+          fi
