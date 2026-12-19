@@ -1,0 +1,23 @@
+name: Wave 1 evidence checks
+on:
+  push:
+    branches: [qa/london-1475-accessibility-20261217]
+    paths:
+      - data/wave1-review-index.json
+      - project/wave1-queue.json
+      - scripts/check-wave1.mjs
+      - .github/workflows/wave1-evidence.yml
+permissions:
+  contents: read
+concurrency:
+  group: wave1-evidence-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  source-index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - run: node scripts/check-wave1.mjs

@@ -1,0 +1,97 @@
+{
+  "writer": "progress",
+  "reviewBranch": "qa/london-1475-accessibility-20261217",
+  "items": [
+    {
+      "id": "W1-PROGRESS-01",
+      "role": "progress",
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Prove the first unattended review pass",
+      "artifact": "project/wave1-validation-receipt.md",
+      "verify": "Run node scripts/check-wave1.mjs if shell is available; otherwise read exact branch index and queue, run the in-tool structural equivalent, and state that it was not a browser or GitHub Actions pass. Save a receipt with branch SHA, check count, result, and next task."
+    },
+    {
+      "id": "W1-RES-01",
+      "role": "research",
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Resolve the London 1501 printing lead",
+      "artifact": "project/handoffs/W1-RES-01.md",
+      "verify": "Check the primary catalog or colophon. If the day is unresolved, use year only and mark the 1500 anchor as nearby context. Preserve the existing Westminster chapel exhibit."
+    },
+    {
+      "id": "W1-ART-01",
+      "role": "creative",
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Prepare a rights card for the Amsterdam map",
+      "artifact": "project/handoffs/W1-ART-01.md",
+      "verify": "Verify 1544 design vs c.1557 impression and the actual file’s reuse label. Provide a share-safe catalog link, credit/alt text and caveat; no private image bytes in GitHub."
+    },
+    {
+      "id": "W1-REVIEW-01",
+      "role": "review",
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Audit the Boston-area chronology",
+      "artifact": "project/handoffs/W1-REVIEW-01.md",
+      "verify": "Verify no Boston colony is attributed to 1475, check 1605 Patuxet and early colonial separation through primary museum or tribal evidence, and report verdict scoped to sources only if owner browser is inaccessible."
+    },
+    {
+      "id": "W1-LONDON-01",
+      "role": "progress",
+      "status": "queued",
+      "dependsOn": [
+        "W1-PROGRESS-01"
+      ],
+      "title": "London first-pass review",
+      "artifact": "project/handoffs/W1-LONDON-01.md",
+      "verify": "Open 1500 on review build; confirm 1503 construction vs modern photograph and source drawer; attach result or exact limitation."
+    },
+    {
+      "id": "W1-MASS-01",
+      "role": "progress",
+      "status": "queued",
+      "dependsOn": [
+        "W1-PROGRESS-01"
+      ],
+      "title": "Patuxet / Wampanoag / Plymouth / Boston first-pass review",
+      "artifact": "project/handoffs/W1-MASS-01.md",
+      "verify": "Check 1600, 1625 and 1900; document regional context, settlement distinction and modern Boston."
+    },
+    {
+      "id": "W1-VA-01",
+      "role": "progress",
+      "status": "queued",
+      "dependsOn": [
+        "W1-PROGRESS-01"
+      ],
+      "title": "Jamestown / Williamsburg first-pass review",
+      "artifact": "project/handoffs/W1-VA-01.md",
+      "verify": "Check 1625 and 1700. The capital moved in 1699; the towns did not rename. Keep pre-colonial Tidewater context."
+    },
+    {
+      "id": "W1-NL-01",
+      "role": "progress",
+      "status": "queued",
+      "dependsOn": [
+        "W1-PROGRESS-01"
+      ],
+      "title": "Amsterdam first-pass review",
+      "artifact": "project/handoffs/W1-NL-01.md",
+      "verify": "Check 1550 woodcut design vs impression; confirm usable image and catalog proof."
+    },
+    {
+      "id": "W1-FR-01",
+      "role": "progress",
+      "status": "queued",
+      "dependsOn": [
+        "W1-PROGRESS-01"
+      ],
+      "title": "Paris first-pass review",
+      "artifact": "project/handoffs/W1-FR-01.md",
+      "verify": "Check the 1625 stop shows the 1615 Merian map with the correct provenance and label."
+    }
+  ]
+}
