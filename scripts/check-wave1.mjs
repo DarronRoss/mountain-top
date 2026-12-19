@@ -30,7 +30,7 @@ function checkQueue(q){
  requireThat(obj(q)&&q.writer==='progress'&&Array.isArray(q.items)&&q.items.length,'expected exactly one build writer');
  const byId=new Map();
  for(const x of q.items) {
-  requireThat(obj(x)&&/^[A-Z0-9][A-Z0-9-]*$/.test(x.id)&&!byId.has(x.id),'invalid or duplicate work ID');
+  requireThat(obj(x)&&typeof x.id==='string'&&/^[A-Z0-9][A-Z0-9-]*$/.test(x.id)&&!byId.has(x.id),'invalid or duplicate work ID');
   requireThat(roles.includes(x.role)&&states.includes(x.status),x.id+': invalid role or status');
   requireThat(Array.isArray(x.dependsOn)&&new Set(x.dependsOn).size===x.dependsOn.length,x.id+': invalid dependencies');
   requireThat(present(x.title)&&present(x.verify)&&/^project\/(?!.*\.\.\/)[\w/.-]+\.md$/.test(x.artifact),x.id+': title, artifact and verification required');
@@ -65,6 +65,8 @@ try{
   [checkIndex,index,x=>x.london['1500'].sources[0].url='https://owner.chatgpt.site/a'],
   [checkIndex,index,x=>x.london['1500'].story='private narrative'],
   [checkQueue,q,x=>x.writer='creative'],
+  [checkQueue,q,x=>x.items[0].id=123],
+  [checkQueue,q,x=>{x.items[0].status='done';x.items[0].artifact='project/no-false-done-receipt.md'}],
   [checkQueue,q,x=>x.items[0].dependsOn=['UNKNOWN']],
   [checkQueue,q,x=>x.items.push({...x.items[0]})],
   [checkQueue,q,x=>{x.items[0].status='queued';x.items[0].dependsOn=[x.items[0].id]}]
