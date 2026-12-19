@@ -1,5 +1,5 @@
 {
-  "scope": "20 expansion-route candidates at 1975; link-only prepublication drafts, no approval or historical data inferred. Exact source dates and place qualifiers shown. Rome direct access needs review.",
+  "scope": "20 independently checked, link-only owner-preview candidates at 1975. No rights clearance, formal Q receipt, exact-year claims for range items, deployment, or household wealth evidence. NYC and Dublin independently verified through matching official catalog metadata/index only, direct open not independently confirmed.",
   "records": [
     {
       "workId": "G25-06-1975",
@@ -11,7 +11,7 @@
       "shows": "A brochure promoted a city-sponsored event on the Parkway.",
       "limits": "It does not show actual attendance, budgets or household life.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
@@ -24,7 +24,7 @@
       "shows": "The photograph records a march in New York.",
       "limits": "One gathering does not establish citywide views, wages or wealth.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independent-official-catalog-index-only",
       "sourceStatus": "period"
     },
     {
@@ -37,7 +37,7 @@
       "shows": "The photograph shows visitors approaching the museum entrance.",
       "limits": "It does not show admission prices, access or citywide museum attendance.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "context"
     },
     {
@@ -50,8 +50,8 @@
       "shows": "The photograph documents one group of Vietnamese refugees traveling to New Orleans.",
       "limits": "It was not necessarily taken in the city and does not establish migration totals, housing or incomes.",
       "render": "link-only",
-      "status": "candidate",
-      "sourceStatus": "period"
+      "status": "independently-checked-link-only",
+      "sourceStatus": "context"
     },
     {
       "workId": "G25-10-1975",
@@ -59,24 +59,24 @@
       "date": "1 Aug 1975",
       "place": "Lake & Wells, Tower 18 · Chicago",
       "credit": "Chicago Transit Authority historical calendar",
-      "url": "https://www.transitchicago.com/assets/1/6/historical_calendar_2025.pdf",
+      "url": "https://www.transitchicago.com/assets/1/6/historical_calendar_2025.pdf#page=8",
       "shows": "An archival photo documents three painted railcars converging above a staged bus.",
       "limits": "The display is not ordinary service frequency, fares, or ridership.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
       "workId": "G25-11-1975",
-      "title": "International Women’s Day on the streets",
-      "date": "8 Mar 1975; date in march title",
-      "place": "Piazza Farnese · Rome",
-      "credit": "Archivio Storico Istituto Luce · IL5000047600",
-      "url": "https://coll.patrimonio.archivioluce.com/luce-web/detail/IL5000047600/2/la-festa-8-marzo-manifestazione-vie-roma-e-comizio-piazza-farnese.html?startPage=0",
-      "shows": "The archive catalogs film of a march and a speech in Piazza Farnese.",
-      "limits": "It does not establish citywide views, jobs or wages.",
+      "title": "Outside a home in Grotte Celoni",
+      "date": "28 Dec 1975",
+      "place": "Grotte Celoni · Rome",
+      "credit": "Photographer unidentified · ICCD, Società romana di storia patria–Jean Coste collection, JC097_016",
+      "url": "https://fotografia.cultura.gov.it/iccd/item/JC097_016",
+      "shows": "The catalog identifies Alessandro Micozzi and his spouse in front of their home in Grotte Celoni.",
+      "limits": "One family photograph is not evidence of housing tenure, income or typical housing.",
       "render": "link-only",
-      "status": "candidate-direct-access-needs-review",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
@@ -89,7 +89,7 @@
       "shows": "The archive caption identifies a family taking a break in the square.",
       "limits": "This one scene does not represent all Berlin families or living standards.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
@@ -98,11 +98,11 @@
       "date": "31 Aug 1975",
       "place": "Upper Castle Yard · Dublin",
       "credit": "Michael S. Walker · National Library of Ireland",
-      "url": "https://catalogue.nli.ie/Record/vtls000269582",
+      "url": "https://catalogue.nli.ie/Collection/vtls000314227?recordID=vtls000269582",
       "shows": "People queue during Éamon de Valera’s lying-in-state.",
       "limits": "An exceptional public occasion, not typical routines or wealth.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independent-official-catalog-index-only",
       "sourceStatus": "period"
     },
     {
@@ -115,7 +115,7 @@
       "shows": "The traveler’s photograph records a view of the mosque in 1975.",
       "limits": "It does not establish congregation size, typical faith practice or household resources.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
@@ -123,13 +123,13 @@
       "title": "Mapping a transit network",
       "date": "1975–1976; created 1975",
       "place": "Stockholm",
-      "credit": "Stockholms Lokaltrafik · Spårvägsmuseet",
+      "credit": "Storstockholms lokaltrafik · Spårvägsmuseet",
       "url": "https://stockholmskallan.stockholm.se/post/9731",
       "shows": "A period map depicts transit routes.",
       "limits": "A map does not establish frequency, fares, actual access or travel patterns.",
       "render": "link-only",
-      "status": "candidate",
-      "sourceStatus": "period"
+      "status": "independently-checked-link-only",
+      "sourceStatus": "context"
     },
     {
       "workId": "G25-16-1975",
@@ -141,7 +141,7 @@
       "shows": "The photographic film records Ginza’s pedestrian zone and a photography exhibition.",
       "limits": "A photographer’s view, not pedestrian counts, citywide mobility or incomes.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
@@ -154,7 +154,7 @@
       "shows": "A 1975 publication presents selections collected under the city’s Workers’ Cultural Palace.",
       "limits": "The selection does not establish individual camera dates or describe all workers, wages, or living conditions.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "context"
     },
     {
@@ -167,21 +167,21 @@
       "shows": "The gelatin silver print records Chowpatty Beach and Malabar Hill.",
       "limits": "It does not establish universal access, cost of living, or attendance.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
       "workId": "G25-19-1975",
-      "title": "Tondo housing in a diplomatic briefing",
-      "date": "1975 report; photo day unconfirmed",
+      "title": "Tondo housing in Ford’s trip file",
+      "date": "Filed in 1975; photo date unconfirmed",
       "place": "Tondo · Manila",
       "credit": "Gerald R. Ford Presidential Library · NARA",
-      "url": "https://www.fordlibrarymuseum.gov/sites/default/files/pdf_documents/library/document/0126/42219872.pdf#page=50",
-      "shows": "A 1975 U.S. diplomatic report reproduces a photograph captioned as informal dwellings in Tondo.",
-      "limits": "Shows the report’s selection, not housing tenure, poverty rates, exact capture date or typicality.",
+      "url": "https://s3.amazonaws.com/NARAprodstorage/lz/presidential-libraries/ford/grf-0126/644394/42219872.pdf",
+      "shows": "A publication in Ford’s 1975 presidential trip file contains a photograph captioned as dwellings in Tondo, Manila.",
+      "limits": "One selected photograph does not establish tenure, a poverty rate, an exact capture date, or typical housing.",
       "render": "link-only",
-      "status": "candidate",
-      "sourceStatus": "context"
+      "status": "independently-checked-link-only",
+      "sourceStatus": "later"
     },
     {
       "workId": "G25-20-1975",
@@ -193,7 +193,7 @@
       "shows": "City photographs document a market opening and the deputy mayor’s inspection.",
       "limits": "A ceremony does not reveal prices, sales, shopping access, or wealth.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
@@ -206,7 +206,7 @@
       "shows": "The archival photo documents officials reporting findings following a Metro accident.",
       "limits": "Not an image of the accident or independent evidence of its cause or system safety.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
@@ -219,7 +219,7 @@
       "shows": "An archival photograph records the Casona El Buque building.",
       "limits": "One building view does not establish rents, residents or citywide housing.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
@@ -232,7 +232,7 @@
       "shows": "The agency’s photo records demolition of the Mendes Caldeira Building.",
       "limits": "It is not evidence of any displacement rate, affordability or effects of transit investment.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
@@ -245,7 +245,7 @@
       "shows": "The studio archive identifies a photograph made in Anthony Village in 1975.",
       "limits": "A selected image does not establish household income or how most residents dressed.",
       "render": "link-only",
-      "status": "candidate",
+      "status": "independently-checked-link-only",
       "sourceStatus": "period"
     },
     {
@@ -253,13 +253,14 @@
       "title": "The mapped geography of markets",
       "date": "1975 conditions in a later 1987 study",
       "place": "Kinshasa",
-      "credit": "ORSTOM/IRD market research, Plate 1",
-      "url": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_4/sci_hum/23982.pdf#page=8",
-      "shows": "A research map marks market locations, approximate stall counts and visible activity streets for the 1975 layer.",
+      "credit": "René de Maximy · ORSTOM/IRD, Plate 1",
+      "url": "https://www.documentation.ird.fr/hor/fdi:23982",
+      "shows": "Plate 1 marks market activity and groups of stall counts in Kinshasa for the study’s 1975 layer.",
       "limits": "It is not a complete record of informal and industrial work, earnings, or household access.",
       "render": "link-only",
-      "status": "candidate",
-      "sourceStatus": "later"
+      "status": "independently-checked-link-only",
+      "sourceStatus": "later",
+      "alternate": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/pleins_textes_4/sci_hum/23982.pdf#page=8"
     }
   ]
 }
