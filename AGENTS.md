@@ -1,5 +1,8 @@
 # Mountain Top — agent operating instructions
 
+**Current scope (Dec. 18, 2026):** All five Wave 1 routes and all 23 dates are active for first-pass review. The prior London-only/Boston hold is historical. Use [.github/copilot-instructions.md](.github/copilot-instructions.md) and the [Wave 1 queue](https://github.com/DarronRoss/mountain-top/blob/qa/london-1475-accessibility-20261217/project/wave1-queue.json) before relying on older sequencing notes below. Progress is the sole app/queue writer. Evidence, independent review, and human release approval remain mandatory; zero incremental spend and no merge/deployment without approval.
+
+
 
 **Editorial release requirement (2026-12-16):** Read [CONTENT_CURRICULUM_STANDARD.md](CONTENT_CURRICULUM_STANDARD.md). Every chapter must engage young learners through a compelling human question, meaningful evidence-mapped stories and objects, comparison and inquiry; expose scholar-level sources and uncertainty. Independent editorial acceptance is required alongside visual, academic and browser QA. London 1475 exemplar is a draft, not new verified research. Preserve existing gates, evidence and $0 incremental spend.
 Current 2026-12-16. Sponsor: Darron Ross. Coordinator: Plato. Original educational museum experience for youth and scholars. Zero incremental spend. Existing role assignments and automations, not a new swarm.
