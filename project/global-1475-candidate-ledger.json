@@ -1,5 +1,5 @@
 {
-  "scope": "Independent source review for the 19 outstanding 1475 checkpoints. 16 passed for owner-only link-only exhibit use, three originally held. This is not formal release clearance. The direct evidence and date scopes vary; no exact 1475 household claims.",
+  "scope": "Independent source review for the 19 outstanding 1475 checkpoints. 17 passed for owner-only link-only exhibit use, two remain held (Mumbai and São Paulo). This is not formal release clearance. Direct evidence and date scopes vary; no exact 1475 household claims.",
   "records": [
     {
       "workId": "G25-07-1475",
@@ -225,16 +225,18 @@
     },
     {
       "workId": "G25-24-1475",
-      "title": "An earthwork in the present Lagos State region",
-      "date": "Fieldwork suggests late 14th or early 15th century; later 15th interpretation also published",
-      "place": "Ilara-Epe, present Lagos State, not Lagos city",
-      "credit": "IFRA / Ife-Sungbo Archaeological Project",
-      "url": "https://ifra-nigeria.org/ongoing-research-programs/ife-sungbo-archeological-project",
-      "shows": "The excavation project studies a section of Sungbo’s Eredo at Ilara-Epe.",
-      "limits": "Disputed regional dating, not the foundation or household evidence for Lagos Island.",
-      "supportingUrl": "https://ir.unilag.edu.ng/items/85d6f54e-7c17-4210-9912-fab261453089",
-      "status": "held-original-regional-only",
-      "render": "link-only"
+      "title": "Lagos River on a Portuguese sea chart",
+      "date": "c. 1472 (catalog date)",
+      "place": "Lagos River / Gulf of Guinea; now Lagos, Nigeria",
+      "credit": "Biblioteca Estense · C.G.A.5.c",
+      "url": "https://bibliotecaestense.cultura.gov.it/info/img/geo/i-mo-beu-c.g.a.5.c.html",
+      "shows": "A Portuguese nautical chart recorded the Lagos River as Rio de Lago.",
+      "limits": "A mariner’s coastal place-name is not a founding date, residents, livelihoods or modern boundaries.",
+      "supportingUrl": "https://www.ign.es/web/catalogo-cartoteca/resources/html/031621.html",
+      "status": "independent-pass-link-only",
+      "render": "link-only",
+      "attributionSource": "https://press.uchicago.edu/books/HOC/HOC_V1/HOC_VOLUME1_chapter19.pdf#page=43",
+      "sourceStatus": "context"
     },
     {
       "workId": "G25-25-1475",
