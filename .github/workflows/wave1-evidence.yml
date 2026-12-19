@@ -3,7 +3,12 @@ on:
   push:
     branches: [qa/london-1475-accessibility-20261217]
     paths:
-      - data/wave1-review-index.json
+      - 'data/**'
+      - project/ATLAS_MATRIX.md
+      - project/global-1825-candidate-ledger.json
+      - scripts/packet.mjs
+      - scripts/source-batch.py
+      - scripts/check-profile-data.mjs
       - project/wave1-queue.json
       - scripts/check-wave1.mjs
       - project/global-cities-queue.json
@@ -19,6 +24,15 @@ concurrency:
   group: wave1-evidence-${{ github.ref }}
   cancel-in-progress: true
 jobs:
+  profiles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node scripts/check-profile-data.mjs
+      - run: python3 scripts/source-batch.py > "$RUNNER_TEMP/candidates.jsonl"
   source-index:
     runs-on: ubuntu-latest
     timeout-minutes: 5
@@ -29,3 +43,5 @@ jobs:
       - run: node scripts/check-wave1.mjs
       - run: node scripts/check-global-cities.mjs
       - run: node --test scripts/check-global-preview.test.mjs
+      - name: Reconcile hosted drafts and file inventory
+        run: node scripts/packet.mjs >> "$GITHUB_STEP_SUMMARY"

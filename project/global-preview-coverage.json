@@ -353,6 +353,7 @@
     },
     {
       "version": 24,
+      "proof": "Sites deployment status succeeded at 2026-12-19T16:26:45.997Z for this deployment ID. Latest site v24. Twenty 1825 keys per ledger and project/global-1825-candidate-ledger.json. Deployment receipt only, individual rendering and historical acceptance separate.",
       "commit": "20cc932378ae7f2b8d4acc555bd6c910f564e662",
       "deployment": "appgdep_6b26b040e5548191bccb1f587023d365",
       "viewableKeys": [
