@@ -1,3 +1,7 @@
+## Current project routing (December 19, 2026)
+
+Continue the 25-city history atlas and the U.S. Opportunity Lab in parallel on the QA branch. Use `project/DELIVERY_PACKETS.md`, `project/GLOBAL_CITIES_OPERATING_PLAN.md`, and `project/US_OPPORTUNITY_LAB.md` before assigning work. Keep exact hosted and source-only coverage separate, no duplicate city-year computations, no paid integrations or merge/release from an automated run. The modern U.S. comparison reads the checked-in public-source Census and program packs. Do not collect personal data, perform eligibility determinations, or fabricate household wealth ranks. Historical/state and modern evidence have different timelines and acceptance gates.
+
 # Mountaintop instructions for GitHub Copilot
 
 Mountaintop is an evidence-first history carousel for students and families. It has one canonical app (`carousel.html`, numerical evidence in `data/evidence.js`), one existing review PR ([#2](https://github.com/DarronRoss/mountain-top/pull/2)), and an owner-private preview. Never create a replacement app or expose the private preview, restricted files, personal information, or secrets in GitHub.
