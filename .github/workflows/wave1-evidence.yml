@@ -1,4 +1,4 @@
-name: Wave 1 evidence checks
+name: Mountaintop evidence checks
 on:
   push:
     branches: [qa/london-1475-accessibility-20261217]
@@ -6,6 +6,12 @@ on:
       - data/wave1-review-index.json
       - project/wave1-queue.json
       - scripts/check-wave1.mjs
+      - project/global-cities-queue.json
+      - project/global-preview-coverage.json
+      - 'project/handoffs/G25-*.md'
+      - scripts/check-global-cities.mjs
+      - scripts/check-global-preview.mjs
+      - scripts/check-global-preview.test.mjs
       - .github/workflows/wave1-evidence.yml
 permissions:
   contents: read
@@ -21,3 +27,5 @@ jobs:
         with:
           persist-credentials: false
       - run: node scripts/check-wave1.mjs
+      - run: node scripts/check-global-cities.mjs
+      - run: node --test scripts/check-global-preview.test.mjs
