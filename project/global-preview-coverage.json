@@ -201,10 +201,34 @@
         "25:1950"
       ],
       "proof": "Successful private deployment after paired-view and per-stop phone/desktop source/date/geography and link-only checks."
+    },
+    {
+      "version": 20,
+      "commit": "21f5054de8a2fbf5648d5adb9091b17298b1ecb3",
+      "deployment": "appgdep_6b26803c086c81918cafa14379b2fdf3",
+      "viewableKeys": [
+        "07:1475",
+        "08:1475",
+        "09:1475",
+        "10:1475",
+        "11:1475",
+        "12:1475",
+        "13:1475",
+        "14:1475",
+        "15:1475",
+        "16:1475",
+        "17:1475",
+        "19:1475",
+        "20:1475",
+        "21:1475",
+        "22:1475",
+        "25:1475"
+      ],
+      "proof": "16 independent link-only source passes; checked dates, geographies, and drawers at phone/desktop widths; compared exact 575 tracker keys."
     }
   ],
   "allStops": 575,
-  "viewable": 178,
-  "remaining": 397,
+  "viewable": 194,
+  "remaining": 381,
   "statesPhase": "waiting for independent 575-of-575 city coverage verification"
 }
