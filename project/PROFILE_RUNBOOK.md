@@ -17,7 +17,7 @@ Use the [75-place registry](../data/wealth-validation-queue.json) and [coverage 
 
 The common clock is 1475 through 2025 inclusive every 25 years. Reconcile 575 city and 1,150 state positions before inspecting 5,175 household lenses. Keep the longer US chronology beginning 1400, its separate 2026 update and the 28-waypoint plan outside this denominator. A registered position, available source, reviewed claim, cleared image, tested card and accepted profile are separate counts.
 
-Work on all-place data and comparison QA alongside city research. Maintain [city production priority](GLOBAL_CITIES_OPERATING_PLAN.md) until all 575 pass the independent city gate. Keep state release and the modern benefits calculation separate. No additional standing workers, schedule edits, publication or paid dependencies.
+**Sponsor update, Dec. 19 at 11:22 a.m. ET:** keep [all 575 city checkpoints](GLOBAL_CITIES_OPERATING_PLAN.md) moving while building the U.S. Opportunity Lab and researching state evidence in parallel. Same repository, same place registry, separate coverage counts and release gates. Keep state history, current program inventory, and benefit calculations separately versioned. Anonymous planning scenarios are allowed; do not collect youth details or decide individual eligibility. More temporary work packets are allowed, not paid dependencies or indiscriminate standing schedules. Public release remains separate. See [U.S. Opportunity Lab](US_OPPORTUNITY_LAB.md).
 
 ## Visitor contract and acceptance examples
 
