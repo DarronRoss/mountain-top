@@ -7,6 +7,9 @@ Use project/global-cities-queue.json on PR #2. The QA branch is qa/london-1475-a
 ## Shared exhibit design
 Follow [the shared widescreen and phone templates](EXHIBIT_DESIGN_TEMPLATES.md) for Creative, Independent Review and Progress. Use the media, link-only record or explicit gap treatment based on verified evidence; never substitute a design placeholder for a source.
 
+## Global starter source ledger
+Use [the existing candidate records](global-starter-source-ledger.json) before researching a checkpoint from scratch. Where a candidate exists, verify its link, date, claim and limit and create the role-specific receipt; a private render is not canonical integration or approval. Continue into the remaining unfilled checkpoints rather than creating overlapping previews. Prioritize dates and local evidence, not reusing a single source as proof across eras.
+
 ## Four-role handoff
 - **Research (R)**: one checkpoint. Find the best archival exhibit and record actual date/location and exact catalog URL plus independent context if needed, what it proves/does not prove, a guiding question, and separate profiles for net wealth, wage/income and poverty. Mark unknown or not comparable explicitly. Colonial-era city names, borders and identification must reflect the period. Use an Indigenous or local institutional perspective when applicable; never imply two settlements are one.
 - **Creative (C)**: when R exists, draft one exhibition card: sourced image or object, credit, item-specific rights URL, actual date, caption, alt text and caveats. Keep no-rights content link-only. Label and limit any reconstructions; never use invented portraits as evidence. Preserve the private v11 design baseline: authentic hero, lighter phone assets/fade and synced comparison. No uploads of private media to the repo.
