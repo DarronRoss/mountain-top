@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "scope": "Read-only official aggregate source files. Refreshes are cached as unreviewed candidates and never modify application data.",
+  "sources": [
+    {
+      "id": "census-acs1-poverty-report-2025",
+      "title": "2025 ACS 1-year poverty report, Appendix Table 1",
+      "publisher": "U.S. Census Bureau",
+      "dataset": "2025 ACS 1-year estimates",
+      "table": "ACSBR-029 Appendix Table 1",
+      "sourceUrl": "https://data.census.gov/table/ACSST1Y2025.S1701",
+      "url": "https://www2.census.gov/library/publications/2026/demo/acsbr-029.pdf",
+      "format": "pdf",
+      "population": "Persons for whom poverty status is determined; see report universe.",
+      "limitations": "Aggregate statistical report, not household wealth, benefit eligibility, or a household ranking."
+    },
+    {
+      "id": "census-acs1-median-household-income-2025",
+      "title": "2025 ACS 1-year detailed table B19013",
+      "publisher": "U.S. Census Bureau",
+      "dataset": "2025 ACS 1-year estimates",
+      "table": "B19013_E001 and B19013_M001",
+      "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B19013",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b19013.dat",
+      "format": "pipe-delimited",
+      "expectedColumns": ["GEO_ID", "B19013_E001", "B19013_M001"],
+      "minimumRows": 51,
+      "population": "Households.",
+      "unit": "2025 inflation-adjusted USD per year; raw public file only.",
+      "limitations": "Household aggregate, not personal wages, take-home pay, net wealth, or an affordability determination."
+    },
+    {
+      "id": "census-acs1-median-gross-rent-2025",
+      "title": "2025 ACS 1-year detailed table B25064",
+      "publisher": "U.S. Census Bureau",
+      "dataset": "2025 ACS 1-year estimates",
+      "table": "B25064_E001 and B25064_M001",
+      "sourceUrl": "https://data.census.gov/table/ACSDT1Y2025.B25064",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+      "format": "pipe-delimited",
+      "expectedColumns": ["GEO_ID", "B25064_E001", "B25064_M001"],
+      "minimumRows": 51,
+      "population": "Renter-occupied housing units paying cash rent.",
+      "unit": "USD per month; raw public file only.",
+      "limitations": "Gross rent is not a current listing, a room price, or an affordability determination."
+    }
+  ]
+}
