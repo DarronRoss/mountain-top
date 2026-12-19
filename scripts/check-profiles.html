@@ -18,6 +18,13 @@ try{
  const years=all('#cx-jump option').map(o=>+o.value);
  check(years.length===23,'years');
  let n=0,links=0,img=0,issues=[];
+ if(!owner){
+  check(all('#mt-matrix button').length===1725,'matrix');
+  result.textContent=$('mt-count').textContent;
+  const c=all('#mt-matrix button').find(x=>x.title.startsWith('Michigan · 1925'));
+  c.click();check($('cx-year').textContent.startsWith(1925)&&$('cx-stages').textContent.includes('3,668,412'),'matrix year');
+  const style=doc.createElement('style');style.textContent='*{animation:none!important;transition:none!important}';doc.head.append(style);
+ }
  for(const id of ids){
  const i=$(right).value===id?1:0;
  if(!i)set(left,id);
@@ -32,7 +39,13 @@ try{
  }else check(s.dataset.cxRouteKey===id,'owner selection '+id+y);
  const hero=s.querySelector('[data-cx-inspect]');
  if(hero){
- if(hero.querySelector('img'))img++;
+ if(hero.querySelector('img')){
+   img++;
+   if(query.has('bundle')){
+    check(s.querySelector('.mt-credit a[href^="https:"]'),'credit '+id+y);
+    await hero.querySelector('img').decode();
+   }
+  }
  hero.click();check($('cx-drawer').open&&$('cx-detail').querySelector('a[href^="https:"]'),'drawer '+id+y);links++;$('cx-close').click()
  }
  n++;
@@ -54,5 +67,5 @@ try{
  result.textContent='PASS '+JSON.stringify({n,links,img,width:doc.documentElement.clientWidth});
 }catch(e){result.textContent='FAIL '+e.message+' '+e.stack}
 };
-frame.src=owner?'../../index.html?preview=wave1&studio=global&year=1475':'../carousel.html?preview=wave1&left=44&right=65&year=1950';
+frame.src=query.has('bundle')?'profiles.html?preview=wave1&left=44&right=65&year=1950':owner?'../../index.html?preview=wave1&studio=global&year=1475':'../carousel.html?preview=wave1&left=44&right=65&year=1950';
 </script>
