@@ -1,5 +1,7 @@
 # December 19 | Coverage by build
 
+**December 19 · Combined review file** — See the [source reconciliation](ATLAS_RECONCILIATION.md) and [all-place matrix](ATLAS_MATRIX.md). Use 326 city and 385 state positions for private file source availability only. Retain the separate hosted v23 count and historical approval gates.
+
 [Full 75-place inventory](PROFILE_COVERAGE.md) · [Operating revision](PROFILE_RUNBOOK.md) · [Exact private ledger](global-preview-coverage.json)
 
 | Snapshot | Observed | Open |

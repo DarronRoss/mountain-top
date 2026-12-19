@@ -1,4 +1,6 @@
 # Washington handoff · December 19, 2026
+
+**December 19 · Combined review file** — See the [source reconciliation](project/ATLAS_RECONCILIATION.md) and [all-place matrix](project/ATLAS_MATRIX.md). Use 326 city and 385 state positions for private file source availability only. Retain the separate hosted v23 count and historical approval gates.
 Start with the [operating revision](project/PROFILE_RUNBOOK.md), [place inventory](project/PROFILE_COVERAGE.md) and [build reconciliation](project/GLOBAL_CITIES_PROGRESS.md). Preserve the [earlier pinned handoff](https://github.com/DarronRoss/mountain-top/blob/d65b15d1114062cadf112c962b37086fa956517d/WASHINGTON_MASTER_HANDOFF.md). It was absent from this QA head. No personal source archive is copied here.
 
 ## Recovery crosswalk

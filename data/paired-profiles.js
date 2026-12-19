@@ -26,7 +26,7 @@ window.mountProfiles = async function ({q, dates, places, cache, C, status, esc,
   const ledgers=['starter-source-ledger','1475-candidate-ledger','1950-candidate-ledger','1975-candidate-ledger','2000-and-early-sources','1850-1875-1925-sources'];
   const files=await Promise.allSettled(ledgers.map(n=>load('project/global-'+n+'.json')));
   for(const file of files) if(file.status==='fulfilled') for(const r of file.value.records){
-    if(/held|blocked/i.test(r.status||'') || !validUrl(r.url||r.source)) continue;
+    if(/held|blocked|gap-not-ready/i.test(r.status||'') || !validUrl(r.url||r.source)) continue;
     const key=r.key || r.workId?.slice(4).replace('-',':') || bySlug[r.route]+':'+r.checkpoint;
     index.set(key,{label:r.title,area:r.geography||r.place,date:r.actualDate||r.date,credit:r.credit||r.institution,url:r.url||r.source});
   }
@@ -112,14 +112,14 @@ window.mountProfiles = async function ({q, dates, places, cache, C, status, esc,
     if(!alt&&!w&&query&&validUrl(query.url)){
       cards.push(card('catalog-'+id+'-'+y,[query.label,'Source index',query.date||'Check date in catalog',query.credit,'index',query.area||name(id),'This draft reference does not establish household circumstances. Check the item date, boundary and population before use.',query.url]));
     }
+    if(census.rows[id]?.[y]){
+      cards.push(card('census-'+id+'-'+y,[state(id)&&rec[2]!=null?fmt(rec[2])+' households':fmt(rec[0])+' residents','U.S. Census · '+(state(id)?'Tables 1, 2 and 14':'Table 4'),y,census.title,'draft',rec[3]!=null?fmt(rec[3])+' households consisted of one person. Who might have helped them cover an unexpected expense?':'The count describes the area covered by this census.',census.scope,census.url]));
+    }
     for(const t of around(id,y)){
       if(census.rows[id]?.[t])continue;
       const values=obs(id,t),n=values[0];
       const label=t>=1900?'Demographic Trends · '+(state(id)?'Tables 1, 2, 14':'Table 4'):'A Century of Population Growth · '+(!state(id)?'city estimates':t<1790?'Table 1':'Table 11');
       cards.push(card('series-'+id+'-'+t,[fmt(n)+' people'+(t<1790?' · estimate':''),scope(id,t),t,'US Census Bureau · '+label,t===y?'draft':'context',values[2]!=null?fmt(values[2])+' households were recorded in '+t+'.':'Population for '+t+'. Who was counted, and who was missed?',limit(id,t),t>=1900?census.url:historyData.source]));
-    }
-    if(census.rows[id]?.[y]){
-      cards.push(card('census-'+id+'-'+y,[state(id)&&rec[2]!=null?fmt(rec[2])+' households':fmt(rec[0])+' residents','U.S. Census · '+(state(id)?'Tables 1, 2 and 14':'Table 4'),y,census.title,'draft',rec[3]!=null?fmt(rec[3])+' households consisted of one person. Who might have helped them cover an unexpected expense?':'The count describes the area covered by this census.',census.scope,census.url]));
     }
     if(state(id)){
       const eco=economy.data[names[id]];
@@ -195,7 +195,9 @@ window.mountProfiles = async function ({q, dates, places, cache, C, status, esc,
     for(const t of around(id,y)){
       if(t===y&&t>=1900)continue;
       const v=obs(id,t);
+      if(t!==y)out+='<details class="mt-neighbor"><summary>'+t+' · Nearby census evidence</summary>';
       out+='<h3>'+t+' · '+esc(scope(id,t))+'</h3>'+row(t<1790?'Estimated population':'Recorded population',fmt(v[0]))+v.slice(1).map((n,i)=>n==null?'':row(census.columns[i+1],fmt(n)+(i===4?'%':''))).join('')+proofLink(t>=1900?census.url:historyData.source,'Census source')+'<p>'+esc(limit(id,t))+'</p>';
+      if(t!==y)out+='</details>';
     }
     if(state(id)){
       const e=economy.data[names[id]];

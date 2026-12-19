@@ -37,6 +37,9 @@ try{
  check(all('#pair-table tr').length===75&&stages.every(el=>el.querySelector('.mt-house')&&el.querySelector('.cx-label').textContent.includes(y)),'profile '+id+y);
  check($(i?right:left).value===id,'place '+id+y);
  }else check(s.dataset.cxRouteKey===id,'owner selection '+id+y);
+ if(!owner&&Number(id)>25&&[1900,1950,2000].includes(y)){
+  check(s.querySelector('.cx-hero')?.dataset.cxInspect==='census-'+id+'-'+y,'exact year '+id+y);
+ }
  const hero=s.querySelector('[data-cx-inspect]');
  if(hero){
  if(hero.querySelector('img')){
@@ -61,7 +64,7 @@ try{
  set('pair-lens','1');check(all('.mt-house>strong').every(el=>el.textContent==='Middle position'),'lens');
  set('cx-jump',2000);check(!doc.querySelector('[data-cx-inspect="phila-order"]'),'stale');
  set(left,'44');set(right,'65');set('pair-lens','0');set('cx-jump',1950);doc.querySelector('[data-cx-focus="both"]').click();
- check(all('.mt-house').length===2&&all('.mt-line').length===12,'state data');
+ check(all('.mt-house').length===2&&all('.mt-house > .mt-line').length===12&&all('.mt-neighbor').length===4&&all('.cx-hero').every(b=>b.dataset.cxInspect?.endsWith('-1950')),'state data');
  check(doc.documentElement.scrollWidth<=doc.documentElement.clientWidth+1,'overflow '+doc.documentElement.scrollWidth);
  }
  result.textContent='PASS '+JSON.stringify({n,links,img,width:doc.documentElement.clientWidth});

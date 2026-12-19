@@ -1,5 +1,7 @@
 # Mountaintop global-city operating plan
 
+**December 19 · Combined review file** — See the [source reconciliation](ATLAS_RECONCILIATION.md) and [all-place matrix](ATLAS_MATRIX.md). Use 326 city and 385 state positions for private file source availability only. Retain the separate hosted v23 count and historical approval gates.
+
 **December 19, 2026 · Washington** — Apply the [current profile runbook](PROFILE_RUNBOOK.md) first for scope, chronology, controls and handoffs. Keep earlier specialist requirements and release gates. Older counts and coordinator names are historical.
 
 The later all-place request includes state evidence and comparison QA now. Continue city-first production. Treat v16 as a baseline and recalculate from the deployment ledger.

@@ -1,4 +1,6 @@
 # Mountaintop | Family opportunity and the historical atlas
+
+**December 19 · Combined review file** — See the [source reconciliation](ATLAS_RECONCILIATION.md) and [all-place matrix](ATLAS_MATRIX.md). Use 326 city and 385 state positions for private file source availability only. Retain the separate hosted v23 count and historical approval gates.
 Operating revision · December 19, 2026 · Washington · QA only
 
 ## What a visitor should learn

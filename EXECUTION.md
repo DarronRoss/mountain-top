@@ -1,5 +1,7 @@
 # Mountain Top — execution control
 
+**December 19 · Combined review file** — See the [source reconciliation](project/ATLAS_RECONCILIATION.md) and [all-place matrix](project/ATLAS_MATRIX.md). Use 326 city and 385 state positions for private file source availability only. Retain the separate hosted v23 count and historical approval gates.
+
 **December 19, 2026 · Washington** — Apply the [current profile runbook](project/PROFILE_RUNBOOK.md) first for scope, chronology, controls and handoffs. Keep earlier specialist requirements and release gates. Older counts and coordinator names are historical.
 
 10:54 ET · QA 0699d8e39c6ba133eb7b1112f87f2a96eedea85b. All 75 selectors tested across 23 dates. [Build-specific results and next work](project/GLOBAL_CITIES_PROGRESS.md). No promotion.
