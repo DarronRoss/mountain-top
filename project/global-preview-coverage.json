@@ -173,10 +173,38 @@
         "25:1900"
       ],
       "proof": "Successful private deployment after source drawer, actual date, source link, and paired-view browser checks at desktop and phone widths."
+    },
+    {
+      "version": 18,
+      "commit": "b079b1014f148970f82c115c612d733fc9cbb0ac",
+      "deployment": "appgdep_6b267641da588191ac45e7118b0fc1fb",
+      "viewableKeys": [
+        "06:1950",
+        "07:1950",
+        "08:1950",
+        "09:1950",
+        "10:1950",
+        "11:1950",
+        "12:1950",
+        "13:1950",
+        "14:1950",
+        "15:1950",
+        "16:1950",
+        "17:1950",
+        "18:1950",
+        "19:1950",
+        "20:1950",
+        "21:1950",
+        "22:1950",
+        "23:1950",
+        "24:1950",
+        "25:1950"
+      ],
+      "proof": "Successful private deployment after paired-view and per-stop phone/desktop source/date/geography and link-only checks."
     }
   ],
   "allStops": 575,
-  "viewable": 158,
-  "remaining": 417,
+  "viewable": 178,
+  "remaining": 397,
   "statesPhase": "waiting for independent 575-of-575 city coverage verification"
 }
