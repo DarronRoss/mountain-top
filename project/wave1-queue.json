@@ -3,6 +3,15 @@
   "reviewBranch": "qa/london-1475-accessibility-20261217",
   "items": [
     {
+      "id": "W1-BOOTSTRAP-00",
+      "role": "progress",
+      "status": "done",
+      "dependsOn": [],
+      "title": "First Wave review bootstrap",
+      "artifact": "project/wave1-bootstrap.md",
+      "verify": "Read the exact first-pass browser and local validation receipt."
+    },
+    {
       "id": "W1-PROGRESS-01",
       "role": "progress",
       "status": "ready",
@@ -14,7 +23,7 @@
     {
       "id": "W1-RES-01",
       "role": "research",
-      "status": "ready",
+      "status": "done",
       "dependsOn": [],
       "title": "Resolve the London 1501 printing lead",
       "artifact": "project/handoffs/W1-RES-01.md",
@@ -23,7 +32,7 @@
     {
       "id": "W1-ART-01",
       "role": "creative",
-      "status": "ready",
+      "status": "done",
       "dependsOn": [],
       "title": "Prepare a rights card for the Amsterdam map",
       "artifact": "project/handoffs/W1-ART-01.md",
@@ -32,7 +41,7 @@
     {
       "id": "W1-REVIEW-01",
       "role": "review",
-      "status": "ready",
+      "status": "done",
       "dependsOn": [],
       "title": "Audit the Boston-area chronology",
       "artifact": "project/handoffs/W1-REVIEW-01.md",
@@ -41,9 +50,9 @@
     {
       "id": "W1-LONDON-01",
       "role": "progress",
-      "status": "queued",
+      "status": "ready",
       "dependsOn": [
-        "W1-PROGRESS-01"
+        "W1-BOOTSTRAP-00"
       ],
       "title": "London first-pass review",
       "artifact": "project/handoffs/W1-LONDON-01.md",
@@ -52,9 +61,9 @@
     {
       "id": "W1-MASS-01",
       "role": "progress",
-      "status": "queued",
+      "status": "ready",
       "dependsOn": [
-        "W1-PROGRESS-01"
+        "W1-BOOTSTRAP-00"
       ],
       "title": "Patuxet / Wampanoag / Plymouth / Boston first-pass review",
       "artifact": "project/handoffs/W1-MASS-01.md",
@@ -63,9 +72,9 @@
     {
       "id": "W1-VA-01",
       "role": "progress",
-      "status": "queued",
+      "status": "ready",
       "dependsOn": [
-        "W1-PROGRESS-01"
+        "W1-BOOTSTRAP-00"
       ],
       "title": "Jamestown / Williamsburg first-pass review",
       "artifact": "project/handoffs/W1-VA-01.md",
@@ -74,9 +83,9 @@
     {
       "id": "W1-NL-01",
       "role": "progress",
-      "status": "queued",
+      "status": "ready",
       "dependsOn": [
-        "W1-PROGRESS-01"
+        "W1-BOOTSTRAP-00"
       ],
       "title": "Amsterdam first-pass review",
       "artifact": "project/handoffs/W1-NL-01.md",
@@ -85,13 +94,40 @@
     {
       "id": "W1-FR-01",
       "role": "progress",
-      "status": "queued",
+      "status": "ready",
       "dependsOn": [
-        "W1-PROGRESS-01"
+        "W1-BOOTSTRAP-00"
       ],
       "title": "Paris first-pass review",
       "artifact": "project/handoffs/W1-FR-01.md",
       "verify": "Check the 1625 stop shows the 1615 Merian map with the correct provenance and label."
+    },
+    {
+      "id": "W1-RES-02",
+      "role": "research",
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Resolve a primary object at Jamestown 1625",
+      "artifact": "project/handoffs/W1-RES-02.md",
+      "verify": "Identify from NPS or Historic Jamestowne one physical source with actual date, location, accession if available, and inferential limit. Connect it to 1625 without claiming the artifact dates exactly to the stop."
+    },
+    {
+      "id": "W1-ART-02",
+      "role": "creative",
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Prepare a reusable Paris Metro archival card",
+      "artifact": "project/handoffs/W1-ART-02.md",
+      "verify": "Check the 1898 Nation station photo catalog ID, actual rights, credit and accessible caption. Label construction context two years before the 1900 opening."
+    },
+    {
+      "id": "W1-REVIEW-02",
+      "role": "review",
+      "status": "ready",
+      "dependsOn": [],
+      "title": "Prevent a false city-rent comparison",
+      "artifact": "project/handoffs/W1-REVIEW-02.md",
+      "verify": "Compare London ONS and Boston Census metadata at 2025. Verify distinct periods, scopes, units, and mean vs median, and state why direct affordability ratios are not supported. Review, not app change."
     }
   ]
 }
