@@ -1,0 +1,1145 @@
+{
+  "schemaVersion": 1,
+  "asOf": "2026-12-19",
+  "observationYear": 2025,
+  "geography": "The 50 states only, using state boundaries for the ACS vintage; national contextual benchmarks separate; DC and territories not ranked.",
+  "registry": {
+    "path": "data/wealth-validation-queue.json",
+    "sourceBlob": "43e7bc7edf86a2d0a3346c0e7f4cc5a32104b5a6",
+    "geoCrosswalk": "https://www2.census.gov/geo/docs/reference/codes2020/national_state2020.txt",
+    "rules": "One census state GEO_ID 0400000US{fips} per exact Mountaintop placeId 26–75."
+  },
+  "sources": {
+    "poverty": {
+      "title": "People below the official poverty threshold in the past 12 months",
+      "publisher": "U.S. Census Bureau",
+      "dataset": "2025 ACS 1-year estimates",
+      "table": "S1701; ACSBR-029 Appendix Table 1, printed pages 11–12, 2025 columns",
+      "url": "https://www2.census.gov/library/publications/2026/demo/acsbr-029.pdf#page=11",
+      "tableUrl": "https://data.census.gov/table/ACSST1Y2025.S1701",
+      "endpoint": "https://api.census.gov/data/2025/acs/acs1/subject?get=NAME,S1701_C02_001E,S1701_C02_001M,S1701_C03_001E,S1701_C03_001M&for=state:*",
+      "referencePeriod": "2025 ACS 1-year (prior 12 months)",
+      "released": "2026-10",
+      "unit": "percent of people with determined poverty status",
+      "moeUnit": "percentage points (90% confidence)",
+      "countUnit": "people",
+      "universe": "Persons for whom poverty status is determined. Excludes institutional group quarters, college dormitories, military barracks and unrelated children under 15; denominator is not total state population.",
+      "limits": "Official income poverty measure; not net wealth, cost-adjusted poverty, benefit eligibility, or an individual rank."
+    },
+    "medianHouseholdIncome": {
+      "title": "Median household income in the past 12 months (in 2025 inflation-adjusted dollars)",
+      "publisher": "U.S. Census Bureau",
+      "dataset": "2025 ACS 1-year estimates",
+      "table": "B19013_001E and B19013_001M",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b19013.dat",
+      "tableUrl": "https://data.census.gov/table/ACSDT1Y2025.B19013",
+      "endpoint": "https://api.census.gov/data/2025/acs/acs1?get=NAME,B19013_001E,B19013_001M&for=state:*",
+      "referencePeriod": "2025 ACS 1-year (prior 12 months)",
+      "released": "2026-10",
+      "bulkFileDate": "2026-10-29",
+      "unit": "2025 inflation-adjusted USD per year",
+      "moeUnit": "USD (90% confidence)",
+      "universe": "Households",
+      "limits": "Household aggregate, not personal wages, take-home pay, net wealth, a family outcome, or starting-income eligibility."
+    },
+    "medianGrossRent": {
+      "title": "Median gross rent",
+      "publisher": "U.S. Census Bureau",
+      "dataset": "2025 ACS 1-year estimates",
+      "table": "B25064_001E and B25064_001M",
+      "url": "https://www2.census.gov/programs-surveys/acs/summary_file/2025/table-based-SF/data/1YRData/acsdt1y2025-b25064.dat",
+      "tableUrl": "https://data.census.gov/table/ACSDT1Y2025.B25064",
+      "endpoint": "https://api.census.gov/data/2025/acs/acs1?get=NAME,B25064_001E,B25064_001M&for=state:*",
+      "referencePeriod": "2025 ACS 1-year",
+      "released": "2026-10",
+      "bulkFileDate": "2026-10-29",
+      "unit": "USD per month",
+      "moeUnit": "USD (90% confidence)",
+      "universe": "Renter-occupied housing units paying cash rent",
+      "limits": "Gross rent includes contract rent and specified utility/fuel costs. Median of ongoing rents, not a current listing quote, unit-size-matched rent, or HUD FMR."
+    }
+  },
+  "states": [
+    {
+      "placeId": "26",
+      "fips": "25",
+      "postal": "MA",
+      "name": "Massachusetts",
+      "poverty": {
+        "estimate": 9.8,
+        "moe": 0.4,
+        "count": 679870,
+        "countMoe": 27341
+      },
+      "medianHouseholdIncome": {
+        "estimate": 106539,
+        "moe": 1459
+      },
+      "medianGrossRent": {
+        "estimate": 1962,
+        "moe": 25
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "27",
+      "fips": "51",
+      "postal": "VA",
+      "name": "Virginia",
+      "poverty": {
+        "estimate": 9.4,
+        "moe": 0.4,
+        "count": 812739,
+        "countMoe": 30902
+      },
+      "medianHouseholdIncome": {
+        "estimate": 99322,
+        "moe": 1105
+      },
+      "medianGrossRent": {
+        "estimate": 1734,
+        "moe": 20
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "28",
+      "fips": "09",
+      "postal": "CT",
+      "name": "Connecticut",
+      "poverty": {
+        "estimate": 9.1,
+        "moe": 0.6,
+        "count": 326434,
+        "countMoe": 21610
+      },
+      "medianHouseholdIncome": {
+        "estimate": 100056,
+        "moe": 1570
+      },
+      "medianGrossRent": {
+        "estimate": 1679,
+        "moe": 26
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "29",
+      "fips": "42",
+      "postal": "PA",
+      "name": "Pennsylvania",
+      "poverty": {
+        "estimate": 11.2,
+        "moe": 0.3,
+        "count": 1419062,
+        "countMoe": 39726
+      },
+      "medianHouseholdIncome": {
+        "estimate": 81473,
+        "moe": 603
+      },
+      "medianGrossRent": {
+        "estimate": 1329,
+        "moe": 13
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "30",
+      "fips": "36",
+      "postal": "NY",
+      "name": "New York",
+      "poverty": {
+        "estimate": 13.8,
+        "moe": 0.3,
+        "count": 2686029,
+        "countMoe": 58223
+      },
+      "medianHouseholdIncome": {
+        "estimate": 89210,
+        "moe": 934
+      },
+      "medianGrossRent": {
+        "estimate": 1704,
+        "moe": 14
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "31",
+      "fips": "44",
+      "postal": "RI",
+      "name": "Rhode Island",
+      "poverty": {
+        "estimate": 9.5,
+        "moe": 1,
+        "count": 102428,
+        "countMoe": 11265
+      },
+      "medianHouseholdIncome": {
+        "estimate": 91039,
+        "moe": 2617
+      },
+      "medianGrossRent": {
+        "estimate": 1531,
+        "moe": 63
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "32",
+      "fips": "24",
+      "postal": "MD",
+      "name": "Maryland",
+      "poverty": {
+        "estimate": 9.6,
+        "moe": 0.4,
+        "count": 590631,
+        "countMoe": 24525
+      },
+      "medianHouseholdIncome": {
+        "estimate": 107700,
+        "moe": 1661
+      },
+      "medianGrossRent": {
+        "estimate": 1822,
+        "moe": 22
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "33",
+      "fips": "10",
+      "postal": "DE",
+      "name": "Delaware",
+      "poverty": {
+        "estimate": 9.5,
+        "moe": 1.1,
+        "count": 98483,
+        "countMoe": 11350
+      },
+      "medianHouseholdIncome": {
+        "estimate": 92520,
+        "moe": 3776
+      },
+      "medianGrossRent": {
+        "estimate": 1614,
+        "moe": 53
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "34",
+      "fips": "34",
+      "postal": "NJ",
+      "name": "New Jersey",
+      "poverty": {
+        "estimate": 8.7,
+        "moe": 0.4,
+        "count": 817486,
+        "countMoe": 37816
+      },
+      "medianHouseholdIncome": {
+        "estimate": 107797,
+        "moe": 1374
+      },
+      "medianGrossRent": {
+        "estimate": 1885,
+        "moe": 19
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "35",
+      "fips": "37",
+      "postal": "NC",
+      "name": "North Carolina",
+      "poverty": {
+        "estimate": 12.1,
+        "moe": 0.4,
+        "count": 1316451,
+        "countMoe": 38555
+      },
+      "medianHouseholdIncome": {
+        "estimate": 77638,
+        "moe": 876
+      },
+      "medianGrossRent": {
+        "estimate": 1412,
+        "moe": 15
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "36",
+      "fips": "45",
+      "postal": "SC",
+      "name": "South Carolina",
+      "poverty": {
+        "estimate": 13.3,
+        "moe": 0.5,
+        "count": 720328,
+        "countMoe": 26240
+      },
+      "medianHouseholdIncome": {
+        "estimate": 73672,
+        "moe": 1216
+      },
+      "medianGrossRent": {
+        "estimate": 1395,
+        "moe": 25
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "37",
+      "fips": "13",
+      "postal": "GA",
+      "name": "Georgia",
+      "poverty": {
+        "estimate": 12.3,
+        "moe": 0.4,
+        "count": 1355056,
+        "countMoe": 45891
+      },
+      "medianHouseholdIncome": {
+        "estimate": 81847,
+        "moe": 761
+      },
+      "medianGrossRent": {
+        "estimate": 1575,
+        "moe": 15
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "38",
+      "fips": "33",
+      "postal": "NH",
+      "name": "New Hampshire",
+      "poverty": {
+        "estimate": 6.2,
+        "moe": 0.6,
+        "count": 84687,
+        "countMoe": 7755
+      },
+      "medianHouseholdIncome": {
+        "estimate": 106759,
+        "moe": 2502
+      },
+      "medianGrossRent": {
+        "estimate": 1742,
+        "moe": 39
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "39",
+      "fips": "50",
+      "postal": "VT",
+      "name": "Vermont",
+      "poverty": {
+        "estimate": 9.2,
+        "moe": 0.8,
+        "count": 57320,
+        "countMoe": 5264
+      },
+      "medianHouseholdIncome": {
+        "estimate": 86018,
+        "moe": 2458
+      },
+      "medianGrossRent": {
+        "estimate": 1338,
+        "moe": 57
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "40",
+      "fips": "23",
+      "postal": "ME",
+      "name": "Maine",
+      "poverty": {
+        "estimate": 9.9,
+        "moe": 0.6,
+        "count": 135814,
+        "countMoe": 8045
+      },
+      "medianHouseholdIncome": {
+        "estimate": 81760,
+        "moe": 1561
+      },
+      "medianGrossRent": {
+        "estimate": 1329,
+        "moe": 43
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "41",
+      "fips": "39",
+      "postal": "OH",
+      "name": "Ohio",
+      "poverty": {
+        "estimate": 12.4,
+        "moe": 0.3,
+        "count": 1437642,
+        "countMoe": 34404
+      },
+      "medianHouseholdIncome": {
+        "estimate": 74804,
+        "moe": 615
+      },
+      "medianGrossRent": {
+        "estimate": 1155,
+        "moe": 9
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "42",
+      "fips": "18",
+      "postal": "IN",
+      "name": "Indiana",
+      "poverty": {
+        "estimate": 11.9,
+        "moe": 0.4,
+        "count": 807140,
+        "countMoe": 25834
+      },
+      "medianHouseholdIncome": {
+        "estimate": 74516,
+        "moe": 875
+      },
+      "medianGrossRent": {
+        "estimate": 1187,
+        "moe": 12
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "43",
+      "fips": "17",
+      "postal": "IL",
+      "name": "Illinois",
+      "poverty": {
+        "estimate": 11.5,
+        "moe": 0.3,
+        "count": 1424283,
+        "countMoe": 38758
+      },
+      "medianHouseholdIncome": {
+        "estimate": 86676,
+        "moe": 814
+      },
+      "medianGrossRent": {
+        "estimate": 1419,
+        "moe": 17
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "44",
+      "fips": "26",
+      "postal": "MI",
+      "name": "Michigan",
+      "poverty": {
+        "estimate": 12.6,
+        "moe": 0.4,
+        "count": 1252598,
+        "countMoe": 37975
+      },
+      "medianHouseholdIncome": {
+        "estimate": 75832,
+        "moe": 691
+      },
+      "medianGrossRent": {
+        "estimate": 1220,
+        "moe": 11
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "45",
+      "fips": "55",
+      "postal": "WI",
+      "name": "Wisconsin",
+      "poverty": {
+        "estimate": 10.3,
+        "moe": 0.4,
+        "count": 598881,
+        "countMoe": 21321
+      },
+      "medianHouseholdIncome": {
+        "estimate": 80213,
+        "moe": 703
+      },
+      "medianGrossRent": {
+        "estimate": 1219,
+        "moe": 12
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "46",
+      "fips": "27",
+      "postal": "MN",
+      "name": "Minnesota",
+      "poverty": {
+        "estimate": 9,
+        "moe": 0.4,
+        "count": 515019,
+        "countMoe": 20412
+      },
+      "medianHouseholdIncome": {
+        "estimate": 92297,
+        "moe": 1085
+      },
+      "medianGrossRent": {
+        "estimate": 1357,
+        "moe": 17
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "47",
+      "fips": "19",
+      "postal": "IA",
+      "name": "Iowa",
+      "poverty": {
+        "estimate": 11,
+        "moe": 0.5,
+        "count": 346480,
+        "countMoe": 15391
+      },
+      "medianHouseholdIncome": {
+        "estimate": 76483,
+        "moe": 958
+      },
+      "medianGrossRent": {
+        "estimate": 1026,
+        "moe": 18
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "48",
+      "fips": "29",
+      "postal": "MO",
+      "name": "Missouri",
+      "poverty": {
+        "estimate": 11.5,
+        "moe": 0.4,
+        "count": 703944,
+        "countMoe": 21917
+      },
+      "medianHouseholdIncome": {
+        "estimate": 75485,
+        "moe": 937
+      },
+      "medianGrossRent": {
+        "estimate": 1142,
+        "moe": 15
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "49",
+      "fips": "21",
+      "postal": "KY",
+      "name": "Kentucky",
+      "poverty": {
+        "estimate": 15.9,
+        "moe": 0.5,
+        "count": 714123,
+        "countMoe": 20537
+      },
+      "medianHouseholdIncome": {
+        "estimate": 66447,
+        "moe": 962
+      },
+      "medianGrossRent": {
+        "estimate": 1072,
+        "moe": 16
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "50",
+      "fips": "47",
+      "postal": "TN",
+      "name": "Tennessee",
+      "poverty": {
+        "estimate": 12.6,
+        "moe": 0.4,
+        "count": 901438,
+        "countMoe": 29561
+      },
+      "medianHouseholdIncome": {
+        "estimate": 75875,
+        "moe": 816
+      },
+      "medianGrossRent": {
+        "estimate": 1356,
+        "moe": 17
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "51",
+      "fips": "01",
+      "postal": "AL",
+      "name": "Alabama",
+      "poverty": {
+        "estimate": 14.7,
+        "moe": 0.6,
+        "count": 741146,
+        "countMoe": 30199
+      },
+      "medianHouseholdIncome": {
+        "estimate": 67663,
+        "moe": 1147
+      },
+      "medianGrossRent": {
+        "estimate": 1121,
+        "moe": 15
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "52",
+      "fips": "28",
+      "postal": "MS",
+      "name": "Mississippi",
+      "poverty": {
+        "estimate": 18,
+        "moe": 0.7,
+        "count": 516582,
+        "countMoe": 21287
+      },
+      "medianHouseholdIncome": {
+        "estimate": 59346,
+        "moe": 1510
+      },
+      "medianGrossRent": {
+        "estimate": 1033,
+        "moe": 26
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "53",
+      "fips": "05",
+      "postal": "AR",
+      "name": "Arkansas",
+      "poverty": {
+        "estimate": 15,
+        "moe": 0.7,
+        "count": 454985,
+        "countMoe": 20484
+      },
+      "medianHouseholdIncome": {
+        "estimate": 65588,
+        "moe": 976
+      },
+      "medianGrossRent": {
+        "estimate": 1055,
+        "moe": 20
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "54",
+      "fips": "22",
+      "postal": "LA",
+      "name": "Louisiana",
+      "poverty": {
+        "estimate": 18.1,
+        "moe": 0.8,
+        "count": 812681,
+        "countMoe": 37572
+      },
+      "medianHouseholdIncome": {
+        "estimate": 65139,
+        "moe": 1183
+      },
+      "medianGrossRent": {
+        "estimate": 1105,
+        "moe": 15
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "55",
+      "fips": "40",
+      "postal": "OK",
+      "name": "Oklahoma",
+      "poverty": {
+        "estimate": 14.4,
+        "moe": 0.5,
+        "count": 577984,
+        "countMoe": 19191
+      },
+      "medianHouseholdIncome": {
+        "estimate": 68441,
+        "moe": 911
+      },
+      "medianGrossRent": {
+        "estimate": 1107,
+        "moe": 11
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "56",
+      "fips": "48",
+      "postal": "TX",
+      "name": "Texas",
+      "poverty": {
+        "estimate": 12.7,
+        "moe": 0.3,
+        "count": 3944498,
+        "countMoe": 84245
+      },
+      "medianHouseholdIncome": {
+        "estimate": 82625,
+        "moe": 670
+      },
+      "medianGrossRent": {
+        "estimate": 1515,
+        "moe": 11
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "57",
+      "fips": "30",
+      "postal": "MT",
+      "name": "Montana",
+      "poverty": {
+        "estimate": 11.1,
+        "moe": 0.8,
+        "count": 123916,
+        "countMoe": 8626
+      },
+      "medianHouseholdIncome": {
+        "estimate": 77099,
+        "moe": 2479
+      },
+      "medianGrossRent": {
+        "estimate": 1208,
+        "moe": 43
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "58",
+      "fips": "16",
+      "postal": "ID",
+      "name": "Idaho",
+      "poverty": {
+        "estimate": 9.7,
+        "moe": 0.7,
+        "count": 192162,
+        "countMoe": 13823
+      },
+      "medianHouseholdIncome": {
+        "estimate": 84234,
+        "moe": 1941
+      },
+      "medianGrossRent": {
+        "estimate": 1462,
+        "moe": 31
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "59",
+      "fips": "56",
+      "postal": "WY",
+      "name": "Wyoming",
+      "poverty": {
+        "estimate": 10.1,
+        "moe": 1.2,
+        "count": 57927,
+        "countMoe": 6961
+      },
+      "medianHouseholdIncome": {
+        "estimate": 80894,
+        "moe": 3128
+      },
+      "medianGrossRent": {
+        "estimate": 1087,
+        "moe": 57
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "60",
+      "fips": "08",
+      "postal": "CO",
+      "name": "Colorado",
+      "poverty": {
+        "estimate": 9.2,
+        "moe": 0.4,
+        "count": 540905,
+        "countMoe": 22893
+      },
+      "medianHouseholdIncome": {
+        "estimate": 99729,
+        "moe": 1273
+      },
+      "medianGrossRent": {
+        "estimate": 1839,
+        "moe": 16
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "61",
+      "fips": "35",
+      "postal": "NM",
+      "name": "New Mexico",
+      "poverty": {
+        "estimate": 15.5,
+        "moe": 0.8,
+        "count": 324248,
+        "countMoe": 16166
+      },
+      "medianHouseholdIncome": {
+        "estimate": 70342,
+        "moe": 1508
+      },
+      "medianGrossRent": {
+        "estimate": 1145,
+        "moe": 30
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "62",
+      "fips": "04",
+      "postal": "AZ",
+      "name": "Arizona",
+      "poverty": {
+        "estimate": 11.8,
+        "moe": 0.5,
+        "count": 880096,
+        "countMoe": 35622
+      },
+      "medianHouseholdIncome": {
+        "estimate": 82940,
+        "moe": 1117
+      },
+      "medianGrossRent": {
+        "estimate": 1698,
+        "moe": 17
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "63",
+      "fips": "49",
+      "postal": "UT",
+      "name": "Utah",
+      "poverty": {
+        "estimate": 8.6,
+        "moe": 0.6,
+        "count": 300470,
+        "countMoe": 19307
+      },
+      "medianHouseholdIncome": {
+        "estimate": 99311,
+        "moe": 2056
+      },
+      "medianGrossRent": {
+        "estimate": 1646,
+        "moe": 22
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "64",
+      "fips": "32",
+      "postal": "NV",
+      "name": "Nevada",
+      "poverty": {
+        "estimate": 11.4,
+        "moe": 0.6,
+        "count": 370875,
+        "countMoe": 19910
+      },
+      "medianHouseholdIncome": {
+        "estimate": 85198,
+        "moe": 1837
+      },
+      "medianGrossRent": {
+        "estimate": 1692,
+        "moe": 21
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "65",
+      "fips": "06",
+      "postal": "CA",
+      "name": "California",
+      "poverty": {
+        "estimate": 11.4,
+        "moe": 0.2,
+        "count": 4397101,
+        "countMoe": 64515
+      },
+      "medianHouseholdIncome": {
+        "estimate": 102159,
+        "moe": 390
+      },
+      "medianGrossRent": {
+        "estimate": 2160,
+        "moe": 9
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "66",
+      "fips": "41",
+      "postal": "OR",
+      "name": "Oregon",
+      "poverty": {
+        "estimate": 11.7,
+        "moe": 0.6,
+        "count": 490120,
+        "countMoe": 24105
+      },
+      "medianHouseholdIncome": {
+        "estimate": 86953,
+        "moe": 1920
+      },
+      "medianGrossRent": {
+        "estimate": 1629,
+        "moe": 18
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "67",
+      "fips": "53",
+      "postal": "WA",
+      "name": "Washington",
+      "poverty": {
+        "estimate": 10.3,
+        "moe": 0.4,
+        "count": 810880,
+        "countMoe": 29348
+      },
+      "medianHouseholdIncome": {
+        "estimate": 101946,
+        "moe": 719
+      },
+      "medianGrossRent": {
+        "estimate": 1873,
+        "moe": 16
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "68",
+      "fips": "02",
+      "postal": "AK",
+      "name": "Alaska",
+      "poverty": {
+        "estimate": 11,
+        "moe": 1.2,
+        "count": 78839,
+        "countMoe": 8342
+      },
+      "medianHouseholdIncome": {
+        "estimate": 95220,
+        "moe": 4301
+      },
+      "medianGrossRent": {
+        "estimate": 1500,
+        "moe": 44
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "69",
+      "fips": "15",
+      "postal": "HI",
+      "name": "Hawaii",
+      "poverty": {
+        "estimate": 9.3,
+        "moe": 0.7,
+        "count": 130762,
+        "countMoe": 10345
+      },
+      "medianHouseholdIncome": {
+        "estimate": 105013,
+        "moe": 3065
+      },
+      "medianGrossRent": {
+        "estimate": 2009,
+        "moe": 69
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "70",
+      "fips": "54",
+      "postal": "WV",
+      "name": "West Virginia",
+      "poverty": {
+        "estimate": 16,
+        "moe": 0.8,
+        "count": 274202,
+        "countMoe": 14288
+      },
+      "medianHouseholdIncome": {
+        "estimate": 61340,
+        "moe": 1301
+      },
+      "medianGrossRent": {
+        "estimate": 921,
+        "moe": 22
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "71",
+      "fips": "20",
+      "postal": "KS",
+      "name": "Kansas",
+      "poverty": {
+        "estimate": 10.2,
+        "moe": 0.5,
+        "count": 294734,
+        "countMoe": 15221
+      },
+      "medianHouseholdIncome": {
+        "estimate": 77824,
+        "moe": 1333
+      },
+      "medianGrossRent": {
+        "estimate": 1134,
+        "moe": 15
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "72",
+      "fips": "31",
+      "postal": "NE",
+      "name": "Nebraska",
+      "poverty": {
+        "estimate": 10.2,
+        "moe": 0.7,
+        "count": 200232,
+        "countMoe": 13515
+      },
+      "medianHouseholdIncome": {
+        "estimate": 81614,
+        "moe": 1319
+      },
+      "medianGrossRent": {
+        "estimate": 1194,
+        "moe": 20
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "73",
+      "fips": "38",
+      "postal": "ND",
+      "name": "North Dakota",
+      "poverty": {
+        "estimate": 9,
+        "moe": 0.9,
+        "count": 69137,
+        "countMoe": 7056
+      },
+      "medianHouseholdIncome": {
+        "estimate": 81545,
+        "moe": 2073
+      },
+      "medianGrossRent": {
+        "estimate": 1071,
+        "moe": 32
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "74",
+      "fips": "46",
+      "postal": "SD",
+      "name": "South Dakota",
+      "poverty": {
+        "estimate": 11.8,
+        "moe": 0.9,
+        "count": 106660,
+        "countMoe": 7996
+      },
+      "medianHouseholdIncome": {
+        "estimate": 80506,
+        "moe": 1946
+      },
+      "medianGrossRent": {
+        "estimate": 1089,
+        "moe": 33
+      },
+      "status": "source-checked"
+    },
+    {
+      "placeId": "75",
+      "fips": "12",
+      "postal": "FL",
+      "name": "Florida",
+      "poverty": {
+        "estimate": 11.2,
+        "moe": 0.3,
+        "count": 2563194,
+        "countMoe": 66139
+      },
+      "medianHouseholdIncome": {
+        "estimate": 80846,
+        "moe": 521
+      },
+      "medianGrossRent": {
+        "estimate": 1866,
+        "moe": 11
+      },
+      "status": "source-checked"
+    }
+  ],
+  "nationalContext": {
+    "name": "United States",
+    "geoid": "0100000US",
+    "poverty": {
+      "estimate": 11.8,
+      "moe": 0.1,
+      "count": 39264183,
+      "countMoe": 277365
+    },
+    "medianHouseholdIncome": {
+      "estimate": 84780,
+      "moe": 215
+    },
+    "medianGrossRent": {
+      "estimate": 1557,
+      "moe": 4
+    }
+  },
+  "coverage": {
+    "states": 50,
+    "statePoverty": 50,
+    "stateMedianHouseholdIncome": 50,
+    "stateMedianGrossRent": 50
+  },
+  "guards": [
+    "Statistics are observed 2025 aggregates released in 2026, not 2027 measured values.",
+    "Report uncertainty with point estimates; avoid declaring a clear order from overlapping intervals alone.",
+    "Do not infer local bottom-decile household net wealth, global individual wealth rank, eligible programs, or admissions odds from these columns.",
+    "Do not divide the gross-rent median by the household-income median and present the result as observed renter burden (different populations).",
+    "No represented gap is converted to a zero. If data becomes suppressed or missing, use explicit null estimate and MOE with reason."
+  ]
+}
