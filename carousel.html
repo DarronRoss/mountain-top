@@ -119,13 +119,30 @@ body[data-concept=on]{background:radial-gradient(ellipse at 50% 12%,#293f40,#142
 @media(max-width:700px){#concept .cx-stages[data-focus="0"] .cx-stage:nth-child(2),#concept .cx-stages[data-focus="1"] .cx-stage:nth-child(1){display:none}}
 @media(max-width:650px){#concept .cx-stage{padding:10px}#concept .cx-hero{height:228px;grid-template-columns:minmax(0,1.1fr) minmax(110px,1fr)}#concept .cx-status{font-size:.63rem}#concept .cx-legend{margin:8px 0 12px}#concept .cx-row{min-height:44px}#concept .cx-film button{min-width:98px}}
 
+#concept .mt-select{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:12px}
+#concept .mt-select label{display:grid;min-width:0;gap:5px;color:#f5d69b;font-weight:650}
+#concept .mt-select select{width:100%;min-width:0;min-height:44px;font-size:1rem;background:#183439;color:#fff;border:1px solid #718d86;border-radius:9px;padding:7px}
+#concept summary{cursor:pointer;padding:10px 0;color:#b0dfdb}
+#pair-question{text-align:center;color:#f8dbab;font:1.35rem Georgia,serif;margin:12px auto}
+#concept .mt-house{background:#092029;border-radius:12px;padding:16px;font-size:1rem;line-height:1.45;margin-top:10px}
+.mt-house>strong{color:#f1d198}.mt-house p{margin:6px 0}.mt-line{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-bottom:1px solid #375156;font-variant-numeric:tabular-nums}
+.mt-share{height:12px;border-radius:6px;overflow:hidden;background:#42575d}.mt-share div{height:100%;background:#59d7bb}
+#pair-all table{width:100%;text-align:left;border-collapse:collapse}#pair-all th{position:sticky;top:0;background:#153238}#pair-all :is(td,th){padding:8px;white-space:nowrap;border-bottom:1px solid #456466}
+#concept .cx-hero{height:auto;min-height:235px}#concept .cx-hero-inner{justify-content:center}
+#concept .cx-stage{display:grid;grid-template-rows:auto auto auto auto 1fr;align-content:start;grid-template-columns:minmax(0,1fr)}
+#concept .cx-reel{min-height:0}#concept .cx-hero-summary,#concept .cx-row small{font-size:.9rem}
+@media(min-width:701px) and (prefers-reduced-motion:no-preference){#concept .cx-stage[data-cx-turn] .cx-reel{animation:mt-arrive .62s ease-out both;transform-origin:center bottom}@keyframes mt-arrive{from{transform:perspective(1100px) rotateY(-32deg) translateZ(-60px);opacity:.28}to{transform:perspective(1100px) rotateY(0);opacity:1}}}
+@media(max-width:700px){#concept .mt-select{grid-template-columns:repeat(2,minmax(0,1fr))}#concept .mt-select label:last-child{grid-column:1/-1}#concept .cx-tools{position:sticky;top:0;z-index:6;background:#0c2129ef}#concept .cx-hero{grid-template-columns:1fr}#concept .cx-hero img{max-height:195px}}
 </style></head><body><header><div class="brand"><b>▲</b> MOUNTAIN TOP <span class="sub"> / Humanity through time</span></div><div><a href="?preview=wave1">Wave 1 evidence carousel</a> · <a href="./">Original site</a></div></header><main id="concept" hidden aria-labelledby="cx-title">
- <div class="cx-top"><span class="cx-mark">MOUNTAINTOP / WAVE 1</span><button id="cx-full">Full screen</button></div>
+ <div class="cx-top"><span class="cx-mark">MOUNTAINTOP / PRIVATE REVIEW</span><button id="cx-full">Full screen</button></div>
  <h1 id="cx-title">What would your family risk<br> for a chance at a better life?</h1>
- <p class="cx-intro">Wave 1 review · Two galleries, one timeline. Turn the reel to inspect real sources, or select a fact to see its evidence.</p>
- <nav class="cx-routes" aria-label="Wave 1 routes">
+ <p class="cx-intro">Two places, one year. Choose an object or document to inspect its evidence.</p>
+ <details><summary>Original Wave 1 pairings</summary><nav class="cx-routes" aria-label="Wave 1 routes">
   <button data-cx-route="0">London ↔ Patuxet</button><button data-cx-route="1">Patuxet / Plymouth</button><button data-cx-route="2">Jamestown</button><button data-cx-route="3">Amsterdam</button><button data-cx-route="4">Paris</button>
- </nav>
+ </nav></details>
+ <div id="pair-controls" hidden>
+ <div class="mt-select"><label>Place A<select id="pair-a"></select></label><label>Place B<select id="pair-b"></select></label><label>Shared household lens<select id="pair-lens"></select></label></div>
+ <p id="pair-question"></p></div><div role="status" id="pair-error"></div>
  <div class="cx-views" aria-label="Mobile scene selection"><button data-cx-focus="0">Left</button><button data-cx-focus="1">Right</button><button data-cx-focus="both">Both</button></div>
  <div class="cx-tools">
   <div class="cx-range"><button id="cx-prev" aria-label="Previous checkpoint">‹</button><span>1475</span><input id="cx-time" type="range" min="0" max="22" value="0" aria-label="Shared historical checkpoint"><span>2025</span><button id="cx-next" aria-label="Next checkpoint">›</button></div>
@@ -134,6 +151,8 @@ body[data-concept=on]{background:radial-gradient(ellipse at 50% 12%,#293f40,#142
  <p class="cx-route-caption" id="cx-note"></p>
  <ul class="cx-legend" id="cx-legend" aria-label="Evidence status legend"></ul>
  <div class="cx-stages" id="cx-stages" data-focus="0"></div>
+ <details hidden id="pair-all"><summary id="pair-caption"></summary><p>Choose a place to compare with A. Counts refer to the named census area. Dashes indicate missing records. State labels identify areas across time, including before statehood.</p>
+ <div style="overflow:auto;max-height:58vh"><table><thead><tr><th>Place</th><th>Scope</th><th>Index</th><th>Residents</th><th>Households</th><th>One-person share</th></tr></thead><tbody id="pair-table"></tbody></table></div></details>
  <div class="cx-links"><a href="https://darronross.github.io/mountain-top/carousel.html?wave=1" id="cx-historical">Open the historical prototype</a><a href="https://github.com/DarronRoss/mountain-top/pull/2">Review build on GitHub</a></div>
 </main>
 <dialog id="cx-drawer" aria-labelledby="cx-drawer-title"><button class="cx-dialog-close" id="cx-close" aria-label="Close source details">✕</button><div id="cx-detail"></div></dialog>
@@ -210,7 +229,7 @@ function detail(s,k){const m=metric(s,k),[i,label]=labels[k],l=m.label||label;re
 function openDrawer(s,k){const r=records(s),p=photo(s);el("drawerContent").innerHTML='<h2 id="drawerTitle">'+esc(state.mode==="us"?"American life":loc(s).join(" · "))+'</h2><p>'+y()+' · '+(state.mode==="us"?(modern()?["Lower 20%","Middle 20%","Upper 20%","All consumer units"][state.side[s].c]:"Historical context; income class unknown"):cls[state.side[s].c])+' lens</p>'+(k==="chapter"?chapterDetail(s):k&&k!=="visual"?detail(s,k):'')+(k==="visual"||k==="chapter"?'':'<div class="detailgrid">'+Object.keys(labels).map(x=>'<button data-detail="'+s+':'+x+'">'+icon(labels[x][0])+esc(labels[x][1])+'</button>').join("")+'</div>')+(k?'':chapterDetail(s)+Object.keys(labels).map(x=>detail(s,x)).join(""))+(p?'<div class="detail"><h3>Visual provenance</h3><p>'+esc(p.credit)+' · '+esc(p.caption)+'</p><p>Chapter: '+y()+' · Location: '+esc(loc(s)[1])+'</p><p>'+esc(p.scope||"Context image only; no household income group or representative living conditions established. Independent visual and rights review pending.")+'</p>'+(p.license?'<p><a href="'+esc(p.license)+'">Rights / license record</a></p>':'<p>License link not recorded; rights review pending.</p>')+'<a href="'+esc(p.url)+'">Image record</a></div>':'')+r.civic.map(a=>'<div class="detail"><h3>'+esc(a[1]+" · "+a[3])+'</h3><p>'+esc(a[4]+" "+a[6])+'</p>'+(D.sources[a[5]]?'<a href="'+esc(D.sources[a[5]][1])+'">Source</a>':'')+'</div>').join("");if(!el("drawer").open)el("drawer").showModal();el("drawer").scrollTop=0}
 document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.phoneStage!==undefined){phoneStage=b.dataset.phoneStage;updatePhoneStage()}else if(b.dataset.wave!==undefined){openWave(+b.dataset.wave);el("wave-picker").open=false;el("wave-picker-label").focus()}else if(b.id==="mode"){clearWaveSelection();state.mode=state.mode==="us"?"compare":"us";if(state.mode==="us")state.side[0].p=0;render()}else if(b.id==="prev"){state.i=Math.max(timelineBounds(state.mode)[0],state.i-1);render()}else if(b.id==="next"){state.i=Math.min(timelineBounds(state.mode)[1],state.i+1);render()}else if(b.id==="swap"){state.side.reverse();render()}else if(b.id==="close")el("drawer").close();else if(b.dataset.year){state.i=years.indexOf(+b.dataset.year);render()}else if(b.dataset.class){const [s,c]=b.dataset.class.split(":").map(Number);state.side[s].c=c;render()}else if(b.dataset.chapter!==undefined)openDrawer(+b.dataset.chapter,"chapter");else if(b.dataset.visual!==undefined)openDrawer(+b.dataset.visual,"visual");else if(b.dataset.more!==undefined)openDrawer(+b.dataset.more);else if(b.dataset.detail){const [s,k]=b.dataset.detail.split(":");openDrawer(+s,k)}});
 document.addEventListener("change",e=>{if(e.target.dataset.place!==undefined){clearWaveSelection();state.side[+e.target.dataset.place].p=+e.target.value;render()}});el("time").addEventListener("input",e=>{state.i=+e.target.value;render()});render();if(new URLSearchParams(location.search).get("wave")==="1")openWave(0);
-</script><script>(() => {
+</script><script src="data/paired-profiles.js"></script><script>(() => {
 const q=id=>document.getElementById(id), params=new URLSearchParams(location.search);
 if(params.get('preview')!=='wave1'&&!window.MT_OFFLINE_PREVIEW)return;
 const dates=Array.from({length:23},(_,i)=>1475+i*25), places={london:'London',patuxet:'Patuxet',plymouth:'Plymouth Colony',boston:'Boston',jamestown:'Jamestown',williamsburg:'Williamsburg',amsterdam:'Amsterdam',paris:'Paris'};
@@ -259,22 +278,23 @@ for(const yr of dates)jump.add(new Option(yr,yr));
 const tag=k=>'<span class="cx-status" data-code="'+k+'"><span aria-hidden="true">'+status[k][0]+'</span> '+status[k][1]+'</span>';
 q('cx-legend').innerHTML=Object.keys(status).map(k=>'<li>'+tag(k)+'</li>').join('');
 const topic=i=>'<span class="cx-topic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+topics[i][1]+'"/></svg>'+topics[i][0]+'</span>';
-const pair=()=>{const yr=dates[ix], keys=[...routes[route]];if(route===0&&yr===1625)keys[1]='plymouth';return swapped?keys.reverse():keys};
+let adapter=null,chosen=null;const pair=()=>{if(chosen)return swapped?[...chosen].reverse():chosen;const yr=dates[ix], keys=[...routes[route]];if(route===0&&yr===1625)keys[1]='plymouth';return swapped?keys.reverse():keys};
 function gallery(place, side, yr) {
  const [cards,rows]=cache[place+':'+yr] || [[],{}];
  const id=active[place]&&cards.includes(active[place])?active[place]:cards[0], d=C[id];
  const hero=d?'<button class="cx-hero" data-cx-inspect="'+id+'" data-cx-place="'+place+'">'+(d[8]?'<img src="'+(window.MT_EVIDENCE_ART?.[id]||d[8])+'" alt="'+d[0]+'">':'')+'<span class="cx-hero-inner">'+tag(d[4])+'<small>'+d[2]+' · '+d[1]+'</small><strong>'+d[0]+'</strong><span class="cx-hero-summary">'+d[5]+'</span><span class="cx-journal">Inspect source ↗</span></span></button>':'<div class="cx-hero cx-gap"><div class="cx-hero-inner">'+tag('gap')+'<small>'+places[place]+' · '+yr+'</small><strong>No sourced visual for this stop</strong><p>This checkpoint stays open. It is not filled with a different place, year, or invented scene.</p></div></div>';
  const strip=cards.length?'<div class="cx-film" role="group" aria-label="'+places[place]+' evidence reel">'+cards.slice(0,12).map(k=>{const c=C[k];return '<button data-cx-piece="'+k+'" data-cx-place="'+place+'" aria-pressed="'+(k===id)+'">'+(c[8]?'<img src="'+(window.MT_EVIDENCE_ART?.[k]||c[8])+'" alt="">':'')+'<strong>'+c[0]+'</strong><small>'+status[c[4]][0]+' '+c[2]+'</small></button>'}).join('')+'</div>':'';
  const metrics='<div class="cx-rows" aria-label="'+places[place]+' comparison facts">'+topics.map((_,i)=>{const row=rows[i];return row?'<button class="cx-row" data-proof="'+row[2]+'" data-cx-place="'+place+'">'+topic(i)+'<span><strong>'+row[0]+'</strong><br><small>'+row[1]+' · inspect ↗</small></span></button>':'<div class="cx-row">'+topic(i)+'<small>⊘ No comparable record</small></div>'}).join('')+'</div>';
- return '<article class="cx-stage" data-cx-turn><div class="cx-stagehead"><div><div class="cx-label">'+(side===0?'Gallery A':'Gallery B')+' · '+yr+'</div><h2>'+places[place]+'</h2></div><span class="cx-counter">'+cards.length+' '+(cards.length===1?'source':'sources')+' shown</span></div><div class="cx-reel">'+(d?'<div class="cx-back" aria-hidden="true"></div><div class="cx-back" aria-hidden="true"></div>':'')+hero+'</div>'+strip+metrics+'</article>';
+ return '<article class="cx-stage" data-cx-turn><div class="cx-stagehead"><div><div class="cx-label">'+(side===0?'Gallery A':'Gallery B')+' · '+yr+'</div><h2>'+esc(chosen?adapter.name(place,yr):places[place])+'</h2></div><span class="cx-counter">'+cards.length+' '+(cards.length===1?'source':'sources')+' shown</span></div><div class="cx-reel">'+(d?'<div class="cx-back" aria-hidden="true"></div><div class="cx-back" aria-hidden="true"></div>':'')+hero+'</div>'+strip+(chosen?adapter.draw(place,yr):'')+metrics+'</article>';
 }
 function paint(skip=false){
  const yr=dates[ix],keys=pair();
  q('cx-year').textContent=yr+' · '+(ix+1)+' / '+dates.length;slider.value=ix;slider.setAttribute('aria-valuetext',String(yr));jump.value=yr;q('cx-prev').disabled=ix===0;q('cx-next').disabled=ix===22;
  stage.dataset.focus=focus;
  if(!skip){stage.innerHTML=keys.map((k,i)=>gallery(k,i,yr)).join('');stage.querySelectorAll('img').forEach(img=>{const fail=()=>{if(img.parentElement?.classList.contains('cx-hero')){const note=img.parentElement.querySelector('.cx-journal');if(note)note.textContent='Image unavailable · inspect source ↗';}img.remove();};img.addEventListener('error',fail,{once:true});if(img.complete&&!img.naturalWidth)fail();});}
- q('cx-note').textContent=route===0&&yr===1625?'London and Plymouth Colony are compared at the same checkpoint. Plymouth’s museum photograph is from 2017. Missing is not zero.':'Shared checkpoint, separately dated sources. Missing is not zero. These galleries do not imply matched pay, land, or freedoms.';
- document.querySelectorAll('[data-cx-route]').forEach((b,i)=>b.setAttribute('aria-pressed',String(i===route)));
+ if(chosen)adapter.align(keys,yr);
+ q('cx-note').textContent=chosen?'Shared year · each source keeps its actual date. Area figures cover all households or residents.':route===0&&yr===1625?'London and Plymouth Colony are compared at the same checkpoint. Plymouth’s museum photograph is from 2017. Missing is not zero.':'Shared checkpoint, separately dated sources. Missing is not zero. These galleries do not imply matched pay, land, or freedoms.';
+ document.querySelectorAll('[data-cx-route]').forEach((b,i)=>b.setAttribute('aria-pressed',String(!chosen&&i===route)));
  document.querySelectorAll('[data-cx-focus]').forEach(b=>{b.setAttribute('aria-pressed',String(b.dataset.cxFocus===focus));if(b.dataset.cxFocus!=='both')b.textContent=places[keys[+b.dataset.cxFocus]]});
 }
 function open(used,id,place){
@@ -289,8 +309,19 @@ slider.oninput=()=>setYear(+slider.value);jump.onchange=()=>setYear(dates.indexO
 q('cx-full').onclick=()=>{if(document.fullscreenElement)document.exitFullscreen();else if(document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{q('cx-full').textContent='Use browser full screen'});else q('cx-full').textContent='Use browser full screen';};
 q('cx-close').onclick=()=>dialog.close();dialog.onclose=()=>opener?.focus();
 function selectPiece(place,id){active[place]=id;paint();const b=stage.querySelector('[data-cx-piece="'+id+'"][data-cx-place="'+place+'"]');b?.focus({preventScroll:true});b?.scrollIntoView({block:'nearest',inline:'nearest'});}
-q('concept').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.cxRoute!==undefined){route=+d.cxRoute;swapped=false;focus='0';active={};paint();}else if(d.cxFocus!==undefined){focus=d.cxFocus;paint(true);}else if(d.cxPiece){selectPiece(d.cxPlace,d.cxPiece);}else if(d.cxInspect){open(b,d.cxInspect,d.cxPlace);}else if(d.proof){active[d.cxPlace]=d.proof;paint();open(stage.querySelector('[data-proof="'+d.proof+'"][data-cx-place="'+d.cxPlace+'"]'),d.proof,d.cxPlace);}});
+q('concept').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(d.cxRoute!==undefined){route=+d.cxRoute;chosen=null;
+ if(adapter){const u=new URL(location.href);for(const k of ['left','right','lens'])u.searchParams.delete(k);u.searchParams.set('route',route);u.searchParams.set('year',dates[ix]);history.replaceState(null,'',u);q('pair-all').hidden=true;for(const id of ['pair-a','pair-b']){q(id).selectedIndex=-1;for(const opt of q(id).options)opt.disabled=false;}q('pair-question').textContent='Choose a place above for the full comparison.';}
+ swapped=false;focus='0';active={};paint();}else if(d.cxFocus!==undefined){focus=d.cxFocus;paint(true);}else if(d.cxPiece){selectPiece(d.cxPlace,d.cxPiece);}else if(d.cxInspect){open(b,d.cxInspect,d.cxPlace);}else if(d.proof){active[d.cxPlace]=d.proof;paint();open(stage.querySelector('[data-proof="'+d.proof+'"][data-cx-place="'+d.cxPlace+'"]'),d.proof,d.cxPlace);}});
 document.addEventListener('keydown',e=>{if(dialog.open||!(e.key==='ArrowLeft'||e.key==='ArrowRight'))return;const off=e.key==='ArrowRight'?1:-1;if(e.target.matches('[data-cx-piece]')){const items=[...e.target.parentElement.querySelectorAll('button')],i=items.indexOf(e.target),n=items[i+off];if(n){e.preventDefault();selectPiece(n.dataset.cxPlace,n.dataset.cxPiece);}return;}if(e.target.matches('input,select,button,a'))return;e.preventDefault();setYear(ix+off);});
 document.body.dataset.concept='on';q('concept').hidden=false;paint();
+if(!window.MT_OFFLINE_PREVIEW){
+ const update=next=>{chosen=[...next];swapped=false;active={};q('pair-all').hidden=false;paint()};
+ window.mountProfiles({q,dates,places,cache,C,status,esc,params,update}).then(api=>{
+  adapter=api;
+  q('cx-legend').innerHTML=Object.keys(status).map(k=>'<li>'+tag(k)+'</li>').join('');
+  if(!params.has('route')||params.has('left'))update(api.pair);
+  else q('pair-all').hidden=true;
+ }).catch(e=>{console.error(e);q('pair-error').textContent='Full catalog unavailable. Open the served QA build to load all profiles.'});
+}
 })();
 </script></body></html>

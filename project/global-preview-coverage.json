@@ -348,7 +348,8 @@
         "24:1925",
         "25:1875",
         "25:1925"
-      ]
+      ],
+      "proof": "Sites deployment status succeeded for this exact version and commit. The 58 added keys match the dated source catalog. Full registry join against the v23 source checkout: 295 distinct source-linked drafts, 280 gaps. Static reconciliation only. No image rights, browser, or historical acceptance implied."
     }
   ],
   "allStops": 575,
