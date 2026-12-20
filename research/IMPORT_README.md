@@ -28,3 +28,5 @@ For an evidence-mapped queue, join each `gapQueues.candidateReview` key to candi
 - Opportunity-program records need the official operator, current check date, service geography, eligibility caveats and source URLs. A directory listing is not a confirmed opening, award or eligibility decision. Use no personal data.
 
 An import is evidence intake, not a role receipt or acceptance. Preserve Research → Creative → Independent Review → Progress gates; no Q approval, integration, deployment or publication is implied.
+
+Sprint 04: validate every batch with `python3 scripts/collect.py import-washington BATCH.json --dry-run` before accepting it; see [WASHINGTON_SCHEMA_RECONCILIATION.md](WASHINGTON_SCHEMA_RECONCILIATION.md) and [../collection/README.md](../collection/README.md).

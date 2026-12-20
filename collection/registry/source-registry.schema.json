@@ -1,0 +1,123 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Mountain Top open-evidence source registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "sources"],
+  "properties": {
+    "schemaVersion": {"const": 1},
+    "note": {"type": "string"},
+    "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}}
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "title", "publisher", "enabled", "kind", "format", "access", "rights", "limits", "refresh", "payload", "coverage"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{2,80}$"},
+        "title": {"type": "string", "minLength": 1},
+        "publisher": {"type": "string", "minLength": 1},
+        "enabled": {"type": "boolean"},
+        "kind": {"enum": ["public-api", "static-file", "bulk-download", "museum-api"]},
+        "format": {"enum": ["json", "csv", "xml", "pipe-delimited", "pdf"]},
+        "notes": {"type": "string"},
+        "access": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["url", "allowedHosts", "robots"],
+          "properties": {
+            "url": {"type": "string", "pattern": "^https://", "format": "uri"},
+            "allowedHosts": {"type": "array", "minItems": 1, "items": {"type": "string", "pattern": "^[a-z0-9.-]+$"}},
+            "credentialEnv": {"type": ["string", "null"], "pattern": "^[A-Z][A-Z0-9_]*$"},
+            "credentialParam": {"type": ["string", "null"]},
+            "credentialHeader": {"type": ["string", "null"]},
+            "robots": {"enum": ["respect", "not-applicable-documented-api"]},
+            "accept": {"type": "string"}
+          }
+        },
+        "rights": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["status", "licenseId", "termsUrl", "termsCheckedOn", "storagePermitted", "displayMode"],
+          "properties": {
+            "status": {"enum": ["unverified", "public-domain", "cc0", "cc-by", "other-open", "restricted", "unknown"]},
+            "licenseId": {"type": ["string", "null"]},
+            "termsUrl": {"type": ["string", "null"], "format": "uri"},
+            "termsCheckedOn": {"type": ["string", "null"], "format": "date"},
+            "attribution": {"type": ["string", "null"]},
+            "storagePermitted": {"type": "boolean"},
+            "displayMode": {"enum": ["link-only", "media-cleared", "blocked"]}
+          }
+        },
+        "limits": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["minIntervalSeconds", "maxRequestsPerRun", "maxAttempts", "timeoutSeconds", "maxBytes"],
+          "properties": {
+            "minIntervalSeconds": {"type": "number", "minimum": 0.05},
+            "maxRequestsPerRun": {"type": "integer", "minimum": 1, "maximum": 1000},
+            "maxAttempts": {"type": "integer", "minimum": 1, "maximum": 5},
+            "timeoutSeconds": {"type": "number", "minimum": 1, "maximum": 300},
+            "maxBytes": {"type": "integer", "minimum": 1024, "maximum": 2147483648},
+            "backoffSeconds": {"type": "number", "minimum": 0},
+            "circuitBreakerFailures": {"type": "integer", "minimum": 1, "maximum": 20},
+            "circuitCooldownHours": {"type": "number", "minimum": 0}
+          }
+        },
+        "refresh": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["intervalHours", "staleAfterHours"],
+          "properties": {
+            "intervalHours": {"type": "number", "minimum": 0},
+            "staleAfterHours": {"type": "number", "minimum": 1}
+          }
+        },
+        "payload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["idField"],
+          "properties": {
+            "idField": {"type": "string", "minLength": 1},
+            "expectedColumns": {"type": "array", "items": {"type": "string"}},
+            "requiredFields": {"type": "array", "items": {"type": "string"}},
+            "minRecords": {"type": "integer", "minimum": 0},
+            "maxRecords": {"type": "integer", "minimum": 1},
+            "recordsPath": {"type": "string"},
+            "recordTag": {"type": "string"},
+            "delimiter": {"type": "string", "minLength": 1, "maxLength": 1},
+            "recordSchema": {"type": "object"}
+          }
+        },
+        "mapping": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "title": {"type": "string"},
+            "objectUrl": {"type": "string"},
+            "objectUrlTemplate": {"type": "string", "pattern": "^https://.*\\{id\\}"},
+            "date": {"type": "string"},
+            "creator": {"type": "string"},
+            "imageUrl": {"type": "string"},
+            "publicDomainField": {"type": "string"},
+            "accession": {"type": "string"},
+            "placeId": {"type": "string"},
+            "year": {"type": "string"},
+            "institution": {"type": "string"}
+          }
+        },
+        "coverage": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["places", "years"],
+          "properties": {
+            "places": {"type": "array", "items": {"type": "string", "pattern": "^(all-cities|all-states|\\d{2})$"}},
+            "years": {"type": ["array", "string"], "items": {"type": "integer"}},
+            "scope": {"type": "string"}
+          }
+        }
+      }
+    }
+  }
+}

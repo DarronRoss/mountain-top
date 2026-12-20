@@ -9,6 +9,66 @@
     "templateOnly",
     "records"
   ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "templateOnly": {
+            "const": true
+          }
+        },
+        "required": [
+          "templateOnly"
+        ]
+      },
+      "then": {
+        "properties": {
+          "records": {
+            "properties": {
+              "historicalCandidates": {
+                "maxItems": 0
+              },
+              "stateMetrics": {
+                "maxItems": 0
+              },
+              "opportunityPrograms": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "records": {
+            "anyOf": [
+              {
+                "properties": {
+                  "historicalCandidates": {
+                    "minItems": 1
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "stateMetrics": {
+                    "minItems": 1
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "opportunityPrograms": {
+                    "minItems": 1
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ],
   "properties": {
     "$schema": {
       "const": "./washington-import.schema.json"
@@ -16,37 +76,6 @@
     "schemaVersion": {
       "const": 1
     },
-    "allOf": [
-      {
-        "if": {
-          "properties": {
-            "templateOnly": {
-              "const": true
-            }
-          },
-          "required": [
-            "templateOnly"
-          ]
-        },
-        "then": {
-          "properties": {
-            "records": {
-              "properties": {
-                "historicalCandidates": {
-                  "maxItems": 0
-                },
-                "stateMetrics": {
-                  "maxItems": 0
-                },
-                "opportunityPrograms": {
-                  "maxItems": 0
-                }
-              }
-            }
-          }
-        }
-      }
-    ],
     "templateOnly": {
       "type": "boolean"
     },
@@ -351,6 +380,9 @@
             "research-reviewed",
             "blocked"
           ]
+        },
+        "retrieval": {
+          "$ref": "#/$defs/retrieval"
         }
       }
     },
@@ -439,6 +471,9 @@
             "research-reviewed",
             "blocked"
           ]
+        },
+        "retrieval": {
+          "$ref": "#/$defs/retrieval"
         }
       },
       "allOf": [
@@ -597,6 +632,46 @@
             "operator-verified",
             "blocked"
           ]
+        },
+        "retrieval": {
+          "$ref": "#/$defs/retrieval"
+        }
+      }
+    },
+    "retrieval": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Optional provenance link to an immutable collection retrieval record (collection/). Absent in schema-v1 batches.",
+      "required": [
+        "sourceId",
+        "retrievalId",
+        "sha256"
+      ],
+      "properties": {
+        "sourceId": {
+          "type": "string",
+          "minLength": 1
+        },
+        "retrievalId": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "licenseId": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "termsCheckedOn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
         }
       }
     }

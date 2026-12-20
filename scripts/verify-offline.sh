@@ -14,3 +14,5 @@ test -s "$tmp/first"
 cmp "$tmp/first" "$tmp/repeat"
 echo "Reproducible candidate rows: $(wc -l < "$tmp/first")"
 node scripts/packet.mjs
+python3 scripts/collect.py validate-registry
+(cd collection && python3 -m unittest discover -s tests -t .)
