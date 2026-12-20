@@ -2,6 +2,8 @@
 
 **Date:** 2026-12-20 · **Working branch:** `sprint01-engineering-20261220`
 
+**Local integration commit:** `92b50f8e127ad45585cd57c3913bb9a689ca7b38` (two-parent commit on this working branch; no GitHub PR merge or push)
+
 ## Delivery state
 
 | Area | Evidence | Current blocker |
@@ -55,4 +57,4 @@ The remaining `production-report` workflow job is pinned to `ubuntu-24.04`, matc
 4. Resolve PR #2's remote dirty state by approved push only after review; no push is performed in this sprint.
 5. Keep PR #3 unmerged until the owner confirms storage and billing safeguards.
 
-No merge, deployment, publication, paid service, secret access or premium AI job was performed.
+No GitHub PR merge, deployment, publication, paid service, secret access or premium AI job was performed.
