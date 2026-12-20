@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex"><title>U.S. Opportunity Atlas | Mountaintop</title>
+<style>
+:root{color-scheme:dark;--bg:#0b101a;--ink:#f5f7fd;--soft:#b7c5d8;--line:#41516a;--panel:#131d2c;--a:#7ee8dc;--b:#fbc58c}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,sans-serif}a{color:var(--a)}a,button,select,summary{outline-offset:4px}a:focus-visible,button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #fff}header,main{max-width:78rem;margin:auto;padding:1rem clamp(1rem,4vw,3rem)}header{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap;border-bottom:1px solid var(--line)}h1{font-size:clamp(2.25rem,6vw,4.8rem);line-height:1.04;max-width:18ch;margin:.55rem 0}h2,h3,p{margin:.15rem 0 .6rem}.eyebrow{color:var(--a);font-size:.875rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.standfirst{max-width:64ch;color:var(--soft);margin-bottom:1.2rem}.pilot{color:var(--soft);font-size:.93rem}.control{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.75rem;margin:1.2rem 0}.control label{display:grid;gap:.3rem;font-weight:bold}select,button,summary{font:inherit}select,button{min-height:44px;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:.55rem;padding:.5rem}.chart{border:1px solid var(--line);border-radius:1rem;padding:clamp(.6rem,2vw,1.2rem);background:radial-gradient(ellipse at 48% 40%,#1b2f46,var(--bg) 80%)}summary{cursor:pointer;padding:.4rem 0}.mapbar{margin:.4rem 0;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap}.mapbar button[aria-pressed=true]{border-color:var(--a);background:#1f3e48}.tiles{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:.24rem;max-width:48rem;margin:auto}.tile{padding:.2rem;min-height:44px;font-size:.9rem;font-weight:700}.tile[data-side=a]{background:var(--a);color:#072123;border-color:var(--a)}.tile[data-side=b]{background:var(--b);color:#291705;border-color:var(--b)}.key{display:flex;gap:1rem;flex-wrap:wrap;margin-top:.8rem;color:var(--soft)}.chip{padding:0 .32rem;border-radius:.2rem;color:#071823;font-weight:800}.chip.a{background:var(--a)}.chip.b{background:var(--b)}.compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.8rem;margin:1rem 0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:.85rem;border-top:4px solid var(--a);padding:1rem}.panel[data-side=b]{border-top-color:var(--b)}.panel h2{font-size:clamp(1.22rem,2.5vw,1.65rem)}.panel ul{padding-left:1.15rem}.panel .missing{color:var(--soft)}.challenge{padding:.85rem 1rem;border-left:3px solid var(--a);background:var(--panel)}.dialog{width:min(100% - 1.5rem,38rem);max-height:86dvh;overflow:auto;background:var(--panel);color:var(--ink);border:1px solid var(--line);border-radius:1rem;padding:1rem}.dialog::backdrop{background:#000a}.dialog form{margin-bottom:.8rem}.dialog li{margin-bottom:.8rem}.sr{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}@media(max-width:710px){.tiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:.2rem}.tiles .empty{display:none}.control{grid-template-columns:1fr 1fr}.control label:first-child{grid-column:1/-1}}@media(max-width:440px){.compare{grid-template-columns:1fr}.tile{min-height:44px}}@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+.atlas-dataset{margin:1rem 0;padding:1rem;border:1px solid var(--line);border-radius:.8rem;background:var(--panel)}.atlas-dataset ul{padding-left:1.2rem}.atlas-dataset figure{margin:.8rem 0;padding:.75rem;border:1px solid var(--line);border-radius:.5rem}.atlas-dataset figcaption{font-weight:700}.datum{display:grid;grid-template-columns:minmax(5rem,.9fr) minmax(5rem,2fr) minmax(8rem,1.2fr);gap:.5rem;align-items:center;margin:.35rem 0}.track{background:#0a111d;border-radius:.3rem;height:.56rem;overflow:hidden}.bar{background:var(--a);height:100%;display:block}.datum:nth-of-type(2) .bar{background:var(--b)}@media(max-width:500px){.datum{grid-template-columns:1fr 1fr}.datum .track{grid-column:1/-1;grid-row:2}.datum .number{text-align:right}}</style></head><body>
+<header><strong>Mountaintop</strong><a href="carousel.html">Back to the historical atlas</a></header>
+<main><p class="eyebrow">United States · 2027 planning concept</p><h1>Where could I get my start?</h1>
+<p class="standfirst">Compare places to learn, work, and build stability. Pick a sample situation and two states. This preview does not collect any personal details or determine what you qualify for.</p>
+<p class="pilot">Michigan and Ohio have selected official resource links. All 50 states are selectable. Census state-level context and selected public resources appear where validated; individual wages, benefits, and wealth ranks are not modeled.</p>
+<section aria-label="Configure comparison"><div class="control"><label>Sample situation <select id="scenario"><option value="school">Exploring while in school</option><option value="start">Starting out at 18</option><option value="family">Planning with a family</option></select></label><label>State A<select id="a"></select></label><label>State B<select id="b"></select></label></div>
+<p id="question" class="challenge"></p>
+<details class="chart" open><summary>Explore the 50-state tile map <span class="pilot">(approximate layout; state list on small screens)</span></summary><div class="mapbar" role="group" aria-label="Choose which comparison slot the map changes"><span>Set next selection:</span><button id="target-a" type="button" aria-pressed="true">State A</button><button id="target-b" type="button" aria-pressed="false">State B</button></div><div id="tiles" class="tiles" role="group" aria-label="50 selectable state tiles"></div><div class="key"><span><span class="chip a">A</span> First state</span><span><span class="chip b">B</span> Second state</span><span>Colors identify your selections, not rankings.</span></div></details>
+<p id="status" role="status" class="sr"></p><div id="compare" class="compare" aria-label="State comparison"></div><section id="baseline" class="atlas-dataset" aria-labelledby="baseline-title"></section></section>
+<p class="pilot">2027 is a planning horizon, not the date of a measured result. An official program page does not establish eligibility, award size, demand, or open seats. Use the provider’s rules for the relevant year and location.</p>
+<details id="grand-rapids" class="chart"><summary>Grand Rapids case study: can I train and afford a room?</summary>
+<p>Compare the same apprenticeship in two seasons. This is an educational example, not an offer, personal budget, or eligibility check.</p>
+<label for="gr-season">Select a season</label>
+<select id="gr-season"><option value="paid">Paid landscaping season</option><option value="class">Off-season classes</option></select>
+<p id="gr-season-result" role="status">A sample 40-hour paid week at the posted starting rate of $17 per hour is $680 before deductions. Forty hours are not guaranteed.</p>
+<ul><li><strong>Training:</strong> The Kent ISD posting lists a January 8, 2027 application deadline (no cutoff time posted) and a February 1 start. Confirm the cohort with GRCC. Listed requirements include age 18+, diploma or GED, and employer hiring.</li>
+<li><strong>Room:</strong> A citywide gross-rent statistic is not the price of a room. Room cost is unknown in this example.</li>
+<li><strong>Bus:</strong> The adult Wave card has a $60 calendar-month cap; contactless payments do not. Verify the worksite and arrival time before assuming a bus commute.</li></ul>
+<p><a href="https://www.kentisd.org/parents--community/workforce-development/job-board/">Kent ISD posting</a> · <a href="https://www.grcc.edu/schools-departments/school-workforce-training/apprenticeship-programs/landscaping-apprenticeship">GRCC program</a> · <a href="https://www.ridetherapid.org/fares-passes/purchase-fare/fares-options">The Rapid fare rules</a></p></details>
+<noscript>JavaScript is needed for the state picker and comparison.</noscript></main>
+<dialog id="details" class="dialog" aria-labelledby="detail-title"><form method="dialog"><button id="close" autofocus>Close details</button></form><h2 id="detail-title"></h2><div id="detail-content"></div></dialog>
+<script>
+const season=document.getElementById("gr-season");
+season.addEventListener("change",()=>{document.getElementById("gr-season-result").textContent=season.value==="class"?"The posting lists roughly eight hours of coursework per week. Pay during the off-season is not established; those classroom hours are not counted as paid work.":"A sample 40-hour paid week at the posted starting rate of $17 per hour is $680 before deductions. Forty hours are not guaranteed.";});
+
+const states=[{"id":"26","name":"Massachusetts","code":"MA"},{"id":"27","name":"Virginia","code":"VA"},{"id":"28","name":"Connecticut","code":"CT"},{"id":"29","name":"Pennsylvania","code":"PA"},{"id":"30","name":"New York","code":"NY"},{"id":"31","name":"Rhode Island","code":"RI"},{"id":"32","name":"Maryland","code":"MD"},{"id":"33","name":"Delaware","code":"DE"},{"id":"34","name":"New Jersey","code":"NJ"},{"id":"35","name":"North Carolina","code":"NC"},{"id":"36","name":"South Carolina","code":"SC"},{"id":"37","name":"Georgia","code":"GA"},{"id":"38","name":"New Hampshire","code":"NH"},{"id":"39","name":"Vermont","code":"VT"},{"id":"40","name":"Maine","code":"ME"},{"id":"41","name":"Ohio","code":"OH"},{"id":"42","name":"Indiana","code":"IN"},{"id":"43","name":"Illinois","code":"IL"},{"id":"44","name":"Michigan","code":"MI"},{"id":"45","name":"Wisconsin","code":"WI"},{"id":"46","name":"Minnesota","code":"MN"},{"id":"47","name":"Iowa","code":"IA"},{"id":"48","name":"Missouri","code":"MO"},{"id":"49","name":"Kentucky","code":"KY"},{"id":"50","name":"Tennessee","code":"TN"},{"id":"51","name":"Alabama","code":"AL"},{"id":"52","name":"Mississippi","code":"MS"},{"id":"53","name":"Arkansas","code":"AR"},{"id":"54","name":"Louisiana","code":"LA"},{"id":"55","name":"Oklahoma","code":"OK"},{"id":"56","name":"Texas","code":"TX"},{"id":"57","name":"Montana","code":"MT"},{"id":"58","name":"Idaho","code":"ID"},{"id":"59","name":"Wyoming","code":"WY"},{"id":"60","name":"Colorado","code":"CO"},{"id":"61","name":"New Mexico","code":"NM"},{"id":"62","name":"Arizona","code":"AZ"},{"id":"63","name":"Utah","code":"UT"},{"id":"64","name":"Nevada","code":"NV"},{"id":"65","name":"California","code":"CA"},{"id":"66","name":"Oregon","code":"OR"},{"id":"67","name":"Washington","code":"WA"},{"id":"68","name":"Alaska","code":"AK"},{"id":"69","name":"Hawaii","code":"HI"},{"id":"70","name":"West Virginia","code":"WV"},{"id":"71","name":"Kansas","code":"KS"},{"id":"72","name":"Nebraska","code":"NE"},{"id":"73","name":"North Dakota","code":"ND"},{"id":"74","name":"South Dakota","code":"SD"},{"id":"75","name":"Florida","code":"FL"}], grid=[["__","__","__","__","__","__","__","__","__","__","__","ME"],["__","__","__","__","__","__","WI","__","__","__","VT","NH"],["WA","ID","MT","ND","MN","IL","MI","__","__","NY","MA","RI"],["OR","NV","WY","SD","IA","IN","OH","PA","NJ","CT","__","__"],["CA","UT","CO","NE","MO","KY","WV","VA","MD","DE","__","__"],["__","AZ","NM","KS","AR","TN","NC","SC","__","__","__","__"],["__","__","__","OK","LA","MS","AL","GA","__","__","__","__"],["AK","HI","__","TX","__","__","__","FL","__","__","__","__"]];
+const pilot={
+44:{places:"Grand Rapids and Detroit are examples to research, not recommendations.", resources:[
+["Education","Community College Guarantee","Michigan’s eligibility page covers recent graduates, FAFSA, full-time enrollment and district rules. Check before making a plan.","https://www.michigan.gov/mistudentaid/programs/michigan-achievement-scholarship/community-college-guarantee"],
+["Career training","Michigan Achievement Skills Scholarship","Check eligible career programs, cohort requirements and how to apply through MI Student Aid.","https://www.michigan.gov/mistudentaid/programs/michigan-achievement-scholarship/career-training"]]},
+41:{places:"Columbus and Cleveland are examples to research, not recommendations.", resources:[
+["Career training","OhioMeansJobs: training funding","Explore state-listed training assistance. Eligibility and local access vary.","https://ohiomeansjobs.ohio.gov/job-seekers/build-your-career/career-preparation/find-funding-for-training"],
+["Apprenticeships","OhioMeansJobs: learn a skilled trade","Explore the state’s apprenticeship information. An information listing does not guarantee a place or job.","https://ohiomeansjobs.ohio.gov/job-seekers/build-your-career/career-preparation/find-an-apprenticeship"]]}
+};
+const questions={school:"Which routes let a high-school student explore training and college before choosing?",start:"Where might a first job and a training route cover the essentials? Costs and wages need comparable data first.",family:"What would housing, childcare and transportation leave for a family after work and any usable support? No such budget has been verified yet."};
+const fields=[["Entry pay","Choose the same occupation, wage statistic, year and geography before comparing."],["Rent and essentials","Need a matched housing unit and period, plus transportation or childcare where relevant."],["Colleges and training","Official navigation links don’t establish cost, admission, availability or completion."],["Support","Program eligibility, waitlists and actual access are distinct. This page determines none."],["Wealth rank","Not available. Income and household net wealth are different; no matched state or world percentile is loaded."]];
+const generic=["Federal resources","USAGov benefits directory","Use federal resources to find program rules and next steps. This link does not screen for eligibility.","https://www.usa.gov/benefits"];
+const $=id=>document.getElementById(id), byId=new Map(states.map(x=>[x.id,x])), byCode=new Map(states.map(x=>[x.code,x]));let active="a", opener; const valid=s=>byId.has(s);
+const params=new URLSearchParams(location.search);let a=valid(params.get("a"))?params.get("a"):"44", b=valid(params.get("b"))?params.get("b"):"41";if(a===b)b=a==="41"?"44":"41";
+function node(tag,t){const n=document.createElement(tag);if(t)n.textContent=t;return n;}
+function resourceList(rows){const ul=node("ul");rows.forEach(([type,title,note,url])=>{const li=node("li"),link=node("a",title);link.href=url;li.append(link,node("p",type+" · "+note));ul.append(li);});return ul;}
+
+const inFips="25 51 09 42 36 44 24 10 34 37 45 13 33 50 23 39 18 17 26 55 27 19 29 21 47 01 28 05 22 40 48 30 16 56 08 35 04 49 32 06 41 53 02 15 54 20 31 38 46 12".split(" ");
+const fipsById=Object.fromEntries(states.map((s,i)=>[s.id,inFips[i]]));
+const metricMeta={
+medianHouseholdIncome:["Median household income","per year, in 2025 inflation-adjusted U.S. dollars","households",false],
+medianGrossRent:["Median gross rent","per month, in 2025 U.S. dollars","renter-occupied units paying cash rent",false],
+poverty:["Share below poverty level","percent of people; margin in percentage points","people with poverty status determined",true]};
+let statPack=null, progPack=null, statsById=new Map(), loadStat="Loading Census evidence…",loadProg="Loading curated public resources…";
+function nValue(value,pct){return pct?value.toFixed(1)+"%":new Intl.NumberFormat("en-US",{style:"currency",currency:"USD",maximumFractionDigits:0}).format(value);}
+function nMoe(value,pct){return pct?value.toFixed(1)+" pp":nValue(value,false);}
+function metricFor(row,key){
+ const q=row?.[key];return q&&Number.isFinite(q.estimate)&&q.estimate>=0&&Number.isFinite(q.moe)&&q.moe>=0?q:null;
+}
+function sourceFor(key){
+ const src=statPack?.sources?.[key];
+ return typeof src==="string"?{url:src}:src||{};
+}
+function httpsLink(url){try{return new URL(url).protocol==="https:"?url:null;}catch{return null;}}
+function lineLink(title,url){const href=httpsLink(url);if(!href)return node("span",title);const l=node("a",title);l.href=href;l.referrerPolicy="no-referrer";return l;}
+function renderBaseline(){
+ const zone=$("baseline"), heading=node("h2","Compare Census baselines");
+ heading.id="baseline-title";zone.replaceChildren(heading);
+ if(!statPack){zone.append(node("p",loadStat));return;}
+ zone.append(node("p","2025 American Community Survey (1-year): published state estimates; ranges below are 90% margins of error. The bars start at zero within each measure. State medians and population shares cannot predict personal expenses or eligibility."));
+ for(const [key,[label,unit,pop,pct]] of Object.entries(metricMeta)){
+  const rows=[a,b].map(id=>[byId.get(id),metricFor(statsById.get(id),key)]);
+  const src=sourceFor(key), figure=node("figure"), title=node("figcaption",label);
+  figure.append(title,node("p",unit+" · "+pop));
+  if(rows.some(([,cell])=>!cell)){
+   figure.append(node("p","Comparable estimates and margins were not available for both states. No chart drawn."));
+  }else{
+   const limit=Math.max(1,...rows.map(([,v])=>v.estimate));
+   rows.forEach(([state,value])=>{
+    const row=node("div"), track=node("span"), bar=node("span"), number=node("span",nValue(value.estimate,pct)+" ± "+nMoe(value.moe,pct));
+    row.className="datum"; track.className="track"; track.setAttribute("aria-hidden","true"); bar.className="bar";bar.style.width=(100*value.estimate/limit)+"%";track.append(bar);number.className="number";
+    row.append(node("span",state.name),track,number);figure.append(row);
+   });
+  }
+  const url=src.tableUrl||src.url||src.sourceUrl||src.bulkUrl||src.apiUrl||src.reportUrl;
+  const side=node("p","Source: ");side.append(lineLink(src.table||src.title||src.name||"U.S. Census Bureau",url));figure.append(side,node("p",src.limits||""));zone.append(figure);
+ }
+}
+function curated(id){
+ const fips=fipsById[id];
+ return (progPack?.programs||[]).filter(p=>Array.isArray(p.scope?.stateFips)&&(!p.scope.stateFips.length||p.scope.stateFips.includes(fips)));
+}
+function curatedList(id){
+ const ul=node("ul");for(const p of curated(id)){
+  const li=node("li");li.append(lineLink(p.title,p.officialUrl),node("p",p.operator+" · "+p.scope.coverageLabel),node("p",p.guard),node("p","Checked "+(p.checkedOn||progPack.checkedOn)+" · "+p.readiness));
+  ul.append(li);
+ }return ul;
+}
+function loadEvidence(){
+ function get(path){return fetch(path,{credentials:"same-origin",referrerPolicy:"no-referrer"}).then(r=>{if(!r.ok)throw Error("unavailable");return r.json();});}
+ get("data/us-opportunities-state-baseline.json").then(pack=>{
+  if(pack.schemaVersion!==1||pack.observationYear!==2025||!pack.sources||Object.keys(metricMeta).some(k=>pack.sources[k]?.dataset!=="2025 ACS 1-year estimates")||!Array.isArray(pack.states)||pack.states.length!==50)throw Error("unexpected schema");
+  const m=new Map(pack.states.map(s=>[String(s.placeId),s]));
+  if(m.size!==50||states.some(s=>String(m.get(s.id)?.fips)!==fipsById[s.id]))throw Error("unexpected geography");
+  statPack=pack;statsById=m;renderBaseline();
+ }).catch(()=>{loadStat="The canonical Census baseline could not be loaded or validated. No numeric comparisons are shown.";renderBaseline();});
+ get("data/us-opportunity-program-pilot.json").then(pack=>{
+  if(pack.schemaVersion!==1||!Array.isArray(pack.programs))throw Error("unexpected schema");
+  progPack=pack;loadProg="Curated resources checked "+pack.checkedOn+". State geography tags are for discovery, not eligibility.";render();
+ }).catch(()=>{loadProg="The curated program dataset could not be loaded. Manually checked starting links remain available where listed.";render();});
+}
+function details(id,button){opener=button;const state=byId.get(id), data=pilot[id];$("detail-title").textContent=state.name+" · Resources and gaps";const body=$("detail-content");body.replaceChildren(node("p",data?.places||"No local city shortlist has been validated."),node("p",loadProg),...(progPack?[curatedList(id)]:[]),resourceList([...(data?.resources||[]),generic]),node("h3","What this comparison cannot answer"));const ul=node("ul");fields.forEach(([label,note])=>ul.append(node("li",label+": "+note)));body.append(ul);$("details").showModal();}
+$("details").addEventListener("close",()=>opener?.focus());
+for(const side of ["a","b"]){for(const s of [...states].sort((x,y)=>x.name.localeCompare(y.name))){const opt=node("option",s.name);opt.value=s.id;$(side).append(opt);}
+$(side).addEventListener("change",()=>pick(side,$(side).value));$("target-"+side).addEventListener("click",()=>{active=side;for(const x of ["a","b"])$("target-"+x).setAttribute("aria-pressed",String(x===active));});}
+function pick(side,id){if(!valid(id))return;if(side==="a"){if(id===b)b=a;a=id;}else{if(id===a)a=b;b=id;}const next=new URL(location.href);next.searchParams.set("a",a);next.searchParams.set("b",b);try{history.replaceState(null,"",next);}catch{}render();}
+for(const code of grid.flat()){const s=byCode.get(code);if(!s){const skip=node("span");skip.className="empty";skip.setAttribute("aria-hidden","true");$("tiles").append(skip);continue;}const tile=node("button",s.code);tile.type="button";tile.className="tile";tile.dataset.id=s.id;tile.addEventListener("click",()=>pick(active,s.id));$("tiles").append(tile);}
+function render(){for(const [side,id] of [["a",a],["b",b]])$(side).value=id;
+for(const tile of $("tiles").querySelectorAll("button")){const id=tile.dataset.id,side=id===a?"a":id===b?"b":"";tile.dataset.side=side;tile.textContent=byId.get(id).code+(side?" "+side.toUpperCase():"");tile.setAttribute("aria-label",byId.get(id).name+(side?", selected as State "+side.toUpperCase():""));}
+$("compare").replaceChildren(...[["a",a],["b",b]].map(([side,id])=>{const state=byId.get(id), data=pilot[id], panel=node("article");panel.className="panel";panel.dataset.side=side;panel.append(node("h2","State "+side.toUpperCase()+" · "+state.name),node("p",data?.places||"City examples and provider records have not been reviewed."));const ul=node("ul");ul.className="missing";fields.forEach(([label])=>ul.append(node("li",label+": "+(label==="Colleges and training"&&(data||curated(id).length)?"Official starting links — not comparable":"Not modeled"))));const btn=node("button","Open "+state.name+" resources and evidence");btn.type="button";btn.addEventListener("click",()=>details(id,btn));panel.append(ul,btn);return panel;}));
+$("status").textContent="Comparing "+byId.get(a).name+" and "+byId.get(b).name+"."; renderBaseline(); }
+$("scenario").addEventListener("change",()=>{$("question").textContent=questions[$("scenario").value];});$("question").textContent=questions.school;render();loadEvidence();
+</script></body></html>

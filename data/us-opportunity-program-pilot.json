@@ -1,0 +1,288 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-12-19",
+  "status": "review-ready-pilot",
+  "eligibilityNotice": "These are options to explore, not eligibility decisions, awards, openings, or enrollment guarantees. Verify current details with the official operator.",
+  "privacy": "Anonymous scenarios only; no identity, birth date, address, family finances, immigration status, or other personal inputs. Never send user-selected scenario or profile fields to external links.",
+  "scopeNote": "Geography codes are discovery indexes, not evidence of program access or residency. City, county, tuition district, campus, and workforce region are not interchangeable. Empty arrays mean no filter at that level. Checked date is not a claim about 2027 rules.",
+  "programs": [
+    {
+      "id": "mi-grcc-community-college-guarantee",
+      "title": "Community College Guarantee at GRCC",
+      "operator": "Michigan Student Aid and Grand Rapids Community College",
+      "category": "community-college",
+      "path": "Explore tuition assistance for an associate degree or certificate.",
+      "scope": {
+        "kind": "tuition-district",
+        "stateFips": [
+          "26"
+        ],
+        "coverageLabel": "Grand Rapids Community College; in-district tuition refers to Kent Intermediate School District, not the whole city or county by default.",
+        "placeFips": [
+          "2634000"
+        ],
+        "countyFips": [
+          "26081"
+        ]
+      },
+      "readiness": "Recent high school or equivalency completers; check timing and residency.",
+      "checkedOn": "2026-12-19",
+      "officialUrl": "https://www.grcc.edu/mi-community-college-guarantee",
+      "guard": "No household income requirement for this pathway, but FAFSA, timing, residency and other rules apply. Tuition support is not all expenses or admission.",
+      "sources": [
+        {
+          "label": "State eligibility",
+          "url": "https://www.michigan.gov/mistudentaid/programs/michigan-achievement-scholarship/community-college-guarantee"
+        },
+        {
+          "label": "State eligibility FAQ",
+          "url": "https://www.michigan.gov/mistudentaid/programs/michigan-achievement-scholarship/community-college-guarantee/frequently-asked-questions/for-students-and-families/eligibility"
+        }
+      ]
+    },
+    {
+      "id": "mi-reconnect",
+      "title": "Michigan Reconnect",
+      "operator": "State of Michigan",
+      "category": "community-college",
+      "path": "Explore last-dollar tuition assistance.",
+      "scope": {
+        "kind": "state",
+        "stateFips": [
+          "26"
+        ],
+        "coverageLabel": "Michigan; in-district coverage depends on the participating college.",
+        "placeFips": [],
+        "countyFips": []
+      },
+      "readiness": "Adults age 21 or older exploring a first college degree or qualifying certificate.",
+      "checkedOn": "2026-12-19",
+      "officialUrl": "https://www.michigan.gov/en/reconnect/about",
+      "guard": "Officially lists age 21+, residency, specified high school completion, and no associate or bachelor's degree. Out-of-district and other costs may remain.",
+      "sources": [
+        {
+          "label": "Official eligibility FAQ",
+          "url": "https://www.michigan.gov/reconnect/faqs/categories/eligibility"
+        }
+      ]
+    },
+    {
+      "id": "mi-west-works-ascend",
+      "title": "Ascend Youth Services and WIOA youth referrals",
+      "operator": "West Michigan Works! / local youth providers",
+      "category": "workforce",
+      "path": "Find a county provider for education, career coaching or work-based learning.",
+      "scope": {
+        "kind": "workforce-region",
+        "stateFips": [
+          "26"
+        ],
+        "coverageLabel": "Seven named West Michigan Works! counties; confirm county provider.",
+        "placeFips": [],
+        "countyFips": [
+          "26005",
+          "26015",
+          "26067",
+          "26081",
+          "26117",
+          "26121",
+          "26139"
+        ]
+      },
+      "readiness": "In-school and out-of-school career explorers; WIOA categories have different rules.",
+      "checkedOn": "2026-12-19",
+      "officialUrl": "https://www.westmiworks.org/job-seekers/achieve-a-better-brighter-future/youth/youth-program-providers/",
+      "guard": "Michigan WIOA generally distinguishes in-school ages 14–21 and out-of-school ages 16–24. Other eligibility criteria and exceptions apply; the local operator determines access.",
+      "sources": [
+        {
+          "label": "Michigan WIOA Youth",
+          "url": "https://www.michigan.gov/en/leo/bureaus-agencies/wd/programs-services/workforce-innovation-and-opportunity-act-wioa-youth-program"
+        }
+      ]
+    },
+    {
+      "id": "mi-training-connect",
+      "title": "Michigan Training Connect",
+      "operator": "Pure Michigan Talent Connect",
+      "category": "workforce",
+      "path": "Browse eligible training providers and ask Michigan Works! about funding.",
+      "scope": {
+        "kind": "state",
+        "stateFips": [
+          "26"
+        ],
+        "coverageLabel": "Michigan; verify each provider and training location.",
+        "placeFips": [],
+        "countyFips": []
+      },
+      "readiness": "People exploring occupational training.",
+      "checkedOn": "2026-12-19",
+      "officialUrl": "https://www.mitalent.org/mitc",
+      "guard": "A provider listing does not establish personal qualification for a WIOA Individual Training Account, funding, or an available seat.",
+      "sources": [
+        {
+          "label": "Local workforce services",
+          "url": "https://www.westmiworks.org/contact/"
+        }
+      ]
+    },
+    {
+      "id": "mi-registered-apprenticeship",
+      "title": "Registered apprenticeships in Michigan",
+      "operator": "Michigan Department of Labor and Economic Opportunity",
+      "category": "apprenticeship",
+      "path": "Explore occupations, sponsors, and posted openings.",
+      "scope": {
+        "kind": "state",
+        "stateFips": [
+          "26"
+        ],
+        "coverageLabel": "Michigan; sponsors and openings have specific locations.",
+        "placeFips": [],
+        "countyFips": []
+      },
+      "readiness": "Career explorers and job seekers; requirements vary by sponsor.",
+      "checkedOn": "2026-12-19",
+      "officialUrl": "https://www.michigan.gov/leo/bureaus-agencies/wd/apprenticeships/career-seekers",
+      "guard": "A sponsor or occupation listing is not a confirmed opening. Confirm employer, registration, prerequisites, location, and posting date.",
+      "sources": [
+        {
+          "label": "Michigan registered group sponsors by area",
+          "url": "https://www.michigan.gov/leo/bureaus-agencies/wd/apprenticeships/registered-apprenticeship-group-sponsors"
+        },
+        {
+          "label": "Federal apprenticeship finder",
+          "url": "https://www.apprenticeship.gov/apprenticeship-job-finder"
+        }
+      ]
+    },
+    {
+      "id": "mi-newcomer-resource-hub",
+      "title": "Michigan Newcomer Resource Hub",
+      "operator": "Michigan 211 and Office of Global Michigan",
+      "category": "newcomer-navigation",
+      "path": "Find local referrals for education, food, health, and other resources.",
+      "scope": {
+        "kind": "state",
+        "stateFips": [
+          "26"
+        ],
+        "coverageLabel": "Michigan; providers have local service areas.",
+        "placeFips": [],
+        "countyFips": []
+      },
+      "readiness": "New arrivals and families seeking local navigation.",
+      "checkedOn": "2026-12-19",
+      "officialUrl": "https://mi211.org/newcomers",
+      "guard": "A directory result is not an eligibility determination, legal advice, or a benefits guarantee. The map does not collect or infer immigration status.",
+      "sources": [
+        {
+          "label": "Michigan 211 general help",
+          "url": "https://mi211.org/get-help"
+        }
+      ]
+    },
+    {
+      "id": "mi-bridges",
+      "title": "MI Bridges benefits and local resources",
+      "operator": "Michigan Department of Health and Human Services",
+      "category": "benefits",
+      "path": "Find official benefits information and local help.",
+      "scope": {
+        "kind": "state",
+        "stateFips": [
+          "26"
+        ],
+        "coverageLabel": "Michigan; program rules and service areas vary.",
+        "placeFips": [],
+        "countyFips": []
+      },
+      "readiness": "People exploring state food, health, cash, child care or emergency assistance.",
+      "checkedOn": "2026-12-19",
+      "officialUrl": "https://newmibridges.michigan.gov/s/isd-landing-page?language=en_US",
+      "guard": "Eligibility and awards are determined separately by the responsible agency, not this map. Submit any application details only through the official portal.",
+      "sources": [
+        {
+          "label": "Michigan DHHS guidance",
+          "url": "https://www.michigan.gov/mdhhs/keep-mi-healthy/chronicdiseases/disabhealth/finding-your-way/finding-your-way-mdhhs"
+        }
+      ]
+    },
+    {
+      "id": "us-federal-student-aid-estimator",
+      "title": "Federal Student Aid Estimator",
+      "operator": "U.S. Department of Education / Federal Student Aid",
+      "category": "college-finance",
+      "path": "Estimate possible federal aid on the official site.",
+      "scope": {
+        "kind": "national",
+        "stateFips": [],
+        "coverageLabel": "Federal aid; college and state aid are separate.",
+        "placeFips": [],
+        "countyFips": []
+      },
+      "readiness": "People preparing for college or career school.",
+      "checkedOn": "2026-12-19",
+      "officialUrl": "https://studentaid.gov/aid-estimator/",
+      "guard": "An estimate is not a FAFSA submission, aid offer, or admission decision. Enter personal inputs only on the official site.",
+      "sources": [
+        {
+          "label": "Official FAFSA application",
+          "url": "https://studentaid.gov/h/apply-for-aid/fafsa"
+        }
+      ]
+    },
+    {
+      "id": "us-college-scorecard",
+      "title": "College Scorecard",
+      "operator": "U.S. Department of Education",
+      "category": "college-comparison",
+      "path": "Compare reported institutions, costs, outcomes and fields of study.",
+      "scope": {
+        "kind": "national",
+        "stateFips": [],
+        "coverageLabel": "U.S. institutions and fields represented in federal data.",
+        "placeFips": [],
+        "countyFips": []
+      },
+      "readiness": "People exploring college and certificate options.",
+      "checkedOn": "2026-12-19",
+      "officialUrl": "https://collegescorecard.ed.gov/",
+      "guard": "Net price and earnings reflect labeled cohorts and years and may be suppressed. They are not personal prices or outcomes; consult the college and its net-price calculator.",
+      "sources": [
+        {
+          "label": "Federal catalog and downloads",
+          "url": "https://catalog.data.gov/dataset/college-scorecard"
+        },
+        {
+          "label": "Field-of-study methods",
+          "url": "https://collegescorecard.ed.gov/assets/FieldOfStudyDataDocumentation.pdf"
+        }
+      ]
+    },
+    {
+      "id": "us-benefit-finder",
+      "title": "USAGov Benefit Finder",
+      "operator": "USAGov",
+      "category": "benefits",
+      "path": "Browse government benefits by life event or category.",
+      "scope": {
+        "kind": "national",
+        "stateFips": [],
+        "coverageLabel": "National directory; eligibility and access vary by program and location.",
+        "placeFips": [],
+        "countyFips": []
+      },
+      "readiness": "People exploring support while getting established.",
+      "checkedOn": "2026-12-19",
+      "officialUrl": "https://www.usa.gov/benefit-finder",
+      "guard": "Suggested programs are not eligibility or approval. Confirm current application, timing, and program rules with the responsible agency.",
+      "sources": [
+        {
+          "label": "USAGov guidance on legitimate benefits",
+          "url": "https://www.usa.gov/no-free-money"
+        }
+      ]
+    }
+  ]
+}

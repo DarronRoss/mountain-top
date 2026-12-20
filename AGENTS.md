@@ -1,6 +1,6 @@
 # Mountain Top — agent operating instructions
 
-**Current scope (Dec. 18, 2026):** All five Wave 1 routes and all 23 dates are active for first-pass review. The prior London-only/Boston hold is historical. Use [.github/copilot-instructions.md](.github/copilot-instructions.md) and the [Wave 1 queue](https://github.com/DarronRoss/mountain-top/blob/qa/london-1475-accessibility-20261217/project/wave1-queue.json) before relying on older sequencing notes below. Progress is the sole app/queue writer. Evidence, independent review, and human release approval remain mandatory; zero incremental spend and no merge/deployment without approval.
+**Current scope (Dec. 20, 2026):** Continue all 25 city routes × 23 checkpoints and the 50-state framework in parallel. Apply the [current profile runbook](project/PROFILE_RUNBOOK.md), [.github/copilot-instructions.md](.github/copilot-instructions.md), [delivery packets](project/DELIVERY_PACKETS.md), and [U.S. Opportunity Lab](project/US_OPPORTUNITY_LAB.md) before assigning work. The v25 deployment ledger, not the older timeline below, is authoritative for hosted city counts. Progress is the sole app/queue writer. Independent review and human release approval remain mandatory; zero incremental spend and no merge/deployment without approval.
 
 
 
@@ -25,5 +25,7 @@ Preserve December 11 handoff, original data and archive. Resolve older conflicti
 | Engineering (Progress) | Canonical carousel.html, existing evidence.js, state, URL, semantic hotspot, charts and automated tests; minimal CSS/SVG first | Review with actual desktop, 390px, 1920px screenshots, runtime logs and exact SHA |
 | Independent Review | Source and rights audit, visual quality, comparison validity, keyboard/reduced-motion and browser tests; pass/fail + blockers | Plato and human release decision |
 
-## Gate discipline
+## Historical London-first gate notes
+The following London-specific blockers are dated historical context. The current Dec. 20 operating scope above authorizes parallel state/Opportunity Lab work; it does not waive London or any other evidence/release gate.
+
 London 1475 first; three existing draft assets are not accepted. 23 regular city dates and American-first timeline retained; 28 new milestones planning-only with 2027 future. No bypass, auto-merge or duplicate app. Never invent values, quotes, historical faces or source links. No generic dashboard design; people and stage dominate, one question, shared year, class controls, few aligned metrics, research one click away. Use independent evidence review and actual rendered design QA; do not claim a browser pass from static or mock checks. Current blocker is canonical dependency transfer for real-browser testing and verified matched wage/cost evidence. Work in small reviewable increments, confirm current SHA, avoid overlapping edits, report blockers and keep cadence. No scope/cost/release change without sponsor authorization.

@@ -1,0 +1,5 @@
+# Restricted early-city stops: next local archival leads
+Research leads only; not preview coverage or independent review approval.
+
+- **G25-18-1500 · Mumbai (Mahim):** Tomé Pires's _Suma Oriental_, authored 1512–1515, pp. 38–39 in the later edition digitized by McGill (https://public-content.library.mcgill.ca/digitization/136385.pdf#page=158). Text lists Maimbij among ports; edition distinguishes Mahim/Mahikavati on Mumbai's island from Kelve Mahim. Verify passage and editorial footnotes; date as nearby later account, do not use for 1475 or infer household wages or trade volumes.
+- **G25-23-1550 · São Paulo (Piratininga):** 1554 _Carta de Piratiningá_, original text reproduced in Biblioteca Nacional collection https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/441059 with relevant scan at https://objdigital.bn.br/objdigital2/acervo_digital/div_obrasraras/or84081/or84081.pdf#page=59. Verify author/date and exact wording; describe an observer's colonial perspective, not a neutral community description or proof of earliest Indigenous settlement. The 1475 São Paulo stop remains open.

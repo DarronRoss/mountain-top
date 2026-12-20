@@ -1,0 +1,74 @@
+<!doctype html><meta charset="utf-8"><title>Locked profile regression</title>
+<pre id="result">Loading</pre><iframe style="border:0;width:1440px;height:940px" title="Review"></iframe>
+<script>
+const frame=document.querySelector('iframe'), result=document.querySelector('pre');
+const query=new URLSearchParams(location.search), owner=query.has('owner');
+frame.width=+query.get('w')||1440;frame.style.width=frame.width+'px';
+frame.onload=async()=>{
+try{
+ const doc=frame.contentDocument,$=id=>doc.getElementById(id),all=s=>[...doc.querySelectorAll(s)];
+ const check=(ok,msg)=>{if(!ok)throw Error(msg)};
+ const set=(id,v)=>{const el=$(id);el.value=v;el.dispatchEvent(new Event('change',{bubbles:true}))};
+ const wait=()=>new Promise(r=>requestAnimationFrame(r));
+ const left=owner?'cx-left':'pair-a',right=owner?'cx-right':'pair-b';
+ for(let j=0;j<240&&!$(left)?.options.length;j++)await wait();
+ const ids=all('#'+left+' option').map(o=>o.value);
+ check(ids.length===(owner?25:75),'roster '+ids.length+' '+$('pair-error')?.textContent);
+ if(owner&&$('cx-motion').getAttribute('aria-pressed')==='false')$('cx-motion').click();
+ const years=all('#cx-jump option').map(o=>+o.value);
+ check(years.length===23,'years');
+ let n=0,links=0,img=0,issues=[];
+ if(!owner){
+  check(all('#mt-matrix button').length===1725,'matrix');
+  result.textContent=$('mt-count').textContent;
+  const c=all('#mt-matrix button').find(x=>x.title.startsWith('Michigan · 1925'));
+  c.click();check($('cx-year').textContent.startsWith(1925)&&$('cx-stages').textContent.includes('3,668,412'),'matrix year');
+  const style=doc.createElement('style');style.textContent='*{animation:none!important;transition:none!important}';doc.head.append(style);
+ }
+ for(const id of ids){
+ const i=$(right).value===id?1:0;
+ if(!i)set(left,id);
+ for(const y of years){
+ set('cx-jump',y);
+ if(owner&& !$('cx-year').textContent.startsWith(y)){for(let j=0;j<90&&!$('cx-year').textContent.startsWith(y);j++)await wait()}
+ const stages=all('#cx-stages article.cx-stage'),s=stages[i];
+ check(stages.length===2&&$('cx-year').textContent.startsWith(y),'lock '+id+y);
+ if(!owner){
+ check(all('#pair-table tr').length===75&&stages.every(el=>el.querySelector('.mt-house')&&el.querySelector('.cx-label').textContent.includes(y)),'profile '+id+y);
+ check($(i?right:left).value===id,'place '+id+y);
+ }else check(s.dataset.cxRouteKey===id,'owner selection '+id+y);
+ if(!owner&&Number(id)>25&&[1900,1950,2000].includes(y)){
+  check(s.querySelector('.cx-hero')?.dataset.cxInspect==='census-'+id+'-'+y,'exact year '+id+y);
+ }
+ const hero=s.querySelector('[data-cx-inspect]');
+ if(hero){
+ if(hero.querySelector('img')){
+   img++;
+   if(query.has('bundle')){
+    check(s.querySelector('.mt-credit a[href^="https:"]'),'credit '+id+y);
+    await hero.querySelector('img').decode();
+   }
+  }
+ hero.click();check($('cx-drawer').open&&$('cx-detail').querySelector('a[href^="https:"]'),'drawer '+id+y);links++;$('cx-close').click()
+ }
+ n++;
+ }
+ result.textContent=JSON.stringify({n,links,img,issues});await wait()
+ }
+ if(!owner){
+ set(left,'06');set(right,'01');set('cx-jump',2025);
+ const ph=doc.querySelector('[data-cx-inspect="phila-order"]');check(ph,'Philadelphia');ph.click();
+ check($('cx-detail').querySelector('a').href.endsWith('Executive-Order-2025-03.pdf#page=3'),'order');
+ $('cx-close').click();await wait();await wait();check(doc.activeElement===ph,'focus');
+ $('cx-swap').click();check($(right).value==='06','swap');
+ set('pair-lens','1');check(all('.mt-house>strong').every(el=>el.textContent==='Middle position'),'lens');
+ set('cx-jump',2000);check(!doc.querySelector('[data-cx-inspect="phila-order"]'),'stale');
+ set(left,'44');set(right,'65');set('pair-lens','0');set('cx-jump',1950);doc.querySelector('[data-cx-focus="both"]').click();
+ check(all('.mt-house').length===2&&all('.mt-house > .mt-line').length===12&&all('.mt-neighbor').length===4&&all('.cx-hero').every(b=>b.dataset.cxInspect?.endsWith('-1950')),'state data');
+ check(doc.documentElement.scrollWidth<=doc.documentElement.clientWidth+1,'overflow '+doc.documentElement.scrollWidth);
+ }
+ result.textContent='PASS '+JSON.stringify({n,links,img,width:doc.documentElement.clientWidth});
+}catch(e){result.textContent='FAIL '+e.message+' '+e.stack}
+};
+frame.src=query.has('bundle')?'profiles.html?preview=wave1&left=44&right=65&year=1950':owner?'../../index.html?preview=wave1&studio=global&year=1475':'../carousel.html?preview=wave1&left=44&right=65&year=1950';
+</script>

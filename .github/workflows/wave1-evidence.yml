@@ -1,0 +1,235 @@
+name: Mountain Top deterministic evidence pipeline
+
+on:
+  push:
+    branches: [qa/london-1475-accessibility-20261217]
+    paths:
+      - 'data/**'
+      - project/ATLAS_MATRIX.md
+      - project/global-*-candidate-ledger.json
+      - project/global-*-sources.json
+      - project/global-starter-source-ledger.json
+      - project/global-cities-queue.json
+      - project/global-preview-coverage.json
+      - project/wave1-queue.json
+      - 'project/handoffs/G25-*.md'
+      - scripts/check-profile-data.mjs
+      - scripts/check-global-cities.mjs
+      - scripts/check-global-preview.mjs
+      - scripts/check-global-preview.test.mjs
+      - scripts/check-wave1.mjs
+      - scripts/packet.mjs
+      - scripts/production_report.py
+      - scripts/refresh_public_sources.py
+      - scripts/source-batch.py
+      - scripts/test-opportunity.py
+      - scripts/test_production_report.py
+      - .github/workflows/wave1-evidence.yml
+  pull_request:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - project/ATLAS_MATRIX.md
+      - project/global-*-candidate-ledger.json
+      - project/global-*-sources.json
+      - project/global-starter-source-ledger.json
+      - project/global-cities-queue.json
+      - project/global-preview-coverage.json
+      - project/wave1-queue.json
+      - 'project/handoffs/G25-*.md'
+      - scripts/check-profile-data.mjs
+      - scripts/check-global-cities.mjs
+      - scripts/check-global-preview.mjs
+      - scripts/check-global-preview.test.mjs
+      - scripts/check-wave1.mjs
+      - scripts/packet.mjs
+      - scripts/production_report.py
+      - scripts/refresh_public_sources.py
+      - scripts/source-batch.py
+      - scripts/test-opportunity.py
+      - scripts/test_production_report.py
+      - .github/workflows/wave1-evidence.yml
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+    inputs:
+      refresh_public_sources:
+        description: 'Fetch allowlisted public Census source files into the review-only cache'
+        type: boolean
+        required: false
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mountain-top-evidence-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  profile-contracts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    outputs:
+      dashboard_json: ${{ steps.emit-dashboard.outputs.dashboard_json }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Restore bounded incremental state
+        if: github.event_name != 'pull_request'
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/mountain-top-pipeline
+          key: mountain-top-pipeline-${{ github.run_id }}
+          restore-keys: mountain-top-pipeline-
+      - name: Validate normalized profile data
+        id: profile
+        continue-on-error: true
+        run: node scripts/check-profile-data.mjs
+      - name: Test Python pipeline
+        id: python-tests
+        continue-on-error: true
+        run: python3 -m unittest discover -s scripts -p "test_production_report.py"
+      - name: Incrementally index checked-in candidates
+        id: source-batch
+        continue-on-error: true
+        run: |
+          python3 scripts/source-batch.py --incremental --state-db "$RUNNER_TEMP/mountain-top-pipeline/pipeline.sqlite3" --summary-output "$RUNNER_TEMP/source-batch-summary.json" > "$RUNNER_TEMP/candidate-delta.jsonl"
+      - name: Generate coverage dashboard and unique production backlog
+        id: report
+        continue-on-error: true
+        run: |
+          python3 scripts/production_report.py --db "$RUNNER_TEMP/mountain-top-pipeline/pipeline.sqlite3" --json-output "$RUNNER_TEMP/dashboard.json" --backlog-output "$RUNNER_TEMP/production-backlog.json" --candidate-index-output "$RUNNER_TEMP/candidate-evidence-index.json"
+      - name: Export compact dashboard for final report
+        id: emit-dashboard
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/dashboard.json" ]; then
+            python3 -c 'import json,sys; print("dashboard_json="+json.dumps(json.load(open(sys.argv[1], encoding="utf-8")),separators=(",",":")))' "$RUNNER_TEMP/dashboard.json" >> "$GITHUB_OUTPUT"
+          else
+            echo "dashboard_json=" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Fail if any profile pipeline check failed
+        if: always()
+        run: |
+          test "${{ steps.profile.outcome }}" = success
+          test "${{ steps.python-tests.outcome }}" = success
+          test "${{ steps.source-batch.outcome }}" = success
+          test "${{ steps.report.outcome }}" = success
+      - name: Save bounded incremental state
+        if: success() && github.event_name != 'pull_request'
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/mountain-top-pipeline
+          key: mountain-top-pipeline-${{ github.run_id }}
+
+  global-contracts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Validate Wave 1 work queue
+        id: wave1
+        continue-on-error: true
+        run: node scripts/check-wave1.mjs
+      - name: Validate global-city receipts
+        id: cities
+        continue-on-error: true
+        run: |
+          node scripts/check-global-cities.mjs > "$RUNNER_TEMP/global-cities.log" 2>&1 || { echo "::error::Global-city receipt validation failed; rerun the checker locally for detailed output."; exit 1; }
+      - name: Test deployment-proof contract
+        id: preview-tests
+        continue-on-error: true
+        run: |
+          node --test scripts/check-global-preview.test.mjs > "$RUNNER_TEMP/preview-tests.log" 2>&1 || { echo "::error::Preview contract tests failed; rerun the test locally for detailed output."; exit 1; }
+      - name: Check coverage inventory without publishing private-ledger output
+        id: inventory
+        continue-on-error: true
+        run: |
+          node scripts/packet.mjs > "$RUNNER_TEMP/coverage-inventory.json" 2> "$RUNNER_TEMP/coverage-inventory-error.log" || { echo "::error::Coverage inventory check failed; rerun scripts/packet.mjs locally for details."; exit 1; }
+      - name: Fail if any global contract check failed
+        if: always()
+        run: |
+          test "${{ steps.wave1.outcome }}" = success
+          test "${{ steps.cities.outcome }}" = success
+          test "${{ steps.preview-tests.outcome }}" = success
+          test "${{ steps.inventory.outcome }}" = success
+
+  browser-regression:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Install pinned open-source browser test dependency
+        run: python3 -m pip install --disable-pip-version-check playwright==1.56.0
+      - name: Install Chromium and system dependencies
+        run: python3 -m playwright install --with-deps chromium
+      - name: Test U.S. opportunity flow at phone, desktop, and TV widths
+        run: python3 scripts/test-opportunity.py
+
+  public-source-refresh:
+    if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh_public_sources)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    outputs:
+      status: ${{ steps.emit-refresh.outputs.status }}
+      details: ${{ steps.emit-refresh.outputs.details }}
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Restore bounded public-source cache
+        uses: actions/cache/restore@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/mountain-top-public-sources
+          key: mountain-top-public-sources-${{ github.run_id }}
+          restore-keys: mountain-top-public-sources-
+      - name: Fetch and validate allowlisted official Census files
+        id: refresh
+        continue-on-error: true
+        run: |
+          python3 scripts/refresh_public_sources.py --manifest data/public-refresh-manifest.json --cache-dir "$RUNNER_TEMP/mountain-top-public-sources" --output "$RUNNER_TEMP/public-refresh.json"
+      - name: Export refresh status
+        id: emit-refresh
+        if: always()
+        run: |
+          if [ -f "$RUNNER_TEMP/public-refresh.json" ]; then
+            python3 -c 'import json,sys; d=json.load(open(sys.argv[1], encoding="utf-8")); print("status="+d["status"]); print("details="+json.dumps(d,separators=(",",":")))' "$RUNNER_TEMP/public-refresh.json" >> "$GITHUB_OUTPUT"
+          else
+            echo "status=failed" >> "$GITHUB_OUTPUT"
+            echo "details=" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Fail when a source refresh failed
+        if: always()
+        run: test "${{ steps.refresh.outcome }}" = success
+      - name: Save bounded public-source cache
+        if: success()
+        uses: actions/cache/save@0057852bfaa89a56745cba8c7296529d2fc39830
+        with:
+          path: ${{ runner.temp }}/mountain-top-public-sources
+          key: mountain-top-public-sources-${{ github.run_id }}
+
+  production-report:
+    if: always()
+    needs: [profile-contracts, global-contracts, browser-regression, public-source-refresh]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Publish compact machine-readable run report
+        env:
+          DASHBOARD_JSON: ${{ needs.profile-contracts.outputs.dashboard_json }}
+          VALIDATION_RESULT: ${{ needs.profile-contracts.result }} / ${{ needs.global-contracts.result }}
+          BROWSER_RESULT: ${{ needs.browser-regression.result }}
+          REFRESH_RESULT: ${{ needs.public-source-refresh.outputs.status || needs.public-source-refresh.result }}
+          REFRESH_JOB_RESULT: ${{ needs.public-source-refresh.result }}
+          REFRESH_DETAILS: ${{ needs.public-source-refresh.outputs.details }}
+        run: |
+          python3 scripts/production_report.py --finalize --json-output "$RUNNER_TEMP/final-production-report.json"

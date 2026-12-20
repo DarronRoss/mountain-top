@@ -1,0 +1,1289 @@
+{
+  "london": {
+    "1475": {
+      "place": "London",
+      "title": "A working city by the Thames",
+      "sources": [
+        {
+          "name": "British Library, Royal MS 16 F II, f. 73r",
+          "url": "https://searcharchives.bl.uk/catalog/040-002107213"
+        }
+      ],
+      "status": "draft"
+    },
+    "1500": {
+      "place": "Westminster · London area",
+      "title": "A king’s chapel",
+      "sources": [
+        {
+          "name": "Westminster Abbey, Lady Chapel",
+          "url": "https://www.westminster-abbey.org/history/explore-our-history/lady-chapel"
+        }
+      ],
+      "status": "draft"
+    },
+    "1525": {
+      "place": "Hampton Court · then outside London",
+      "title": "Building a palace",
+      "sources": [
+        {
+          "name": "Historic Royal Palaces, Thomas Wolsey",
+          "url": "https://www.hrp.org.uk/hampton-court-palace/history-and-stories/thomas-wolsey/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1550": {
+      "place": "London",
+      "title": "Monasteries change hands",
+      "sources": [
+        {
+          "name": "London Museum, Dissolution of London’s monasteries",
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/dissolution-londons-monasteries/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1575": {
+      "place": "London",
+      "title": "A market for merchants",
+      "sources": [
+        {
+          "name": "London Museum, Royal Exchange",
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/history-royal-exchange/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1600": {
+      "place": "Southwark · London area",
+      "title": "A playhouse in Southwark",
+      "sources": [
+        {
+          "name": "Folger Shakespeare Library, Shakespeare’s playhouses",
+          "url": "https://shakespearedocumented.folger.edu/resource/playwright-actor-shareholder/shakespeares-playhouses"
+        }
+      ],
+      "status": "draft"
+    },
+    "1625": {
+      "place": "London",
+      "title": "Parish clerks count burials",
+      "sources": [
+        {
+          "name": "Wellcome Collection, 1625 bill of mortality",
+          "url": "https://content.www.wellcomecollection.org/works/e8fc35a5"
+        }
+      ],
+      "status": "draft"
+    },
+    "1650": {
+      "place": "Westminster · London area",
+      "title": "Who could hold a king to account?",
+      "sources": [
+        {
+          "name": "UK Parliament, Official Record of the Trial of King Charles I",
+          "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentwork/offices-and-ceremonies/collections/clerk-of-the-hoc/charles-trial/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1675": {
+      "place": "London",
+      "title": "Rebuilding St Paul’s",
+      "sources": [
+        {
+          "name": "St Paul’s Cathedral, First design phase",
+          "url": "https://www.stpauls.co.uk/2-design-in-first-phase-1675-85"
+        }
+      ],
+      "status": "draft"
+    },
+    "1700": {
+      "place": "London",
+      "title": "A bank in rented rooms",
+      "sources": [
+        {
+          "name": "Bank of England Museum, Views of the Bank",
+          "url": "https://www.bankofengland.co.uk/museum/online-collections/artworks/views-of-the-bank"
+        }
+      ],
+      "status": "draft"
+    },
+    "1725": {
+      "place": "Spitalfields · London",
+      "title": "A neighbourhood shaped by refugees",
+      "sources": [
+        {
+          "name": "London Museum, The Huguenots in London",
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/the-huguenots-london/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1750": {
+      "place": "London",
+      "title": "Another crossing over the Thames",
+      "sources": [
+        {
+          "name": "London Museum, Westminster Bridge",
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/westminster-bridge/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1775": {
+      "place": "Spitalfields · London",
+      "title": "The skills behind a silk dress",
+      "sources": [
+        {
+          "name": "London Museum, Anna Maria Garthwaite",
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/anna-maria-garthwaite-spitalfields-silk-designer/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1800": {
+      "place": "London Docklands",
+      "title": "Who paid for the port’s prosperity?",
+      "sources": [
+        {
+          "name": "London Museum, West India Docks",
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/west-india-docks/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1825": {
+      "place": "London",
+      "title": "Heavy goods move by canal",
+      "sources": [
+        {
+          "name": "Canal & River Trust, History of the Regent’s Canal",
+          "url": "https://canalrivertrust.org.uk/canals-and-rivers/regents-canal/history-of-the-regents-canal"
+        }
+      ],
+      "status": "draft"
+    },
+    "1850": {
+      "place": "Soho · London",
+      "title": "A map makes disease visible",
+      "sources": [
+        {
+          "name": "London Museum, John Snow and the Broad Street pump",
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/john-snow-cholera-broad-street-pump/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1875": {
+      "place": "London",
+      "title": "Public health beneath the street",
+      "sources": [
+        {
+          "name": "London Museum, How Bazalgette built London’s first super-sewer",
+          "url": "https://www.londonmuseum.org.uk/collections/london-stories/how-bazalgette-built-londons-first-super-sewer/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1900": {
+      "place": "London",
+      "title": "A ride on the Twopenny Tube",
+      "sources": [
+        {
+          "name": "TfL Corporate Archives, History of the Central line",
+          "url": "https://tfl.gov.uk/cdn/static/cms/documents/research-guide-no-16-a-brief-history-of-the-central-line.pdf"
+        }
+      ],
+      "status": "draft"
+    },
+    "1925": {
+      "place": "London · UK law",
+      "title": "A vote, but not on equal terms",
+      "sources": [
+        {
+          "name": "UK Parliament, Equal Franchise Act 1928",
+          "url": "https://www.parliament.uk/about/living-heritage/transformingsociety/electionsvoting/womenvote/parliamentary-collections/collections-the-vote-and-after/equal-franchise-act-1928/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1950": {
+      "place": "Clapham · London",
+      "title": "Finding a place after Windrush",
+      "sources": [
+        {
+          "name": "The National Archives, Ivor Cummings",
+          "url": "https://www.nationalarchives.gov.uk/explore-the-collection/stories/ivor-cummings/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1975": {
+      "place": "North Kensington · London",
+      "title": "Council homes in a high-rise",
+      "sources": [
+        {
+          "name": "Historic England, Trellick Tower official listing",
+          "url": "https://historicengland.org.uk/listing/the-list/list-entry/1246688"
+        }
+      ],
+      "status": "draft"
+    },
+    "2000": {
+      "place": "Bankside · London",
+      "title": "From power station to art museum",
+      "sources": [
+        {
+          "name": "Tate, Tate Modern exhibitions 2000–2009",
+          "url": "https://tate.libguides.com/c.php?g=723193&p=5328732"
+        }
+      ],
+      "status": "draft"
+    },
+    "2025": {
+      "place": "London region",
+      "title": "Private rents are not household income",
+      "sources": [
+        {
+          "name": "Office for National Statistics, Private rent and house prices, November 2025",
+          "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/privaterentandhousepricesuk/november2025"
+        }
+      ],
+      "status": "draft"
+    }
+  },
+  "massachusetts": {
+    "1475": {
+      "place": "Patuxet · Wampanoag homelands",
+      "title": "A coast with its own history",
+      "sources": [
+        {
+          "name": "Aquinnah Wampanoag tribal history",
+          "url": "https://wampanoagtribe-nsn.gov/wampanoag-history"
+        }
+      ],
+      "status": "draft"
+    },
+    "1500": {
+      "place": "Patuxet · Wampanoag homelands",
+      "title": "What a cooking pot can tell us",
+      "sources": [
+        {
+          "name": "Plimoth Patuxet Museums, pottery sherd 19PL522.1977",
+          "url": "https://plimoth.org/yath/unit-1/wampanoag-pottery-sherd"
+        }
+      ],
+      "status": "draft"
+    },
+    "1525": {
+      "place": "Southern New England coast · regional context",
+      "title": "Two ways of knowing a coast",
+      "sources": [
+        {
+          "name": "Library of Congress, Verrazzano’s 1524 voyage",
+          "url": "https://www.loc.gov/item/17027055/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1550": {
+      "place": "Noepe · Aquinnah Wampanoag homeland",
+      "title": "Work on land and water",
+      "sources": [
+        {
+          "name": "Aquinnah Wampanoag tribal history",
+          "url": "https://wampanoagtribe-nsn.gov/wampanoag-history"
+        }
+      ],
+      "status": "draft"
+    },
+    "1575": {
+      "place": "Wampanoag homelands · regional context",
+      "title": "A boat was a tool for daily life",
+      "sources": [
+        {
+          "name": "Plimoth Patuxet Museums, Mishoon",
+          "url": "https://plimoth.org/yath/unit-1/mishoon-boat"
+        }
+      ],
+      "status": "draft"
+    },
+    "1600": {
+      "place": "Patuxet · Wampanoag homelands",
+      "title": "A village, not an empty shore",
+      "sources": [
+        {
+          "name": "Plimoth Patuxet Museums, Port St. Louis map",
+          "url": "https://plimoth.org/yath/unit-1/port-st-louis"
+        }
+      ],
+      "status": "draft"
+    },
+    "1625": {
+      "place": "Plymouth Colony at Patuxet",
+      "title": "Two communities, different stakes",
+      "sources": [
+        {
+          "name": "Plimoth Patuxet Museums, Plymouth–Pokanoket alliance",
+          "url": "https://plimoth.org/yath/unit-2/plymouth-pokanoket-alliance"
+        }
+      ],
+      "status": "draft"
+    },
+    "1650": {
+      "place": "Plymouth Colony",
+      "title": "From corn to meal",
+      "sources": [
+        {
+          "name": "Plimoth Patuxet Museums, Plimoth Grist Mill",
+          "url": "https://plimoth.org/yath/unit-3/plimoth-grist-mill"
+        }
+      ],
+      "status": "draft"
+    },
+    "1675": {
+      "place": "Wampanoag homelands · several communities",
+      "title": "Metacom’s War begins",
+      "sources": [
+        {
+          "name": "Mashpee Wampanoag tribal timeline",
+          "url": "https://mashpeewampanoagtribe-nsn.gov/timeline"
+        }
+      ],
+      "status": "draft"
+    },
+    "1700": {
+      "place": "Plymouth · Province of Massachusetts Bay",
+      "title": "A change of government, not a move",
+      "sources": [
+        {
+          "name": "Massachusetts historical laws and colonial charters",
+          "url": "https://www.mass.gov/info-details/massachusetts-historical-laws-and-legal-documents"
+        }
+      ],
+      "status": "draft"
+    },
+    "1725": {
+      "place": "Boston · Province of Massachusetts Bay",
+      "title": "Reading a port on paper",
+      "sources": [
+        {
+          "name": "Library of Congress, The Town of Boston in New England",
+          "url": "https://www.loc.gov/item/88693226/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1750": {
+      "place": "Boston · Province of Massachusetts Bay",
+      "title": "A market built with Atlantic wealth",
+      "sources": [
+        {
+          "name": "National Park Service, Peter Faneuil’s Atlantic commerce",
+          "url": "https://www.nps.gov/articles/000/piecing-together-the-atlantic-empire-of-peter-faneuil.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1775": {
+      "place": "Boston · Massachusetts",
+      "title": "What a siege meant for families",
+      "sources": [
+        {
+          "name": "National Park Service, Conditions Under Siege of Boston",
+          "url": "https://www.nps.gov/articles/000/conditions-under-siege-of-boston.htm"
+        },
+        {
+          "name": "U.S. National Archives, Declaration of Independence (1776)",
+          "url": "https://www.archives.gov/founding-docs/declaration-transcript"
+        },
+        {
+          "name": "U.S. National Archives, Bill of Rights (1791)",
+          "url": "https://www.archives.gov/milestone-documents/bill-of-rights"
+        }
+      ],
+      "status": "draft"
+    },
+    "1800": {
+      "place": "Charlestown · today part of Boston",
+      "title": "A new naval workplace",
+      "sources": [
+        {
+          "name": "National Park Service, Charlestown Navy Yard",
+          "url": "https://www.nps.gov/bost/learn/historyculture/cny.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1825": {
+      "place": "Boston · Massachusetts",
+      "title": "A market for a growing city",
+      "sources": [
+        {
+          "name": "Boston Landmarks Commission, South Market study",
+          "url": "https://www.boston.gov/sites/default/files/file/2021/09/South%20Market%20report%20final.pdf#page=20"
+        }
+      ],
+      "status": "draft"
+    },
+    "1850": {
+      "place": "Boston · Massachusetts",
+      "title": "Freedom under threat",
+      "sources": [
+        {
+          "name": "National Park Service, The Fugitive Slave Laws and Boston",
+          "url": "https://home.nps.gov/articles/000/fugitive-slave-laws-boston.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1875": {
+      "place": "Boston · Massachusetts",
+      "title": "Rebuilding after the fire",
+      "sources": [
+        {
+          "name": "Library of Congress, J. W. Black photograph",
+          "url": "https://www.loc.gov/item/2006680119/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1900": {
+      "place": "Boston · Massachusetts",
+      "title": "A streetcar below the street",
+      "sources": [
+        {
+          "name": "National Park Service, Boston Subway landmark documentation",
+          "url": "https://npgallery.nps.gov/GetAsset/cc3a418b-95a0-41f8-bf6b-7ec357e2fd43#page=6"
+        }
+      ],
+      "status": "draft"
+    },
+    "1925": {
+      "place": "Boston’s North End",
+      "title": "A neighborhood built by migration",
+      "sources": [
+        {
+          "name": "National Park Service, Closing the Door on Immigration",
+          "url": "https://www.nps.gov/articles/closing-the-door-on-immigration.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1950": {
+      "place": "Boston’s West End",
+      "title": "A neighborhood before clearance",
+      "sources": [
+        {
+          "name": "The West End Museum, Population Over Time",
+          "url": "https://thewestendmuseum.org/history/era/new-fields/population-over-time-in-the-west-end/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1975": {
+      "place": "Boston · Massachusetts",
+      "title": "Equal schools, contested implementation",
+      "sources": [
+        {
+          "name": "National Archives, Boston school desegregation case",
+          "url": "https://education.blogs.archives.gov/2014/10/17/boston-schools-desegregation-case/"
+        }
+      ],
+      "status": "draft"
+    },
+    "2000": {
+      "place": "Boston · Massachusetts",
+      "title": "A highway goes underground",
+      "sources": [
+        {
+          "name": "Massachusetts Department of Transportation, Big Dig background",
+          "url": "https://www.mass.gov/info-details/the-big-dig-project-background"
+        }
+      ],
+      "status": "draft"
+    },
+    "2025": {
+      "place": "Boston · Massachusetts",
+      "title": "Housing costs, measured carefully",
+      "sources": [
+        {
+          "name": "U.S. Census Bureau QuickFacts, Boston city",
+          "url": "https://www.census.gov/quickfacts/fact/table/bostoncitymassachusetts/HSG860224"
+        }
+      ],
+      "status": "draft"
+    }
+  },
+  "virginia": {
+    "1475": {
+      "place": "Jamestown Island · Indigenous homeland",
+      "title": "A camp before the fort",
+      "sources": [
+        {
+          "name": "National Park Service, A Campsite pre-1607",
+          "url": "https://www.nps.gov/jame/learn/historyculture/new-towne-a-campsite-pre-1607.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1500": {
+      "place": "Werowocomoco · York River",
+      "title": "A place to live and farm",
+      "sources": [
+        {
+          "name": "National Park Service, Werowocomoco",
+          "url": "https://www.nps.gov/cajo/planyourvisit/werowocomoco.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1525": {
+      "place": "Werowocomoco · York River",
+      "title": "A story written on the land",
+      "sources": [
+        {
+          "name": "National Park Service, Recovering Werowocomoco",
+          "url": "https://home.nps.gov/articles/000/werowocomoco-brief-history.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1550": {
+      "place": "Chesapeake · Indigenous homelands",
+      "title": "Before the English colony",
+      "sources": [
+        {
+          "name": "National Park Service, Powhatan",
+          "url": "https://www.nps.gov/people/powhatan.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1575": {
+      "place": "Ajacán · Tidewater context",
+      "title": "Paquiquineo’s Atlantic crossings",
+      "sources": [
+        {
+          "name": "Virginia Humanities, Paquiquineo",
+          "url": "https://encyclopediavirginia.org/entries/don-luis-de-velasco-paquiquineo-fl-1561-1571/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1600": {
+      "place": "Chesapeake · before Jamestown",
+      "title": "A map from a different vantage point",
+      "sources": [
+        {
+          "name": "National Park Service, Colonial Maps of the Chesapeake",
+          "url": "https://www.nps.gov/articles/000/colonial-maps-chesapeake.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1625": {
+      "place": "Jamestown · royal Virginia",
+      "title": "A company loses its charter",
+      "sources": [
+        {
+          "name": "National Park Service, A Short History of Jamestown",
+          "url": "https://www.nps.gov/jame/learn/historyculture/a-short-history-of-jamestown.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1650": {
+      "place": "Jamestown · Backstreete",
+      "title": "From a fort to a town street",
+      "sources": [
+        {
+          "name": "National Park Service, Backstreete",
+          "url": "https://home.nps.gov/jame/learn/historyculture/new-towne-backstreete-main-street-of-jamestown-1620-1699.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1675": {
+      "place": "Jamestown · colonial capital",
+      "title": "The cost of rebuilding",
+      "sources": [
+        {
+          "name": "National Park Service, Efforts to Build a Town",
+          "url": "https://www.nps.gov/jame/new-towne-efforts-to-build-a-town-1660-1699.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1700": {
+      "place": "Williamsburg · formerly Middle Plantation",
+      "title": "The capital moves; Jamestown stays put",
+      "sources": [
+        {
+          "name": "National Park Service, Chronology of Jamestown Events",
+          "url": "https://www.nps.gov/jame/learn/historyculture/chronology-of-jamestown-events.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1725": {
+      "place": "Williamsburg · Brafferton",
+      "title": "A school with unequal power",
+      "sources": [
+        {
+          "name": "Colonial Williamsburg, The Brafferton Indian School",
+          "url": "https://www.colonialwilliamsburg.org/discover/historic-area/historic-places/the-brafferton-indian-school/"
+        },
+        {
+          "name": "William & Mary, Historic Campus",
+          "url": "https://www.wm.edu/sites/enslavedmemorial/historic-campus/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1750": {
+      "place": "Williamsburg · Duke of Gloucester Street",
+      "title": "A tavern was a business",
+      "sources": [
+        {
+          "name": "Colonial Williamsburg, Raleigh Tavern",
+          "url": "https://www.colonialwilliamsburg.org/events/raleigh-tavern/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1775": {
+      "place": "Williamsburg · royal capital",
+      "title": "Who controls the town’s supplies?",
+      "sources": [
+        {
+          "name": "Colonial Williamsburg Digital Library, Virginia Gazette April 22",
+          "url": "https://research.colonialwilliamsburg.org/todayIn1770s/index.cfm?SelectedDay=22&SelectedMonth=04"
+        }
+      ],
+      "status": "draft"
+    },
+    "1800": {
+      "place": "Williamsburg · First Baptist congregation",
+      "title": "A congregation makes room to worship",
+      "sources": [
+        {
+          "name": "Colonial Williamsburg, African Baptist Meeting House",
+          "url": "https://www.colonialwilliamsburg.org/discover/historic-area/historic-places/african-baptist-meeting-house-and-burial-ground/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1825": {
+      "place": "Williamsburg · Nassau Street",
+      "title": "Bricks underfoot",
+      "sources": [
+        {
+          "name": "Colonial Williamsburg, Meetinghouse excavations",
+          "url": "https://www.colonialwilliamsburg.org/discover/historic-area/historic-places/african-baptist-meeting-house-and-burial-ground/wrapping-up-excavations-at-the-first-baptist-church-archaeology-site/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1850": {
+      "place": "Williamsburg area · Centerville",
+      "title": "Free Black communities before emancipation",
+      "sources": [
+        {
+          "name": "Colonial Williamsburg Digital Library, Block 28",
+          "url": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR1677.xml"
+        }
+      ],
+      "status": "draft"
+    },
+    "1875": {
+      "place": "Williamsburg · William & Mary",
+      "title": "A college repairs wartime damage",
+      "sources": [
+        {
+          "name": "William & Mary Special Collections, American Civil War",
+          "url": "https://scrc-kb.libraries.wm.edu/american-civil-war"
+        }
+      ],
+      "status": "draft"
+    },
+    "1900": {
+      "place": "Jamestown Island · churchyard",
+      "title": "A community preserves a site",
+      "sources": [
+        {
+          "name": "National Park Service, Chronology of Jamestown Events",
+          "url": "https://www.nps.gov/jame/learn/historyculture/chronology-of-jamestown-events.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1925": {
+      "place": "Williamsburg · historic district",
+      "title": "How a town became a museum",
+      "sources": [
+        {
+          "name": "Colonial Williamsburg, The telegram that launched a restoration",
+          "url": "https://www.colonialwilliamsburg.org/discover/moments-in-history/the-restoration/telegram/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1950": {
+      "place": "Jamestown Island · archaeology",
+      "title": "Showing foundations without guessing houses",
+      "sources": [
+        {
+          "name": "National Park Service, Interpreting Jamestown",
+          "url": "https://www.nps.gov/jame/learn/historyculture/new-towne-interpreting-jamestown.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "1975": {
+      "place": "Williamsburg · public hospital site",
+      "title": "A reconstruction begins with research",
+      "sources": [
+        {
+          "name": "Colonial Williamsburg, Public Hospital architectural report",
+          "url": "https://research.colonialwilliamsburg.org/DigitalLibrary/view/index.cfm?doc=ResearchReports%5CRR0061.xml"
+        }
+      ],
+      "status": "draft"
+    },
+    "2000": {
+      "place": "Jamestown Island · James Fort",
+      "title": "Archaeology tests an old assumption",
+      "sources": [
+        {
+          "name": "National Park Service, Chronology of Jamestown Archeology",
+          "url": "https://www.nps.gov/jame/learn/historyculture/chronology-of-jamestown-archeology.htm"
+        }
+      ],
+      "status": "draft"
+    },
+    "2025": {
+      "place": "Williamsburg · Nassau Street",
+      "title": "Descendants help bring a meetinghouse back",
+      "sources": [
+        {
+          "name": "Colonial Williamsburg, Framing History",
+          "url": "https://www.colonialwilliamsburg.org/discover/resource-hub/trend-tradition-magazine/trend-tradition-autumn-2026/framing-history/"
+        }
+      ],
+      "status": "draft"
+    }
+  },
+  "amsterdam": {
+    "1475": {
+      "place": "Amsterdam",
+      "title": "Who lives inside the wall?",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, City wall",
+          "url": "https://www.amsterdam.nl/stadsarchief/1482-city-wall"
+        }
+      ],
+      "status": "draft"
+    },
+    "1500": {
+      "place": "Amsterdam",
+      "title": "A place to go when work runs out",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, Almshouse",
+          "url": "https://www.amsterdam.nl/stadsarchief/1492-almshouse"
+        }
+      ],
+      "status": "draft"
+    },
+    "1525": {
+      "place": "Amsterdam",
+      "title": "Art that travels on paper",
+      "sources": [
+        {
+          "name": "Rijksmuseum, Jacob Cornelisz. van Oostsanen",
+          "url": "https://www.rijksmuseum.nl/en/story/jacob-cornelisz-oostsanen-10"
+        }
+      ],
+      "status": "draft"
+    },
+    "1550": {
+      "place": "Amsterdam",
+      "title": "A city small enough to draw",
+      "sources": [
+        {
+          "name": "Rijksmuseum, Map of Amsterdam 1544",
+          "url": "https://www.rijksmuseum.nl/en/collection/object/Map-of-Amsterdam-1544--4e60d0bab076766b1d7a6a564c1b9c42"
+        }
+      ],
+      "status": "draft"
+    },
+    "1575": {
+      "place": "Amsterdam",
+      "title": "When worship became political",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, Alteration",
+          "url": "https://www.amsterdam.nl/stadsarchief/1578-alteration"
+        }
+      ],
+      "status": "draft"
+    },
+    "1600": {
+      "place": "Amsterdam",
+      "title": "A crowded port needs more room",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, Canal Ring",
+          "url": "https://www.amsterdam.nl/stadsarchief/1613-canal-ring"
+        }
+      ],
+      "status": "draft"
+    },
+    "1625": {
+      "place": "Amsterdam",
+      "title": "A boardroom with an Atlantic reach",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, West India House",
+          "url": "https://www.amsterdam.nl/stadsarchief/1623-west-india-house"
+        }
+      ],
+      "status": "draft"
+    },
+    "1650": {
+      "place": "Amsterdam",
+      "title": "Building a city hall",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, City Hall",
+          "url": "https://www.amsterdam.nl/stadsarchief/1648-city-hall"
+        }
+      ],
+      "status": "draft"
+    },
+    "1675": {
+      "place": "Amsterdam",
+      "title": "Neighbors worship in different traditions",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, The Synagogues",
+          "url": "https://www.amsterdam.nl/stadsarchief/1671-ashkenazi-great-synagogue-and-portuguese-synagogue"
+        }
+      ],
+      "status": "draft"
+    },
+    "1700": {
+      "place": "Amsterdam",
+      "title": "A funeral reform sparks a protest",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, Undertakers’ Riot",
+          "url": "https://www.amsterdam.nl/stadsarchief/1696-undertakers-riot"
+        }
+      ],
+      "status": "draft"
+    },
+    "1725": {
+      "place": "Amsterdam",
+      "title": "The price of a place at the table",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, Coffee houses",
+          "url": "https://www.amsterdam.nl/stadsarchief/1720-coffee-houses"
+        }
+      ],
+      "status": "draft"
+    },
+    "1750": {
+      "place": "Amsterdam region",
+      "title": "Who could leave town in summer?",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, Country houses",
+          "url": "https://www.amsterdam.nl/stadsarchief/1733-country-houses"
+        }
+      ],
+      "status": "draft"
+    },
+    "1775": {
+      "place": "Amsterdam",
+      "title": "A name in a burial book",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives register 1222, Open Archives",
+          "url": "https://www.openarchieven.nl/saa%3Af3d2470d-002f-4a3a-a441-62a20a102129/en?lang=en"
+        }
+      ],
+      "status": "draft"
+    },
+    "1800": {
+      "place": "Amsterdam",
+      "title": "Who gets a say in the new republic?",
+      "sources": [
+        {
+          "name": "City of Amsterdam, 1795 elections",
+          "url": "https://www.amsterdam.nl/1795-gingen-amsterdammers-voor-het-eerst-naar-de-stembus-maar-niet-iedereen-mocht-meedoen"
+        }
+      ],
+      "status": "draft"
+    },
+    "1825": {
+      "place": "Amsterdam · North Holland",
+      "title": "A long way to the sea",
+      "sources": [
+        {
+          "name": "Rijkswaterstaat, North Sea Canal history",
+          "url": "https://www.rijkswaterstaat.nl/water/vaarwegenoverzicht/noordzeekanaal"
+        }
+      ],
+      "status": "draft"
+    },
+    "1850": {
+      "place": "Amsterdam",
+      "title": "A market square becomes a monument site",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, Rembrandt City",
+          "url": "https://www.amsterdam.nl/stadsarchief/1852-rembrandt-city"
+        }
+      ],
+      "status": "draft"
+    },
+    "1875": {
+      "place": "Amsterdam · North Sea Canal",
+      "title": "Digging a route for ships",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, North Sea Canal",
+          "url": "https://www.amsterdam.nl/stadsarchief/1876-north-sea-canal"
+        }
+      ],
+      "status": "draft"
+    },
+    "1900": {
+      "place": "Amsterdam",
+      "title": "Diamond workers organize",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, Diamond Workers’ Union",
+          "url": "https://www.amsterdam.nl/stadsarchief/1894-general-dutch-diamond-workers-union"
+        }
+      ],
+      "status": "draft"
+    },
+    "1925": {
+      "place": "Amsterdam Noord",
+      "title": "Homes on the other side of the water",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, Noord",
+          "url": "https://www.amsterdam.nl/stadsarchief/1921-noord-1"
+        }
+      ],
+      "status": "draft"
+    },
+    "1950": {
+      "place": "Amsterdam · Jordaan",
+      "title": "Songs and the cost of staying",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, Jordaan",
+          "url": "https://www.amsterdam.nl/stadsarchief/1950-jordaan-1"
+        }
+      ],
+      "status": "draft"
+    },
+    "1975": {
+      "place": "Amsterdam · Bijlmer",
+      "title": "A new suburban design",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, Bims",
+          "url": "https://www.amsterdam.nl/stadsarchief/1975-bims-1"
+        }
+      ],
+      "status": "draft"
+    },
+    "2000": {
+      "place": "Amsterdam · IJburg",
+      "title": "Make the ground before building homes",
+      "sources": [
+        {
+          "name": "Amsterdam City Archives, IJburg plans",
+          "url": "https://www.amsterdam.nl/stadsarchief/stukken/plannen/ijburg/"
+        }
+      ],
+      "status": "draft"
+    },
+    "2025": {
+      "place": "Amsterdam municipality",
+      "title": "Who gets counted as a resident?",
+      "sources": [
+        {
+          "name": "Amsterdam Research and Statistics",
+          "url": "https://onderzoek.amsterdam.nl/statistieken"
+        }
+      ],
+      "status": "draft"
+    }
+  },
+  "paris": {
+    "1475": {
+      "place": "Paris",
+      "title": "Books from a new workshop",
+      "sources": [
+        {
+          "name": "Bibliothèque nationale de France, Répertoire des fonds",
+          "url": "https://ccfr.bnf.fr/portailccfr/jsp/index_view_direct_anonymous.jsp?getCache=rnbcd_fonds.FONDS&record=rnbcd_fonds%3AFONDS%3A893&table=FONDS"
+        }
+      ],
+      "status": "draft"
+    },
+    "1500": {
+      "place": "Paris",
+      "title": "An abbot’s city home",
+      "sources": [
+        {
+          "name": "Musée de Cluny, chapel of the abbots’ residence",
+          "url": "https://www.musee-moyenage.fr/media/documents-pdf/fiches-de-salles/fichesalle20chapelleang.pdf#page=1"
+        }
+      ],
+      "status": "draft"
+    },
+    "1525": {
+      "place": "Paris",
+      "title": "A king returns to his capital",
+      "sources": [
+        {
+          "name": "Musée du Louvre, From Palace to Museum",
+          "url": "https://mini-site.louvre.fr/trimestriel/2021/Dossier_images_Louvre/7/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1550": {
+      "place": "Paris",
+      "title": "Figures that bear a gallery",
+      "sources": [
+        {
+          "name": "Musée du Louvre, Salle des Caryatides",
+          "url": "https://www.louvre.fr/en/explore/the-palace/at-the-heart-of-the-renaissance-palace"
+        }
+      ],
+      "status": "draft"
+    },
+    "1575": {
+      "place": "Paris",
+      "title": "A new crossing takes shape",
+      "sources": [
+        {
+          "name": "City of Paris, street and bridge inventory",
+          "url": "https://opendata.paris.fr/explore/dataset/denominations-emprises-voies-actuelles/table/?q=Pont+Neuf"
+        }
+      ],
+      "status": "draft"
+    },
+    "1600": {
+      "place": "Paris",
+      "title": "A riverfront gallery",
+      "sources": [
+        {
+          "name": "Musée du Louvre, From Palace to Museum",
+          "url": "https://mini-site.louvre.fr/trimestriel/2021/Dossier_images_Louvre/7/"
+        }
+      ],
+      "status": "draft"
+    },
+    "1625": {
+      "place": "Paris",
+      "title": "A map of streets and institutions",
+      "sources": [
+        {
+          "name": "Musée Carnavalet, Merian’s 1615 plan",
+          "url": "https://parismuseescollections.paris.fr/en/node/644312"
+        }
+      ],
+      "status": "draft"
+    },
+    "1650": {
+      "place": "Paris",
+      "title": "One bridge, two memories of revolt",
+      "sources": [
+        {
+          "name": "Musée Carnavalet, Pont Neuf during the Fronde and in 1830",
+          "url": "https://www.parismuseescollections.paris.fr/en/node/150089"
+        }
+      ],
+      "status": "draft"
+    },
+    "1675": {
+      "place": "Paris",
+      "title": "A place for veterans",
+      "sources": [
+        {
+          "name": "Musée Carnavalet, Hôtel royal des Invalides",
+          "url": "https://parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/hotel-royal-des-invalides-1676"
+        }
+      ],
+      "status": "draft"
+    },
+    "1700": {
+      "place": "Paris",
+      "title": "What lies behind a uniform façade?",
+      "sources": [
+        {
+          "name": "City of Paris, urban heritage dossier",
+          "url": "https://cdn.paris.fr/paris/2020/09/30/b04d599e6edb27cc5c226a801e44b405.pdf#page=18"
+        }
+      ],
+      "status": "draft"
+    },
+    "1725": {
+      "place": "Paris",
+      "title": "Following streets on paper",
+      "sources": [
+        {
+          "name": "Musée Carnavalet, Delagrive plan",
+          "url": "https://www.parismuseescollections.paris.fr/en/node/639608"
+        }
+      ],
+      "status": "draft"
+    },
+    "1750": {
+      "place": "Paris",
+      "title": "A street puts on a show",
+      "sources": [
+        {
+          "name": "Musée Carnavalet, Street Carnival in Paris",
+          "url": "https://www.parismuseescollections.paris.fr/en/musee-carnavalet/oeuvres/street-carnival-in-paris"
+        }
+      ],
+      "status": "draft"
+    },
+    "1775": {
+      "place": "Paris",
+      "title": "A tax at the city gate",
+      "sources": [
+        {
+          "name": "City of Paris, historical chronology p. 14",
+          "url": "https://cdn.paris.fr/paris/2020/02/26/20d4f119799192595bf5dc36af1825a6.pdf#page=14"
+        }
+      ],
+      "status": "draft"
+    },
+    "1800": {
+      "place": "Paris",
+      "title": "One city, no mayor",
+      "sources": [
+        {
+          "name": "Archives de Paris, Institutional history",
+          "url": "https://archives.paris.fr/presentation-de-linstitution"
+        }
+      ],
+      "status": "draft"
+    },
+    "1825": {
+      "place": "Paris",
+      "title": "A canal opens",
+      "sources": [
+        {
+          "name": "City of Paris, Canal Saint-Martin at 200",
+          "url": "https://www.paris.fr/pages/le-canal-saint-martin-fete-ses-200-ans-32285"
+        }
+      ],
+      "status": "draft"
+    },
+    "1850": {
+      "place": "Paris",
+      "title": "A city on the edge of a redesign",
+      "sources": [
+        {
+          "name": "Musée Carnavalet, Paris in the nineteenth century",
+          "url": "https://carnavalet.paris.fr/en/le-nouveau-parcours"
+        }
+      ],
+      "status": "draft"
+    },
+    "1875": {
+      "place": "Paris",
+      "title": "Building an opera house",
+      "sources": [
+        {
+          "name": "Musée d’Orsay, Building and Decorating the Opera House",
+          "url": "https://www.musee-orsay.fr/en/program/whats-on/exhibitions/building-and-decorating-opera-house"
+        }
+      ],
+      "status": "draft"
+    },
+    "1900": {
+      "place": "Paris",
+      "title": "A city ride underground",
+      "sources": [
+        {
+          "name": "RATP, History of the Paris Métro",
+          "url": "https://www.ratp.fr/decouvrir/patrimoine/histoire-metro-parisien"
+        }
+      ],
+      "status": "draft"
+    },
+    "1925": {
+      "place": "Paris",
+      "title": "A fair puts design on display",
+      "sources": [
+        {
+          "name": "Petit Palais, Modern Paris exhibition",
+          "url": "https://www.petitpalais.paris.fr/sites/default/files/content/press-kits/dp_modern_paris-light.pdf#page=8"
+        }
+      ],
+      "status": "draft"
+    },
+    "1950": {
+      "place": "Paris",
+      "title": "Paris seen from above",
+      "sources": [
+        {
+          "name": "Musée Carnavalet, Aerial view of Paris 1950",
+          "url": "https://www.parismuseescollections.paris.fr/fr/musee-carnavalet/oeuvres/vue-aerienne-de-paris-vue-generale-avec-la-tour-eiffel-et-le-palais-de-0"
+        }
+      ],
+      "status": "draft"
+    },
+    "1975": {
+      "place": "Paris",
+      "title": "A law brings back the mayor",
+      "sources": [
+        {
+          "name": "Archives de Paris, Institutional history",
+          "url": "https://archives.paris.fr/presentation-de-linstitution"
+        }
+      ],
+      "status": "draft"
+    },
+    "2000": {
+      "place": "Paris",
+      "title": "A train without a driver",
+      "sources": [
+        {
+          "name": "City of Paris, History of Line 14",
+          "url": "https://ws-paris-v4.paris.fr/pages/prolongee-jusqu-a-orly-et-saint-denis-pleyel-la-ligne-14-existait-deja-en-1937-27645"
+        }
+      ],
+      "status": "draft"
+    },
+    "2025": {
+      "place": "Paris",
+      "title": "Three places to swim in the Seine",
+      "sources": [
+        {
+          "name": "City of Paris, July 2025 press release",
+          "url": "https://pressev2.paris.fr/communiques/10301"
+        }
+      ],
+      "status": "draft"
+    }
+  }
+}

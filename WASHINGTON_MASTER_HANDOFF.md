@@ -1,3 +1,23 @@
+# Washington handoff · December 20, 2026
+
+**Current status:** The v25 owner-private city deployment ledger records 319/575 viewable drafts and 256 not viewable. The combined source matrix separately lists 326 city and 385 state positions with 119 packaged city images. These are not historical validation, implementation, testing, or release counts. See [the checkpoint dashboard](project/CONSOLIDATED_PROGRESS_2026-12-20.md) and [the v25 deployment ledger](project/global-preview-coverage.json).
+Start with the [operating revision](project/PROFILE_RUNBOOK.md), [place inventory](project/PROFILE_COVERAGE.md) and [build reconciliation](project/GLOBAL_CITIES_PROGRESS.md). Preserve the [earlier pinned handoff](https://github.com/DarronRoss/mountain-top/blob/d65b15d1114062cadf112c962b37086fa956517d/WASHINGTON_MASTER_HANDOFF.md). It was absent from this QA head. No personal source archive is copied here.
+
+## Recovery crosswalk
+
+| Input | Decision or limit |
+|---|---|
+| December 7 Project_Mountaintop_Ideation_and_Use_Cases.docx and Mountain_Top_North_Star.txt | Restore the practical opportunity question, common starting conditions and cost of access. |
+| Michigan pilot, Mountain_Top_Research.sqlite, v08 and v010 | Separate early evidence from work queues. SQLite has 25 evidence rows and nine sources. The older workbook queue of 16,080 positions measures planned work. |
+| Mountaintop_Master_Runbook_v1.docx, Mountaintop_Master_Agent_Execution_Spec_v1.docx, Mountaintop_Master_V1_Handoff.zip | Retain the city reference process and three family positions. Reconcile older roster differences against Master Control. |
+| Mountaintop_Master_Control.xlsx and duplicate | Matching 81-sheet files, SHA-256 7d721d683b49c04e2266c01eb7d3236c279b28b53ce65a8a1a133de3ba94dda8. Preserve originals. Mountaintop_Historical_Production_Matrix.csv is a planning grid. |
+| Mountaintop_Start_Here_2026-12-11.txt, London, Plymouth/Boston and Jamestown/Williamsburg packets | The December 11 narrative is a reconstruction. Exact V033/V034 artifacts and complete verbatim chat/audio history remain unconfirmed. |
+| December 16 continuity, issue #1, five-city TV, Philadelphia and three design studies | Preserve source drawers, paired clock and separate modes. A design study supplies no archival rights. |
+| December 19 [QA code](https://github.com/DarronRoss/mountain-top/commit/0699d8e39c6ba133eb7b1112f87f2a96eedea85b) | See [profile checks](project/handoffs/W1-WEALTH-INTEGRATE-01.md), [wave checks](project/wave1-validation-receipt.md), [Philadelphia](project/handoffs/G25-06-2025-I.md) and [image leads](project/IMAGE_REVIEW_1825.md). |
+
+## Next operator
+
+Refresh the exact preview keys before claiming work. Start with city gaps and distinct pending research receipts. Audit historical media separately. Reconcile the two renderers before any promotion. Keep the private build, QA code and public site distinct. Do not overwrite other work or count a QA-only receipt as deployment. The review covered recovered material and available records. A full archival audit and independent card acceptance remain open.
 # Washington Master Handoff — 2026-12-17 Eastern
 Work ID WASHINGTON-HANDOFF-20261217-01 · v1.0 · Sponsor Darron Ross · $0 additional spend. Documentation and coordination only; no release, no app/registry edits, no merge/deployment. Read current EXECUTION.md first each run; this handoff indexes the breakthrough and its outstanding dependencies, not a replacement for governing documents. Coordinator General Washington (previously Plato). Preserve existing four active workstreams, no new agents or schedule changes.
 
@@ -24,7 +44,7 @@ Mission: evidence-based original educational visual encyclopedia, accessible to 
 - American-first landing: 1400–2025 in 25-year increments (26 stops) + 2026 epilogue. Keep separate. Chrono-Twin milestone lens 28 planning-only dates, 2027 future scenario. No competing app.
 - Master workbook: 25 cities + 50 state entries = 75 × 23 = 1,725 planned location-year records and 5,175 planned household profiles. Five Wave 1 cities × 23 × 3 = 345 planned profiles; not accepted production. Modern US state benefit/5% brackets, household variants, eligibility vs actual receipt, global income/consumption and PPP reconciliation remain separate future work. Do not count scopes or navigation as content completion.
 - Prospect roster from Steve deck: Wave 2 Philadelphia, New York, Charleston, New Orleans, Chicago; Wave 3 Rome, Berlin, Dublin, Istanbul, Stockholm; Wave 4 Tokyo, Shanghai, Mumbai, Manila, Seoul; Wave 5 Mexico City, Lima, São Paulo, Lagos, Kinshasa. Verify against full workbook/runbook; not proof of source availability or independent validation.
-- Design: one shared timeline/year, independent local household lenses, visible city/polity/year, two stages on desktop/TV, one focused stage on phone with persistent place switch and Both, 3–5 defensible comparable icon facts, single-click source flyout, semantic object mapping only where grounded, focus return/reduced motion. Camera at eye level in/just outside home. People doing documented work; show credible wear, furniture, food, work, family, culture, clothing, health, learning and society where supported. Never invent flags, signage, average family size, appearance or ownership. Original art only; attraction/game references are inspiration, not copies. Scholar detail via exact records, scope, uncertainty and rights. 
+- Design: one shared timeline/year, independent local household lenses, visible city/polity/year, two stages on desktop/TV, one focused stage on phone with persistent place switch and Both, 3–5 defensible comparable icon facts, single-click source flyout, semantic object mapping only where grounded, focus return/reduced motion. Camera at eye level in/just outside home. People doing documented work; show credible wear, furniture, food, work, family, culture, clothing, health, learning and society where supported. Never invent flags, signage, average family size, appearance or ownership. Original art only; attraction/game references are inspiration, not copies. Scholar detail via exact records, scope, uncertainty and rights.
 
 ## Canonical file inventory — pinned to inspected main (full blob hashes)
 | File (commit-pinned) | Blob SHA |
@@ -94,7 +114,7 @@ Parsed JSON assignment in `data/london-chapters.js` v1.1 and `data/evidence.js` 
 - Current Research deliverable [lighting packet](https://github.com/DarronRoss/mountain-top/blob/1004aeef1ecc9690007838417c13b7f0edb9f3fe/research/london-1475-20261218-lighting-scene-packet.md): London Museum A2643 fifteenth-century iron holder, 82×83 mm; geography/findspot unspecified; photo CC BY-NC 4.0 per packet, independent rights review still required. Proposed original schematic for middle scene, support/occlusion check, no exact year, ownership, price or hours claims. Do not rescreen this object as a new finding.
 - Independent Review HOLD: source/rights, claim-level context, meaningful perspectives and matched costs; paired-stage spec corrected but rendered historical accuracy, accessible contrast and independent acceptance unresolved. [Latest review](https://github.com/DarronRoss/mountain-top/issues/1#issuecomment-7825739662).
 
-## Acceptance checklist / immediate ownership 
+## Acceptance checklist / immediate ownership
 - [x] 1. Lock chapter G01-1475, source snapshot, roles, PR #2; check current heads before each change.
 - [ ] 2. Research: existing lighting packet is actionable draft. Independently verify A2643, scope, rights, source and limits; original wage/price lineage and claim mappings still open. Retain all 17 fields; null is unknown, occupation is not percentile.
 - [ ] 3. Creative: produce one evidence-grounded revision from the lighting packet bounded to current craft scene; inspect support/occlusion, consistent family camera/scale, labeled hypothetical action. Provide exact asset, before/after render and source map. No competing canonical app edit; preserve other draft scenes, no Patuxet placeholder art promoted.
