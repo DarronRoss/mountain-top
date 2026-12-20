@@ -1,0 +1,4316 @@
+{
+  "byPriorityYear": {
+    "1475": 20,
+    "1500": 1,
+    "1550": 1,
+    "1750": 4,
+    "1775": 1,
+    "1825": 20,
+    "1850": 19,
+    "1875": 20,
+    "1925": 20,
+    "1950": 20,
+    "1975": 20,
+    "2000": 20,
+    "2025": 19
+  },
+  "candidateReviewKeys": 185,
+  "generatedFromCommit": "2790416ae1b2e2eedc373433231bd4df7d3d6b1b",
+  "heldEvidenceExcluded": [
+    "25:1850"
+  ],
+  "items": [
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Philadelphia",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Circa 1820–1830",
+          "claim": "Chinese export porcelain depicts the Fairmount Waterworks on the Schuylkill River.",
+          "institution": "Philadelphia Museum of Art",
+          "limits": "Date range, not a year. Does not establish household water connections, prices, or ownership.",
+          "recordHash": "cd1ee52eab9d037d3501b6467fd196fbdd0bc797f85036a9875f014b3013af5b",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "Philadelphia’s waterworks painted on porcelain",
+          "url": "https://www.philamuseum.org/objects/87015"
+        }
+      ],
+      "workKey": "06:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New York City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Circa 1825–1827; model lithograph dated 1825",
+          "claim": "A cup plate by Ralph Stevenson & Williams depicts Scudder’s American Museum from an 1825 lithograph.",
+          "institution": "The Metropolitan Museum of Art",
+          "limits": "Not proof of who could buy the plate or museum admission costs.",
+          "recordHash": "07e00f191d791ee55453ea88fc3a1d8cae22bacfeba85a4b00a6f2c3c18393f3",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "A New York museum on a Staffordshire plate",
+          "url": "https://www.metmuseum.org/art/collection/search/2961"
+        }
+      ],
+      "workKey": "07:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Charleston",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Built circa 1825; later survey",
+          "claim": "The survey identifies the Magwood House as a single house built about 1825 and publishes measured plans.",
+          "institution": "Library of Congress / Historic American Buildings Survey",
+          "limits": "Later plans and photos do not show who lived there in 1825 or their wealth.",
+          "recordHash": "4f34467ec9b4184754f08ad587b2e80b822a98bd77d8525cbe44eb8e8df3d6bc",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "A Charleston single house",
+          "url": "https://www.loc.gov/pictures/item/sc1207/"
+        }
+      ],
+      "workKey": "08:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New Orleans",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Spring 1825 event; map edition after 1824",
+          "claim": "The museum identifies a later Tanesse map edition by its image of a temporary arch erected for Lafayette’s 1825 visit.",
+          "institution": "Louisiana State Museums",
+          "limits": "The underlying city survey dates to 1815. The arch does not date the full street plan or show all residents’ reactions.",
+          "recordHash": "bb5aaac28c47b69b8d99bdc1153cceff4c7bfb765fe9730761ad8d2087a13119",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "A temporary arch for Lafayette",
+          "url": "https://louisianastatemuseum.org/map-collection/plan-city-and-suburbs-new-orleans-actual-survey-made-1815-1"
+        }
+      ],
+      "workKey": "09:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Chicago",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "29 August 1821; proclaimed 25 March 1822",
+          "claim": "The treaty records a land cession, reservations, and grants agreed by U.S. commissioners and the Odawa, Ojibwe, and Potawatomi nations.",
+          "institution": "National Archives / Indigenous Digital Archive",
+          "limits": "The signing was in Chicago; provisions applied to a wider region. Not an 1825 city charter, wealth record, or evidence of consent beyond the document.",
+          "recordHash": "afeef92c5259445053d5b7d6bff03ef22fb87a9abb3cb03ab22ea74b94d991b0",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "An agreement signed at Chicago before incorporation",
+          "url": "https://digitreaties.org/treaties/treaty/100378017/"
+        }
+      ],
+      "workKey": "10:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Rome",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1825–1828",
+          "claim": "Corot portrays two stone bridges connecting the built-up island to the rest of Rome.",
+          "institution": "National Gallery of Art, 2001.23.1",
+          "limits": "An artist’s view, not an exact-date record, a measured map, or evidence of household conditions.",
+          "recordHash": "adcdc46939f6cfda255acd9a791d9d9e50dcfa7d1eb8447b2013a8ded7fb9e81",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "Two bridges to Tiber Island",
+          "url": "https://www.nga.gov/artworks/88615-island-and-bridge-san-bartolomeo-rome"
+        }
+      ],
+      "workKey": "11:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Berlin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Circa 1825",
+          "claim": "Friedrich August Calau’s drawing shows the square and playhouse around 1825.",
+          "institution": "Staatliche Museen zu Berlin, Kupferstichkabinett",
+          "limits": "Not an exact-date record or proof of attendance, prices, or what people could afford.",
+          "recordHash": "8e815325b458972b6dfb3c460df9455065e0bd414e6dec870bbde6f148984d03",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "The playhouse at Gendarmenmarkt",
+          "url": "https://search.smb.museum/object/obj-463027"
+        }
+      ],
+      "workKey": "12:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Dublin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Approved 27 May 1825",
+          "claim": "Patrick Byrne’s elevation proposed three four-storey houses with a shopping arcade across from the Four Courts.",
+          "institution": "Dublin City Libraries and Archive, WSC/Maps/49",
+          "limits": "Approved plan, not as-built proof, rents, or occupant records.",
+          "recordHash": "7ca0177d11c42ddfac713fe61fdbc6eda8b694263f8b8307863e111eb7b22df6",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "Homes above an Inns Quay shopping arcade",
+          "url": "https://www.dublincity.ie/libraries/heritage-and-history-resources/parliamentary-commissions"
+        }
+      ],
+      "workKey": "13:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Istanbul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1825 edition, earlier drawings",
+          "claim": "Louis Dupré’s lithograph depicts a palace Janissary and a Bostanji, identified by the museum as a gardener.",
+          "institution": "National Historical Museum, Athens, 10036-34",
+          "limits": "1825 dates publication, not the sitting. Not a survey of workers or their earnings.",
+          "recordHash": "63110d327ad4c33c9434b3470a9ba120d5f10add70113857b782d0e0d7744130",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "Palace guard and gardener in a travel album",
+          "url": "https://nhmuseum.gr/en/departments/into-the-museum-s-collection/item/6670-janissaryofthepalaceandbostanjigardenerhandpaintedlithographbylouisduprefromthealbumvoyageaathenesetaconstantinopleoucollectiondeportraitsdesvueset"
+        }
+      ],
+      "workKey": "14:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Stockholm",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1825; event 24 November",
+          "claim": "Axel Fredrik Cederholm’s gouache depicts a crowd watching fire engulf Makalös, then home to the Royal Dramatic Theatre.",
+          "institution": "Stockholm City Museum / Stockholmskällan, SSM 6439",
+          "limits": "One painting, not a photograph, attendance record, fire risk estimate, or wealth measure.",
+          "recordHash": "4eed39246f94a70e66009e0375089e7d76390268f1e32f0fbae34e6787f7b96b",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "The fire at Stockholm’s royal theater",
+          "url": "https://stockholmskallan.stockholm.se/post/4865"
+        }
+      ],
+      "workKey": "15:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Tokyo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1824 (Bunsei 7)",
+          "claim": "An illustrated printed map depicts Edo one year before the checkpoint.",
+          "institution": "Edo-Tokyo Museum, 90204574",
+          "limits": "Selective map, not a population or property-value survey.",
+          "recordHash": "9f6780f57d3ff254ba7cb67f6d372462c2dda503184e11de731326a2e0499049",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "A simplified map of Edo",
+          "url": "https://www.edohakuarchives.jp/detail-47519.html"
+        }
+      ],
+      "workKey": "16:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Shanghai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1800–1820 catalog range; 1999 color reproduction",
+          "claim": "The catalog shows a reproduction of an early nineteenth-century Chinese-language map of the county seat.",
+          "institution": "Virtual Shanghai / Shanghai Surveying and Mapping Gazetteer",
+          "limits": "The map predates 1825, and the visible color reproduction is later. It does not show exact 1825 conditions or household wealth.",
+          "recordHash": "759ecbb5391e114687edd79113face97019c567f08dcaf2918b7886d57847ed0",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "Mapping the walled county seat",
+          "url": "https://www.virtualshanghai.net/maps/collection?ID=754"
+        }
+      ],
+      "workKey": "17:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mumbai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1823",
+          "claim": "The library describes a watercolor across Back Bay with an Indian family and dwelling in the foreground.",
+          "institution": "British Library, India Office drawings, WD2387",
+          "limits": "The catalog has no scan. It does not identify the family, its income, or how typical the dwelling was.",
+          "recordHash": "20053b876295febdad7526f01dcef173d6c0625e96e31922600990186dd82495",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "A household in a view across Back Bay",
+          "url": "https://searcharchives.bl.uk/catalog/032-003268071"
+        }
+      ],
+      "workKey": "18:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Manila",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1826–1829 expedition; lithograph published later",
+          "claim": "An expedition illustration by Postels, Bayot and Jacottet depicts buildings and people on a Manila street.",
+          "institution": "Library of Congress / World Digital Library, original National Library of Russia",
+          "limits": "The image appeared in a later expedition atlas; exact scene and publication dates are not separately established here. It does not show typical housing or household pay.",
+          "recordHash": "c0d61ab86430e47a87ca8f0dd2a6dd3ca8d0f10c9064a398044cce1da1b31e0d",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "A street in nineteenth-century Manila",
+          "url": "https://www.loc.gov/item/2018689513/"
+        }
+      ],
+      "workKey": "19:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Seoul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1828–1830 appearance; painting date uncertain",
+          "claim": "Donggwoldo depicts layouts, buildings, gardens, and land around two Joseon palaces.",
+          "institution": "National Research Institute of Cultural Heritage, Korea",
+          "limits": "A representation of court architecture after 1825, not proof of typical housing or wealth.",
+          "recordHash": "0bcb264e3b7cb298f8eae2392078c344cfb14589cd85681661b8b8f8bba739d4",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "Two royal palaces recorded in silk",
+          "url": "https://portal.nrich.go.kr/en/documentaryNdUsrView.do?documentary_idx=15&menuIdx="
+        }
+      ],
+      "workKey": "20:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mexico City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1825 complaints; published in 1826",
+          "claim": "Francisco Molinos del Campo’s published report addresses complaints from the municipal council and is directed to the president.",
+          "institution": "Biblioteca Nacional de México / UNAM, Lafragua Collection",
+          "limits": "An official response, not neutral testimony or evidence that complaints were resolved. Link-only.",
+          "recordHash": "b44936da66faa050704bad109069d8b35d8d9eaecbed35b58859b103d0a008a4",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "A governor answers city council complaints",
+          "url": "https://repositorio.unam.mx/contenidos/5245"
+        }
+      ],
+      "workKey": "21:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lima",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "22 October 1825",
+          "claim": "The paper reproduces the prospectus of its first issue as El Peruano Independiente, priced at two reales.",
+          "institution": "Diario Oficial El Peruano historical archive",
+          "limits": "One listed price is not a wage, affordability estimate, or circulation count.",
+          "recordHash": "f4f96e1fc07af94ab2e3074401146c7f4c64495836081f182af8f5e0337502d4",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "A two-real newspaper",
+          "url": "https://www.elperuano.pe/suplementosflipping/2025/el_peruano_200_anos/diario_oficial_el_peruano_200_anos_de_historia.html"
+        }
+      ],
+      "workKey": "22:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "São Paulo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1825–1826 (catalog range)",
+          "claim": "Charles Landseer’s drawing depicts a paulista crossing a river during the Stuart mission.",
+          "institution": "Instituto Moreira Salles / Brasiliana Iconográfica, item 1842",
+          "limits": "The catalog indexes São Paulo but does not identify the river or exact location. One traveler’s sketch does not establish typical transport.",
+          "recordHash": "bf3427eaf37c29e1cf0d5089bcd12eab43eda0fe2265e27eb4ce6b51b7cc5cc4",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "Paulista crossing a river",
+          "url": "https://www.brasilianaiconografica.art.br/obras/19393/paulista-passing-river"
+        }
+      ],
+      "workKey": "23:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lagos",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1825",
+          "claim": "The SlaveVoyages record lists Lagos as the reported port where captive people were obtained for the União. British authorities later intercepted the ship.",
+          "institution": "SlaveVoyages, archival voyage #2953 / British Parliamentary Papers",
+          "limits": "A recorded port for one voyage, not independent verification of the boarding point. Court accounts differed. Not a trade total or captive person’s testimony.",
+          "recordHash": "5ae1e183a893562dc9720ead16124e458dafe902ae530d73691fbe504b583c00",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "One forced trafficking voyage in the archival record",
+          "url": "https://www.slavevoyages.org/voyage/2953"
+        }
+      ],
+      "workKey": "24:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Kinshasa",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1815–1881 historical scope; study published 2006",
+          "claim": "The historical study identifies Ntsasa and Ntamo as markets and describes riverside trade with inland Bahumbu villages.",
+          "institution": "Sylvie Ayimpam / Centre d’Étude des Mondes Africains",
+          "limits": "A synthesis across decades, not a record dated 1825 or proof of individual earnings and prices.",
+          "recordHash": "edead44dabfa56900af4c62fbe9b183918b3bf041d1a79e46bff63276f2cd3f2",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1825-candidate-ledger.json",
+            "scripts/source-batch.py"
+          ],
+          "title": "Markets before Léopoldville",
+          "url": "https://www.researchgate.net/publication/264757907_Vie_materielle_echanges_et_capitalisme_sur_la_rive_meridionale_du_Pool_du_fleuve_Congo_1815-1930"
+        }
+      ],
+      "workKey": "25:1825",
+      "year": 1825
+    },
+    {
+      "existingReceipts": [
+        "G25-06-1750-C.md",
+        "G25-06-1750-R.md"
+      ],
+      "nextGate": "independent-review",
+      "place": "Philadelphia",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1752",
+          "claim": "A published map by Nicholas Scull and colleagues depicts the region and includes a State House view; the catalog indexes landowners.",
+          "institution": "Library of Congress Geography and Map Division",
+          "limits": "A selective map made two years after the checkpoint, not a census, representative land-ownership record or household wealth measure.",
+          "recordHash": "9e8c83d98ccccc455a989951b48690bd20bedf5a962f1a18cba48def0d997cba",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1750-candidate-ledger.json"
+          ],
+          "title": "A map of Philadelphia and its surroundings",
+          "url": "https://www.loc.gov/item/98690000"
+        }
+      ],
+      "workKey": "06:1750",
+      "year": 1750
+    },
+    {
+      "existingReceipts": [
+        "G25-07-1750-C.md",
+        "G25-07-1750-R.md"
+      ],
+      "nextGate": "independent-review",
+      "place": "New York City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Circa 1755 publication",
+          "claim": "A plan from Francis W. Maerschalck’s survey outlines wards and indexes points of interest.",
+          "institution": "Library of Congress Geography and Map Division",
+          "limits": "A nearby-year colonial map, not a record of access to public services, who lived in each ward or household wealth.",
+          "recordHash": "99898ba1197d65ded7b910ae8b853f20552b77a16f1b84e12a0be20b1ee250ff",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1750-candidate-ledger.json"
+          ],
+          "title": "Wards and landmarks on a colonial map",
+          "url": "https://www.loc.gov/item/73691802/"
+        }
+      ],
+      "workKey": "07:1750",
+      "year": 1750
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Charleston",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1747 map; society’s copy from a 1752 atlas",
+          "claim": "Emanuel Bowen’s map depicts the town walls and Fort Johnson on James Island.",
+          "institution": "South Carolina Historical Society",
+          "limits": "The Historical Society says the depiction was already outdated by 1747. It shows a cartographer’s presentation, not infrastructure confirmed in 1750, commerce volumes or household life.",
+          "recordHash": "8628b49e612f2e9a2b9658d16fbb50ec56be00569ab5187d93aac10df83ca39d",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1750-candidate-ledger.json"
+          ],
+          "title": "A map of Charles Town and its harbor",
+          "url": "https://schistory.org/exhibit/a-marriage-of-science-artistry/"
+        }
+      ],
+      "workKey": "08:1750",
+      "year": 1750
+    },
+    {
+      "existingReceipts": [
+        "G25-09-1750-C.md",
+        "G25-09-1750-R.md"
+      ],
+      "nextGate": "independent-review",
+      "place": "New Orleans",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1759 publication showing a plan dated 1720 in the title",
+          "claim": "Thomas Jefferys’s published plan labels institutions including a hospital, convent and jail and depicts the town layout.",
+          "institution": "Library of Congress Geography and Map Division",
+          "limits": "Publication postdates the checkpoint and cites an earlier plan. It does not show conditions in 1750, access to institutions or household wealth.",
+          "recordHash": "d543e3c0a0f927fe4ee9a63344129b7ff25d56676de7ebbbc4a42df8851f83cd",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1750-candidate-ledger.json"
+          ],
+          "title": "A plan of the colonial town",
+          "url": "https://www.loc.gov/item/74692199/"
+        }
+      ],
+      "workKey": "09:1750",
+      "year": 1750
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Philadelphia",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Modern tribal interpretation · no exact 1475 record",
+          "claim": "The tribal account situates Lenape history in the lower Delaware homeland long before the later city.",
+          "institution": "Delaware Tribe of Indians",
+          "limits": "Modern contextual interpretation, not a map of exact 1475 boundaries, a household record or a wealth estimate.",
+          "recordHash": "8f23695f3d849152010280578fbb9ba2261b2ac0f2bb9734c62874c98b119b00",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "A homeland before the city",
+          "url": "https://delawaretribe.org/cultural-education/culture-and-language/lenape-history/"
+        }
+      ],
+      "workKey": "06:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Philadelphia",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "8 Jul 1775 signing",
+          "claim": "The signed Olive Branch Petition sought reconciliation between the colonies and George III.",
+          "institution": "National Archives Museum · original held by The National Archives (UK)",
+          "limits": "This was not the Declaration of Independence, an enacted right or a survey of residents’ views.",
+          "recordHash": "b6401b3825396bb7c5fe89e3389f133f689b47e887aa7d7e978506568c598986",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "Delegates seek reconciliation",
+          "url": "https://visit.archives.gov/whats-on/explore-exhibits/olive-branch-petition"
+        }
+      ],
+      "workKey": "06:1775",
+      "year": 1775
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Philadelphia",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Circa 1850",
+          "claim": "John Bachmann’s hand-colored lithograph portrays smokestacks inland and paddle steamers on the water.",
+          "institution": "Free Library of Philadelphia",
+          "limits": "This bird’s-eye form mixes observation and imagination. Not an aerial photograph or measure of factory wages.",
+          "recordHash": "3114e33cbbacfb8fee8054960ae04b0895c85701d212261c89d4da0ee5256855",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Smokestacks and steamboats in a bird’s-eye print",
+          "url": "https://libwww.freelibrary.org/digital/item/AMER018501"
+        }
+      ],
+      "workKey": "06:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Philadelphia",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Published 1875 · exhibition opened 1876",
+          "claim": "A contemporary publication sets out rules and planned buildings for the Centennial Exhibition.",
+          "institution": "Library of Congress · item 07027129",
+          "limits": "The planning document does not measure attendance, wages or the fair’s subsequent effects.",
+          "recordHash": "f84a1356ee319c471ded501718e5c1794f357f44517816c2b987c1a65068e13d",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "Plans for a world’s fair",
+          "url": "https://www.loc.gov/item/07027129/"
+        }
+      ],
+      "workKey": "06:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Philadelphia",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "January 27, 1925",
+          "claim": "D. Sargent Bell’s photograph shows Tasty Baking Company employees at a Mutual Benefit Association dinner. The library identifies African American employees seated separately in the background.",
+          "institution": "Free Library of Philadelphia",
+          "limits": "The factory location is likely but not certain. A group portrait does not establish pay, benefit amounts, or household wealth.",
+          "recordHash": "ad6d20c59fc8ef8c7f1898a3e1c75c0a6b9cc34b923711d2c91fb20b6be773f2",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A bakery workers’ benefit dinner",
+          "url": "https://libwww.freelibrary.org/digital/item/44856"
+        }
+      ],
+      "workKey": "06:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Philadelphia",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "25 Oct 1950",
+          "claim": null,
+          "institution": null,
+          "limits": "Does not establish who used the branch, access restrictions, literacy outcomes, or wealth.",
+          "recordHash": "393906499cd0ef0b718435e50378871306637fe2fd363af01c0302558e71a7b8",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Opening day at Bushrod Branch",
+          "url": "https://libwww.freelibrary.org/digital/item/44538"
+        }
+      ],
+      "workKey": "06:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Philadelphia",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "11 May 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not show actual attendance, budgets or household life.",
+          "recordHash": "2e86cfe6b78c6c831f3f4f0bc5fba7ca8a38ad172a1ed1f5fbce570602f47a88",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "A city bicentennial celebration",
+          "url": "https://libwww.freelibrary.org/digital/item/63766"
+        }
+      ],
+      "workKey": "06:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Philadelphia",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "26 Oct 2000 field test; 1 Dec 2000 report",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not show the depot opened or that transport access improved.",
+          "recordHash": "00d314e5aab6918c0844d7359929e8b1a70cb9e6cf644dc4aec463b01a777e32",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Testing a proposed bus depot",
+          "url": "https://rosap.ntl.bts.gov/view/dot/16501"
+        }
+      ],
+      "workKey": "06:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New York City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "CE 1300–1650",
+          "claim": null,
+          "institution": null,
+          "limits": "No exact date, maker, contents or specific Nation attribution.",
+          "recordHash": "4796412a1c9f2182bc50bec31308209c1aecb9e53494587fb526851d93ee1926",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Incised jar from Throgs Neck",
+          "url": "https://americanindian.si.edu/collections-search/object/ark%3A/65665/ws6717863b69826463bac7b3e573a7142cc"
+        }
+      ],
+      "workKey": "07:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New York City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1850",
+          "claim": "A lithograph based on a view credited to C. Bachman shows the park and surrounding streets and buildings.",
+          "institution": "The Metropolitan Museum of Art",
+          "limits": "It does not identify residents, prove who could use the park, or establish rents or wealth.",
+          "recordHash": "c2aeb6b302290fca41709288894b81e2bbc46491baa98eccc7f98ac6ea97d1d0",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Looking south over Union Square",
+          "url": "https://www.metmuseum.org/art/collection/search/383286"
+        }
+      ],
+      "workKey": "07:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New York City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1875",
+          "claim": "Hinrichs’ published guide maps Central Park.",
+          "institution": "Library of Congress",
+          "limits": "A guide does not establish who could visit, attendance, or residents’ income.",
+          "recordHash": "fb69ddac0840d2fe6d89cbf465353e61b81ee4543fccdf95ce3ceb999841e4cc",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A guide map of Central Park",
+          "url": "https://www.loc.gov/item/2006636649/"
+        }
+      ],
+      "workKey": "07:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New York City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1925",
+          "claim": "James Van Der Zee’s group portrait shows African American children gathered at a Harlem community pool.",
+          "institution": "Library of Congress",
+          "limits": "One group portrait does not establish citywide swimming access, household income, or wealth.",
+          "recordHash": "4688c04c0f9bfbc860611e2e4a70099ea0b8de76d432dfb36685a13f38c3e3c6",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A Harlem community swim team",
+          "url": "https://www.loc.gov/item/2003674041/"
+        }
+      ],
+      "workKey": "07:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New York City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "May 1952",
+          "claim": null,
+          "institution": null,
+          "limits": "A composite, not one moment; no fare, safety, ridership or affordability measure.",
+          "recordHash": "c285dc02ab5adc5173f0ff8bbee462e8058012b32db2803b4c10af5bfbd0ff8c",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "At the Bowling Green subway entrance",
+          "url": "https://www.loc.gov/pictures/item/2020635632/"
+        }
+      ],
+      "workKey": "07:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New York City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "8 Mar 1975, catalog date",
+          "claim": null,
+          "institution": null,
+          "limits": "One gathering does not establish citywide views, wages or wealth.",
+          "recordHash": "acfde405f7cc82b1de65ef239d1ba287ae3a902d65dfae717b63f56b1c02ee99",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "International Women’s Day march",
+          "url": "https://www.loc.gov/item/2016646155/"
+        }
+      ],
+      "workKey": "07:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New York City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Census 2000",
+          "claim": null,
+          "institution": null,
+          "limits": "These counts do not measure rent, persons per room, incomes or individual experience.",
+          "recordHash": "961947138cd0b1a5e8a1971c70f6eea054d990d6e0184edd1e9a1d8b8224d483",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Counting rooms in New York homes",
+          "url": "https://www.nyc.gov/assets/planning/download/pdf/data-maps/census/census2000/sf3huh5.pdf#page=1"
+        }
+      ],
+      "workKey": "07:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Charleston",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Late Mississippian, c. CE 1400–1550",
+          "claim": null,
+          "institution": null,
+          "limits": "This is regional phase evidence, not exact to 1475, a named maker or Nation, or proof of households on the later city peninsula.",
+          "recordHash": "abba9f96bb6ee185fe950ef89f253816cb77d139a5b21fa744bba1c5358cd8ef",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Pottery in the Charleston Harbor region",
+          "url": "https://www.jbcharleston.jb.mil/Portals/44/PCP3_CRS%20Final.pdf#page=50"
+        }
+      ],
+      "workKey": "08:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Charleston",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1850 competition; lithograph dated 1850–1857",
+          "claim": "Architects competed in 1850 to design the waterfront customs building. The period lithograph depicts a proposed design.",
+          "institution": "Library of Congress / U.S. General Services Administration",
+          "limits": "Not an operating building in 1850. Construction began in 1853; it was completed and occupied in 1879.",
+          "recordHash": "99b92fd3cfe2c2ebd85720d73648fe05596029bbf3eef1145fb9c61ba6a1d3af",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A new Custom House on paper",
+          "url": "https://www.loc.gov/pictures/item/93517364/"
+        }
+      ],
+      "workKey": "08:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Charleston",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Circa 1875",
+          "claim": "The foundation identifies the Charleston Iron Works as a maker of engines, boilers, and machinery and preserves period illustrations.",
+          "institution": "Historic Charleston Foundation",
+          "limits": "Not a count of workers or their pay. The same file also contains later materials.",
+          "recordHash": "e58442724986afc722aa0b4c61b6b009950aecb91ac033ba6a43d955e9af84a2",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "The works that made engines and boilers",
+          "url": "https://hub.catalogit.app/historic-charleston-foundation/folder/entry/1-25-pritchard-street-%28charleston-iron-works%29"
+        }
+      ],
+      "workKey": "08:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Charleston",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1925",
+          "claim": "An archival photograph shows the Avery Normal Institute Glee Club in Charleston. The school encouraged students to participate in music and other extracurricular activities.",
+          "institution": "Avery Research Center / College of Charleston Libraries",
+          "limits": "One school portrait does not show how many children across Charleston could attend school or what their families earned.",
+          "recordHash": "46a340c0971fc338436db3e13fad2080634ad6bad58f88da63dc8510ee5ab3d8",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Avery students in the glee club",
+          "url": "https://ldhi.library.cofc.edu/exhibits/show/avery/studentactivities"
+        }
+      ],
+      "workKey": "08:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Charleston",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "5 Sep 1950",
+          "claim": null,
+          "institution": null,
+          "limits": "No prices or measure of who could shop there.",
+          "recordHash": "a810fa74b09dfe6e270f34d282663092cb5b808ca255821cbf6ff81c60d4203a",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Shopping on King Street",
+          "url": "https://www.charlestonmuseum.org/research/collection/king-street/C5E30FC8-C2B4-4183-8D02-120282280538/"
+        }
+      ],
+      "workKey": "08:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Charleston",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "c. 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not show admission prices, access or citywide museum attendance.",
+          "recordHash": "93713859c156f65528674ae1abaae6e7d1324e574b68597020c1fddec8cdeae9",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "Visitors approach the old museum",
+          "url": "https://www.charlestonmuseum.org/research/collection/exterior-view/75FE55AF-329F-4EA9-8805-965612068800/"
+        }
+      ],
+      "workKey": "08:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Charleston",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "8 Aug 2000",
+          "claim": null,
+          "institution": null,
+          "limits": "It is a view of the recovery, not of the original vessel in operation or of household livelihoods.",
+          "recordHash": "71a148b257e0c318c7de66a2b068c2fe0d706ee7b6cb0f94612667cf6810dab9",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Recovering the Hunley offshore",
+          "url": "https://www.history.navy.mil/our-collections/photography/numerical-list-of-images/nhhc-series/nh-series/NH-97000/NH-97355-33-KN.html"
+        }
+      ],
+      "workKey": "08:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Charleston",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "May 2025 completion · reported July 2025",
+          "claim": "The city records completed neighborhood drainage work, including gravity channels and culverts.",
+          "institution": "City of Charleston Stormwater Management",
+          "limits": "Construction alone does not show every home’s flood risk or damages.",
+          "recordHash": "2fca759ba2ef4a92855c56e3c60996bcf25e95832b8f8ac39dcc4ebdc6457bec",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "Drainage changes in Forest Acres",
+          "url": "https://www.charleston-sc.gov/590/Forest-Acres-Drainage-Improvement-Projec"
+        }
+      ],
+      "workKey": "08:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New Orleans",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Modern tribal account of pre-European-contact history",
+          "claim": null,
+          "institution": null,
+          "limits": "Not a 1475 map, exclusive claim, dated artifact, or evidence of a specific settlement.",
+          "recordHash": "d526b7d30cb3d225186387d757d6ed8397dbbbf19a12e30bb3a88e85b4cc1105",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Chitimacha homeland in the lower Mississippi region",
+          "url": "https://www.chitimacha.gov/history-culture/tribal-history"
+        }
+      ],
+      "workKey": "09:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New Orleans",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1850",
+          "claim": "A note engraved by Rawdon, Wright, Hatch, and Edson illustrates bank-issued paper currency in the antebellum city.",
+          "institution": "Historic New Orleans Collection",
+          "limits": "Its denomination does not show purchasing power, a typical wage, or how widely the note was accepted.",
+          "recordHash": "87131e75b184dc128f6447c00b242fc797c1f295269266f03e01eab17a2c52f6",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A twenty-dollar Bank of New Orleans note",
+          "url": "https://hnoc.org/virtual-exhibitions/money-money-money/banking-antebellum-south"
+        }
+      ],
+      "workKey": "09:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New Orleans",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "28 February 1875",
+          "claim": "The Bulletin described vendors and customers near Jackson Square, where stalls sold meat, vegetables, and seeds.",
+          "institution": "New Orleans Bulletin / Library of Congress",
+          "limits": "One account does not establish prices, wages, or wealth. The photo in the Library’s article is circa 1910.",
+          "recordHash": "822fe36c628449c43aeccebf10fb614d8b85c470f5598eb8e6b01dd96b95a98d",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "An early morning at the French Market",
+          "url": "https://blogs.loc.gov/inside_adams/2018/07/new-orleans-then-and-now-the-french-market/"
+        }
+      ],
+      "workKey": "09:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New Orleans",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1925",
+          "claim": "Charles L. Franck’s photograph shows the Boswell Sisters with instruments at the Orpheum Theatre. The collection records that the sisters were still attending the Francis T. Nicholls Industrial School for Girls when they performed there.",
+          "institution": "Historic New Orleans Collection",
+          "limits": "A publicity photograph records these performers, not typical schooling, earnings, or access to paid work.",
+          "recordHash": "f5c548b16db5778fbd69df1a0ac86e30c7f2759fa4e46b0d474c5370cb788d14",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Three sisters on the Orpheum stage",
+          "url": "https://hnoc.org/virtual-exhibitions/shout-sister-shout/inspired"
+        }
+      ],
+      "workKey": "09:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New Orleans",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1950",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not establish its 1950 use, who traded, prices or wealth.",
+          "recordHash": "8334232ea423e9345fc99ee3f41ffc4902cce8398f7284f0929aad3b80910260",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Inside the Merchants’ Exchange building",
+          "url": "https://vcs.hnoc.org/property_info.php?lot=11206"
+        }
+      ],
+      "workKey": "09:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New Orleans",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "16 Dec 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "It was not necessarily taken in the city and does not establish migration totals, housing or incomes.",
+          "recordHash": "b6dc251a148cbe7261e7b225ead12cc72de9a162fb573c5d13cf8de24967da01",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "A bus journey to New Orleans",
+          "url": "https://hnoc.org/exhibitions/making-it-home"
+        }
+      ],
+      "workKey": "09:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New Orleans",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Census 2000; report published 2003",
+          "claim": null,
+          "institution": null,
+          "limits": "Housing units are not the same as occupied households. The table does not show wealth, rent or household experience.",
+          "recordHash": "650d23dffa4e88ab2758aef0deb54e5d2ff5d8295029a55d90928617d9decfb0",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Counting residents and housing units",
+          "url": "https://www2.census.gov/library/publications/2003/dec/phc-3-20.pdf#page=54"
+        }
+      ],
+      "workKey": "09:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New Orleans",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "7 Oct 2025",
+          "claim": "The city described a proposed bond to improve streets and drainage.",
+          "institution": "City of New Orleans Department of Public Works",
+          "limits": "The proposal is not approval, completed work, or a household flood-risk measure.",
+          "recordHash": "8ff1fadfc77512badd89387375e849e6d35633be6e7a678c46cff632c60daa25",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "A proposal to fund drainage and streets",
+          "url": "https://nola.gov/next/public-works/news/articles/2025/october-2025/2025-bond-proposition-investing-in-better-streets-and-drainage-%E2%80%94-through-existing-taxes/"
+        }
+      ],
+      "workKey": "09:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Chicago",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "c. CE 1450–1650 site range",
+          "claim": null,
+          "institution": null,
+          "limits": "From a regional site, not downtown; no exact 1475 date, named maker or attribution to a present-day Nation.",
+          "recordHash": "f1d9d883602b888bf14ada0d47e7cee45646a8d410be9510c946540db6ac8dc7",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Pottery from an Indigenous village in today’s Chicago region",
+          "url": "https://experts.illinois.edu/en/publications/the-huber-site-a-frontier-indigenous-settlement-at-the-eve-of-eur/"
+        }
+      ],
+      "workKey": "10:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Chicago",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1850",
+          "claim": "Doty & Bergen’s lithographic map includes handwritten annotations naming some owners and lot numbers.",
+          "institution": "The Huntington Library",
+          "limits": "Not a complete property register. The notes are not separately dated, and there are no sale prices or household net wealth figures.",
+          "recordHash": "e48deacdb52a638b2728b663e33e7737ef9fb58b2fede576eca11769c3eb41f2",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Recording city lots by hand",
+          "url": "https://www.huntington.org/collections/lib-p15150coll4-4021"
+        }
+      ],
+      "workKey": "10:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Chicago",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1875",
+          "claim": "A Chicago-printed contemporary catalogue records the exposition’s art program.",
+          "institution": "Library of Congress",
+          "limits": "Not a record of attendance, jobs, or wages.",
+          "recordHash": "651b1aaed9319270c7a02ecf605da41083f1d9c14ccdf2d1506c99e1b187e070",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Art at the Industrial Exposition",
+          "url": "https://tile.loc.gov/storage-services/service/gdc/gdcscd/00/53/13/98/10/5/00531398105/00531398105.pdf#page=3"
+        }
+      ],
+      "workKey": "10:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Chicago",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1925",
+          "claim": "A Chicago Aerial Survey photograph records Chicago’s built environment, including rail lines and areas under development.",
+          "institution": "Newberry Library / CARLI Digital Collections",
+          "limits": "An aerial view does not identify household conditions, travel times, or what people paid for transport.",
+          "recordHash": "daa04c15dd5ce32e831a6c706fbf5270e9d72c99d685048adf94fdd19bc41555",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Aerial survey of Chicago looking south",
+          "url": "https://collections.carli.illinois.edu/digital/collection/nby_chicago/id/5360"
+        }
+      ],
+      "workKey": "10:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Chicago",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "16 Aug 1950",
+          "claim": null,
+          "institution": null,
+          "limits": "A staged photo, not evidence of fares, reliability, or commuting impacts.",
+          "recordHash": "231f8807f68f3e1ce9289cfec3beeee73cf27512f1080b214b521842a894909c",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "A new train at Logan Square",
+          "url": "https://www.transitchicago.com/assets/1/6/2009_Historical_Calendar.pdf#page=6"
+        }
+      ],
+      "workKey": "10:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Chicago",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1 Aug 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "The display is not ordinary service frequency, fares, or ridership.",
+          "recordHash": "a006297d90f6b9c2c1bea310ecdc31f9c0d69d38a289c8834163249a5f4dccdf",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "Bicentennial trains above the Loop",
+          "url": "https://www.transitchicago.com/assets/1/6/historical_calendar_2025.pdf#page=8"
+        }
+      ],
+      "workKey": "10:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Chicago",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "29 Aug 2000",
+          "claim": null,
+          "institution": null,
+          "limits": "One building does not establish housing conditions, tenure or wealth across the city.",
+          "recordHash": "1b160f55263114ccbd4c8728b0a74ae6e190db08d604168172f1872783105e48",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "A greystone on South Prairie",
+          "url": "https://collections.carli.illinois.edu/digital/collection/uic_city/id/5029/"
+        }
+      ],
+      "workKey": "10:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Chicago",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "7 May 2025 · passed and signed",
+          "claim": "The ordinance established the Chicago Social Housing Corporation.",
+          "institution": "Chicago City Council",
+          "limits": "Forming a financing entity does not establish completed units or household rents.",
+          "recordHash": "a3b4c153eb95903cf0b8b7b022c45d135d8105d993226f774bb348be847bf670",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "A new way to finance mixed-income housing",
+          "url": "https://chicago.councilmatic.org/legislation/o2025-0015560/"
+        }
+      ],
+      "workKey": "10:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Rome",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1471–1484",
+          "claim": null,
+          "institution": null,
+          "limits": "No exact year or inference about prices, wages or family use.",
+          "recordHash": "047ba55e5effbf2ac7df96b62eba086a46d7619c4755e19b88c24eda45a49a5d",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Power in a silver coin",
+          "url": "https://hcr.ashmus.ox.ac.uk/coin/hcr84575"
+        }
+      ],
+      "workKey": "11:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Rome",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1848–1852",
+          "claim": "Eugène Constant’s album preserves thirty prints mounted on pages stamped by the bookseller who sold his views.",
+          "institution": "The Metropolitan Museum of Art, 2005.100.799 (1–30)",
+          "limits": "Individual prints are not assigned exact checkpoint dates. A commercial album does not show typical living conditions or wealth.",
+          "recordHash": "2370e39f54a2f73d751d2e2ff7ba2c8458ba252edf6a5695cc571f058b553fa1",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "An early photographic album of Rome",
+          "url": "https://www.metmuseum.org/art/collection/search/285904"
+        }
+      ],
+      "workKey": "11:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Rome",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1875",
+          "claim": "Gustave Eugène Chauffourier photographed a prominent public stairway in the Italian capital.",
+          "institution": "The Metropolitan Museum of Art",
+          "limits": "One framed view, not a measure of citywide access or wealth.",
+          "recordHash": "6f9ec47849e65f795393065d1be13571eeef04f21fd96f55204769f1e229be05",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "The Spanish Steps in a period photograph",
+          "url": "https://www.metmuseum.org/art/collection/search/286794"
+        }
+      ],
+      "workKey": "11:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Rome",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1925",
+          "claim": "Enrico Verdesi’s color map and guide, published in Rome in 1925, catalogued urban tram and bus routes, street names, and visitor destinations.",
+          "institution": "Kórnik Library, Polish Academy of Sciences, A I 097",
+          "limits": "A published guide, not a service log or evidence of fares, ridership, or what families could afford.",
+          "recordHash": "561f5f83cbe2ff0224382228d36a9ae89dea6ad1ca1bd0be9444c037844399b0",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A street map for tram and bus riders",
+          "url": "https://platforma.bk.pan.pl/en/search_results/195725"
+        }
+      ],
+      "workKey": "11:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Rome",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "30 Dec 1950 newsreel; 20 Dec inauguration",
+          "claim": null,
+          "institution": null,
+          "limits": "Shows how the project was presented, not fares or daily commutes.",
+          "recordHash": "f929d0ebea49fe628c93a72ad28ae46351b2087f89feed9d301f89e147a6f177",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "The new Termini station",
+          "url": "https://patrimonio.archivioluce.com/luce-web/detail/IL5000017492/2/alla-presenza-einaudi-del-ministro-d-aragona-e-de-gasperi-viene-inaugurata-nuova-stazione-roma.html?startPage=3280"
+        }
+      ],
+      "workKey": "11:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Rome",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "28 Dec 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "One family photograph is not evidence of housing tenure, income or typical housing.",
+          "recordHash": "614020f7ffab3ffe3ce791f14f347c2d21bf04b0806047c55aa2f840c34660ff",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "Outside a home in Grotte Celoni",
+          "url": "https://fotografia.cultura.gov.it/iccd/item/JC097_016"
+        }
+      ],
+      "workKey": "11:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Rome",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "19 Aug 2000",
+          "claim": null,
+          "institution": null,
+          "limits": "The text does not establish usual participation or local residents’ beliefs.",
+          "recordHash": "f1d8a6ff1df4a2c1f1317e85a07b8f32545b4f01467ed8f706347c6a20fe6d53",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "World Youth Day vigil at Tor Vergata",
+          "url": "https://www.vatican.va/content/john-paul-ii/en/speeches/2000/jul-sep/documents/hf_jp-ii_spe_20000819_gmg-veglia.html"
+        }
+      ],
+      "workKey": "11:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Rome",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "16 Dec 2025",
+          "claim": "Rome inaugurated Colosseo/Fori Imperiali and Porta Metronia stations.",
+          "institution": "Roma Capitale",
+          "limits": "The opening record does not measure ridership or travel savings.",
+          "recordHash": "3e5766494916cfdda683c415624b9eb3fd2031fe5e293a71d925ab7f0d510d3e",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "Two metro stations open",
+          "url": "https://www.comune.roma.it/web/it/galleria-multimediale.page?contentId=GAL1506933"
+        }
+      ],
+      "workKey": "11:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Berlin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "c. 1470",
+          "claim": null,
+          "institution": null,
+          "limits": "Village church in current Berlin boundaries, not evidence of Berlin city center, ordinary homes or earnings.",
+          "recordHash": "f6cfd8aba27f2aa1baa4d7e2b67633902b23fb61a22e01d7df17d4d443ccaa1c",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "A Calvary from Hohenschönhausen",
+          "url": "https://www.berlin.museum/ausstellung/geschichten-und-befunde"
+        }
+      ],
+      "workKey": "12:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Berlin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1851",
+          "claim": "Adolph Menzel painted an interior from a simply furnished Berlin space he occupied, studying the light in his room.",
+          "institution": "The Metropolitan Museum of Art, 2009.64",
+          "limits": "An artist’s rendering and one nearby-year room, not a sample of households or proof of household rank.",
+          "recordHash": "6ddb595df1feefc9ddf1cce720d70bc2a91add33914aabcb332cf328cad17e93",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "An artist’s sitting room in Berlin",
+          "url": "https://www.metmuseum.org/art/collection/search/440726"
+        }
+      ],
+      "workKey": "12:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Berlin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1874",
+          "claim": "A nearby-year map shows built-up Berlin and surrounding railways, waterways, and settlements.",
+          "institution": "Tempelhof-Schöneberg historical map collection",
+          "limits": "One year earlier than the stop, not a record of frequency, fares, or housing costs.",
+          "recordHash": "04578f0561c9e076c2dfca159204364926275f606a0c5934492861f044b9799e",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Mapping the city and its railways",
+          "url": "https://www.berlin.de/ba-tempelhof-schoeneberg/_assets/politik-und-verwaltung/aemter/stadtentwicklungsamt/vermessung/karten/historische-karten/historische_karten_berlin.pdf#page=28"
+        }
+      ],
+      "workKey": "12:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Berlin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "December 1925",
+          "claim": "An elevated photograph records snow covering Potsdamer Platz and Leipziger Straße in December 1925.",
+          "institution": "German Federal Archives, Bild 102-10742",
+          "limits": "One winter view, not typical daily traffic, housing conditions, or household wealth.",
+          "recordHash": "a7cf0dd04be29aef2be9d337f4cbc06602329e93ef53dbbc4ef52f05c3be7062",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Potsdamer Platz under snow",
+          "url": "https://www.bild.bundesarchiv.de/dba/en/search/?query=Bild+102-10742"
+        }
+      ],
+      "workKey": "12:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Berlin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1 Jul 1948, catalog date",
+          "claim": null,
+          "institution": null,
+          "limits": "Catalog flags some caption data as unverified; does not show later allocation or household diets.",
+          "recordHash": "2738d50149831a3b125ece9ce73308ba538471d1db559cc599dc8aebf3ab6697",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Food comes by air",
+          "url": "https://www.loc.gov/pictures/item/2002718754/"
+        }
+      ],
+      "workKey": "12:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Berlin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "2 May 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "This one scene does not represent all Berlin families or living standards.",
+          "recordHash": "a1d6146155d1922bb3613dca707233a088d977e7c4d140f7ca0fe0bca37635f9",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "A family pause at Alexanderplatz",
+          "url": "https://www.bild.bundesarchiv.de/dba/de/search/?query=Bild+183-P0502-0027"
+        }
+      ],
+      "workKey": "12:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Berlin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "10 May 2000",
+          "claim": null,
+          "institution": null,
+          "limits": "The scene does not show construction employment, wages or effects on housing.",
+          "recordHash": "7a1a2caea5c66c7d84c510b3445d907960960990bf47cd98da532a72e9b59447",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Building a government quarter along the Spree",
+          "url": "https://germanhistorydocs.org/en/a-new-germany-1990-2023/new-government-quarter-in-berlin-may-10-2000.pdf#page=1"
+        }
+      ],
+      "workKey": "12:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Berlin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "17 Dec 2025",
+          "claim": "BVG reported full-length trains on the U3 timetable after the December changes.",
+          "institution": "Berliner Verkehrsbetriebe (BVG)",
+          "limits": "The operator update does not establish average journeys or citywide coverage.",
+          "recordHash": "0777e0f307678a47bc9eaa43d1d8a153fbf8d0ceb36fac1e499f7c948e4d8779",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "Full-length trains on the U3",
+          "url": "https://www.bvg.de/de/unternehmen/medienportal/pressemitteilungen/2025-12-17-update-ubahn-stabil-ins-neue-jahr"
+        }
+      ],
+      "workKey": "12:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Dublin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "4 Aug 1475 order; modern English calendar",
+          "claim": null,
+          "institution": null,
+          "limits": "Modern summary of a contemporaneous document, not an original scan or evidence payment occurred.",
+          "recordHash": "ffa1a4d0f6846b94e10a79a853e4caa191da9b8325530d47b05a01b543119e3c",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Two Dublin cathedrals and a levy",
+          "url": "https://www.virtualtreasury.ie/item/CIRCLE-10-15-2-1"
+        }
+      ],
+      "workKey": "13:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Dublin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Circa 1853? (catalog date)",
+          "claim": "A print attributed to Smyth places the Great Industrial Exhibition pavilion on Leinster Lawn, alongside the Royal Canal and Dublin–Kingstown railway in a bird’s-eye view.",
+          "institution": "National Library of Ireland, PD 2200 TD",
+          "limits": "A composed engraving, not aerial photography. Tentatively dated around 1853; not evidence of who could afford to visit or travel.",
+          "recordHash": "d9d08fbadae4c7545be4d6cd3ad8a4da2589a2a44790bb183af304a4b2bf29ec",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "An engraving of Dublin’s exhibition city",
+          "url": "https://catalogue.nli.ie/Record/vtls000148166/StaffViewMARC"
+        }
+      ],
+      "workKey": "13:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Dublin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1875",
+          "claim": "Parliament’s Act set out a process for improving unhealthy urban areas. Dublin City Libraries identifies it as the start of municipal powers to build working-class housing.",
+          "institution": "UK National Archives, 38 & 39 Vict. c. 36 / Dublin City Libraries",
+          "limits": "Authority to build, not homes built in 1875, who got them, or what they paid.",
+          "recordHash": "64526a4d45575f62f58a414db26c5a2d16d9ceaaa21c53155784dc07ba54f5e9",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A new legal route to working-class housing",
+          "url": "https://www.legislation.gov.uk/ukpga/Vict/38-39/36/pdfs/ukpga_18750036_en.pdf"
+        }
+      ],
+      "workKey": "13:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Dublin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "c. 1925",
+          "claim": "Carl W. von Sydow’s black-and-white photograph records a view of St. Stephen’s Green in Dublin, catalogued circa 1925.",
+          "institution": "National Folklore Collection, University College Dublin, D150.06.00254",
+          "limits": "A single public-space photograph does not establish the incomes or housing of the people who used it. Date approximate.",
+          "recordHash": "856844932b4f70288186c55f30dc46cd6acef0a6398c4c6bc2332eea2f7ee234",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A photographer’s view of St. Stephen’s Green",
+          "url": "https://www.duchas.ie/en/cbeg/5187"
+        }
+      ],
+      "workKey": "13:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Dublin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Sep 1950",
+          "claim": null,
+          "institution": null,
+          "limits": "Does not establish the route, passenger use, fares or access.",
+          "recordHash": "e6556b5cd23179dcd28602161950294b3e0ba32a9f94f66eaa1e7aa38a873c45",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Railway engine in Chapelizod",
+          "url": "https://catalogue.nli.ie/Record/vtls000303536"
+        }
+      ],
+      "workKey": "13:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Dublin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "31 Aug 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "An exceptional public occasion, not typical routines or wealth.",
+          "recordHash": "2c55d1527926fc4cc611f2462252bbb1e362a36f5288cd265f56995e46e6111b",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "A public queue in Dublin Castle",
+          "url": "https://catalogue.nli.ie/Collection/vtls000314227?recordID=vtls000269582"
+        }
+      ],
+      "workKey": "13:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Dublin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Sep 2000",
+          "claim": null,
+          "institution": null,
+          "limits": "A ceremony is not typical travel or evidence of residents’ resources.",
+          "recordHash": "25e58842d7aa69392bd9988c9f482231b3f140907b1989bbe50a93bbea6b239d",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "A coach for City Hall’s reopening",
+          "url": "https://www.flickr.com/photos/dublincitypubliclibraries/52132021945"
+        }
+      ],
+      "workKey": "13:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Dublin",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Service began 19 Oct 2025 · guide date unspecified",
+          "claim": "The network guide records the new bus routes and their service start.",
+          "institution": "Transport for Ireland / National Transport Authority",
+          "limits": "The guide does not measure actual ridership or savings.",
+          "recordHash": "3d26b70668ddff121b20a65dcacb7e0990877678ab4dea43c51e903073102857",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "The F-spine starts running",
+          "url": "https://www.transportforireland.ie/getting-around/by-bus/phase-7-f-spine/"
+        }
+      ],
+      "workKey": "13:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Istanbul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "883 AH (1478/1479)",
+          "claim": null,
+          "institution": null,
+          "limits": "Denomination does not indicate ordinary cash use or purchasing power.",
+          "recordHash": "62107d91e3746424188b15edd100743739fe460822eb5c9cc3344939c889cb58",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "A gold altın in Ottoman Constantinople",
+          "url": "https://ikmk.smb.museum/object?id=18315189&lang=en"
+        }
+      ],
+      "workKey": "14:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Istanbul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1852",
+          "claim": "Louis Haghe’s lithograph from Gaspare Fossati’s drawings shows the fountain of Ahmed III and Kadıköy across the water from a Hagia Sophia minaret.",
+          "institution": "Library of Congress, Prints & Photographs",
+          "limits": "Published in a volume about a sultan-sponsored restoration, not a survey of water access or an exact 1850 image.",
+          "recordHash": "4aa4b002fbaffb68c6477e4d4ed9357914a8daa71e8760ec4739e3e673244fed",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "From the minaret over a public fountain",
+          "url": "https://www.loc.gov/resource/cph.3g11862/"
+        }
+      ],
+      "workKey": "14:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Istanbul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Circa 1876",
+          "claim": "A panorama cataloged as a copy photograph records boats and the waterfront in an albumen print deposited in 1876.",
+          "institution": "Library of Congress, Panoramic Photographs",
+          "limits": "The date is approximate and nearby. The panorama does not reveal fares, cargo, or household wealth.",
+          "recordHash": "b48c2b6133181266901c82b565b937fe2b56ae8a0e4daca25d9ed1ac07e1d931",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A photographic panorama of Constantinople",
+          "url": "https://www.loc.gov/item/2007663314/"
+        }
+      ],
+      "workKey": "14:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Istanbul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "June 1925",
+          "claim": "Agence Rol’s panorama records Galata’s waterfront and built landscape in Istanbul; the collection dates it to June 1925.",
+          "institution": "Bibliothèque nationale de France, Agence Rol 102140, EI-13 (1233)",
+          "limits": "One press photographer’s vantage point does not establish housing costs, working conditions, or wealth. The mirror links to the BnF catalog.",
+          "recordHash": "5ce32c23e8508018db67a18a1b8968110f99599044e8c17519d4d361c635ee79",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A press photograph of Galata",
+          "url": "https://commons.wikimedia.org/wiki/File:Panorama_de_Galata_(quartier_d%27Istanbul)_(Rol)_-_btv1b531492765.jpg"
+        }
+      ],
+      "workKey": "14:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Istanbul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1940–1953 catalog range",
+          "claim": null,
+          "institution": null,
+          "limits": "Exact date unknown; no fares or occupations. Use Istanbul from title/description rather than stray Ankara headings.",
+          "recordHash": "52042f16eda34d24892e3d7d9827b61ce57f22931e0944762be37a0a2b24ffda",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Rails above boats",
+          "url": "https://www.loc.gov/pictures/item/2008681075/"
+        }
+      ],
+      "workKey": "14:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Istanbul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1975",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not establish congregation size, typical faith practice or household resources.",
+          "recordHash": "52961a16b95ba0aefe2ce4d122c67ef9624a6ec9d9b310a4d6de9570e3f1cfe9",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "A view of the Rüstem Pasha Mosque",
+          "url": "https://digital.library.unt.edu/ark:/67531/metadc673627/"
+        }
+      ],
+      "workKey": "14:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Istanbul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "16 Sep 2000 opening; 17 Sep 2000 newspaper",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not establish fares, number of riders, travel times or access outcomes.",
+          "recordHash": "be6965d45987964814f1365f280d809b2365639e4d63aee62df5c3e9760b9a0a",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Opening of the first M2 metro section",
+          "url": "https://egazete.cumhuriyet.com.tr/en/catalog/192/2000/9/17/3"
+        }
+      ],
+      "workKey": "14:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Istanbul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "8 Oct 2025 opening · operator chronology",
+          "claim": "The operator’s timeline dates the opening of Yıldıztepe station on the M3.",
+          "institution": "Metro İstanbul",
+          "limits": "This was not an opening of the entire line and tells us nothing about household travel costs.",
+          "recordHash": "fbeb788fc118fb5fc93c411253617af469de036c959aee1d36f4b224f69b85d4",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "Yıldıztepe joins the M3",
+          "url": "https://www.metro.istanbul/Home/Tarihce"
+        }
+      ],
+      "workKey": "14:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Stockholm",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "15th century catalog date; Karl Knutsson died 1470",
+          "claim": null,
+          "institution": null,
+          "limits": "May have been made for burial; not proof of what was worn in daily life or of ordinary household resources.",
+          "recordHash": "5b14efa3fe3d243d14f1a6e2a3169a29f7fb81578a11f83ef55c02960abecf73",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Leather shoe fragments from a royal burial",
+          "url": "https://samlingar.shm.se/object/26764AC1-5861-485A-A9F1-988CEB19CA73"
+        }
+      ],
+      "workKey": "15:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Stockholm",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1850",
+          "claim": "Carl Jakob Küsel’s lithographed map identifies Maria parish in Södermalm.",
+          "institution": "Stockholm City Archives / Stockholmskällan",
+          "limits": "A parish map, not a census or proof of occupancy, crowding, property values, or wealth.",
+          "recordHash": "984ef37f9b264af3d23227ad42028c76ece53c179d95ee15a96c74b7887a1fb2",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Mapping Maria parish",
+          "url": "https://stockholmskallan.stockholm.se/post/28799"
+        }
+      ],
+      "workKey": "15:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Stockholm",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "December 1875",
+          "claim": "A lithograph depicts the city’s buildings, streets, and waterfront.",
+          "institution": "Stadsmuseet / Stockholmskällan",
+          "limits": "Not an aerial photograph, fare record, or measure of accessibility.",
+          "recordHash": "98bba4414b2b97aeb7963bab8a73ffd5cc2253f9d3a810ee79c105368d8a3112",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Heinrich Neuhaus’s city panorama",
+          "url": "https://stockholmskallan.stockholm.se/post/19488"
+        }
+      ],
+      "workKey": "15:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Stockholm",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1925",
+          "claim": "An unidentified photographer recorded the city library under construction, its rotunda nearly finished and materials arriving by horse-drawn transport.",
+          "institution": "Stockholm City Museum / Stockholmskällan, FA 5295",
+          "limits": "One building project does not establish builder wages, library access in 1925, or typical household life. The library opened in 1928.",
+          "recordHash": "e8769e31c7395ce39409a3eb6e8e05ba6a3af9dac5288f7a570904dfd5061113",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Building Stockholm’s public library",
+          "url": "https://stockholmskallan.stockholm.se/post/35604"
+        }
+      ],
+      "workKey": "15:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Stockholm",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1950",
+          "claim": null,
+          "institution": null,
+          "limits": "Cannot establish usual commute costs or access. Catalog CC BY-NC; no reproduction in this draft.",
+          "recordHash": "4590976d4c5bab6b05826a542bbe6a2587ae2d4404ed990ac8a056359bd7844f",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "The Slussen–Hökarängen metro opens",
+          "url": "https://stockholmskallan.stockholm.se/post/12999"
+        }
+      ],
+      "workKey": "15:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Stockholm",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1975–1976; created 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "A map does not establish frequency, fares, actual access or travel patterns.",
+          "recordHash": "1aa92897657304d99e6f0f7ee6c6906cbeef2f95882d69278c005a98437de726",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "Mapping a transit network",
+          "url": "https://stockholmskallan.stockholm.se/post/9731"
+        }
+      ],
+      "workKey": "15:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Stockholm",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Autumn 2000",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not show what each pupil ate, prices, or what other schools served.",
+          "recordHash": "1d04eb945447620334152545ac1f485cf4638f525f46cdd905fcb0c3970fd260",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "A school lunch menu in Tensta",
+          "url": "https://stockholmskallan.stockholm.se/post/36097"
+        }
+      ],
+      "workKey": "15:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Stockholm",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "28 Oct 2025 announcement",
+          "claim": "The region announced that Connecting Stockholm was due to take over on 2 November.",
+          "institution": "Region Stockholm",
+          "limits": "The announcement is not evidence of later service quality or ridership.",
+          "recordHash": "0dca028682e143cf12d045123c4936c6cf7225acc2843466db6f58c7f359b47d",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "A new metro operator is announced",
+          "url": "https://www.regionstockholm.se/nyheter/2025/10/snart-inleds-ett-nytt-kapitel-i-tunnelbanans-historia--nar-ny-operator-tar-over/"
+        }
+      ],
+      "workKey": "15:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Tokyo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Late 15th century",
+          "claim": null,
+          "institution": null,
+          "limits": "Do not date to 1475 or claim written in Edo, or infer household literacy.",
+          "recordHash": "7d9a568aab95297d66c9811a74c5b8d843aa2655762e7ce2cb39d3ad40189f6f",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Letters from the builder of Edo Castle",
+          "url": "https://www.edo-tokyo-museum.or.jp/s-exhibition/ota-dokan/"
+        }
+      ],
+      "workKey": "16:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Tokyo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1848–1849",
+          "claim": "Hiroshige depicts fish deliveries, bridge traffic, and warehouses beside the river in Edo.",
+          "institution": "Utagawa Hiroshige / The Metropolitan Museum of Art, JP751",
+          "limits": "Art made near 1850, not an exact checkpoint observation or a record of quantities, wages, or prices.",
+          "recordHash": "b7a2159b82e675e14d77b428846da9ceeadef810765e8ab08d5cf76abc9abdb4",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Fish deliveries at Nihonbashi",
+          "url": "https://www.metmuseum.org/art/collection/search/37195"
+        }
+      ],
+      "workKey": "16:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Tokyo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "March 1875 (catalog stamp)",
+          "claim": "A color woodblock triptych by Utagawa Hiroshige III represents the Tokyo bridge.",
+          "institution": "Keio University / National Diet Library",
+          "limits": "A period representation, not a photograph, traffic count, or cost measure.",
+          "recordHash": "6d29638883d6d98efab94ed6cc8b937efd042a6480cccc3358b32b79750d4bf7",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "The Eitaibashi bridge in color",
+          "url": "https://ndlsearch.ndl.go.jp/books/R100000100-Ibon_ukiyoe008180"
+        }
+      ],
+      "workKey": "16:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Tokyo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "November 1925 (event depicted)",
+          "claim": "Two catalogued postcards depict the completion of permanent buildings on Nakamise Shopping Street in November 1925; the same set also depicts the temporary buildings of 1924.",
+          "institution": "Edo-Tokyo Museum, Kitagawa Chikashi Collection",
+          "limits": "The cards are broadly dated to late Taishō; scene date is not necessarily printing date. One street does not show citywide recovery, shop wages, or household wealth.",
+          "recordHash": "2cb36c9b7840a457ca0a375668ca5f27ef83095665b5a43dcffdb47146fc88fa",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Nakamise shops rebuilt after the earthquake",
+          "url": "https://www.edohakuarchives.jp/detail-112910.html"
+        }
+      ],
+      "workKey": "16:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Tokyo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Jul 1951",
+          "claim": null,
+          "institution": null,
+          "limits": "One street view, not fares, access or wealth.",
+          "recordHash": "e3569403146ddd8b38e1e119c774df67f041f518b62d442a307bd0c79968c1c8",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Street life near Shinjuku Station",
+          "url": "https://www.koho.metro.tokyo.lg.jp/photo/en/tokyoarchive/0011003.html"
+        }
+      ],
+      "workKey": "16:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Tokyo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "10 Mar 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "A photographer’s view, not pedestrian counts, citywide mobility or incomes.",
+          "recordHash": "ba12f6b9c02bc76b88a77d475db62dd66c17e949c8d0985e960dc0666433ab1a",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "Ginza’s pedestrian street",
+          "url": "https://museumcollection.tokyo/works/7067493/"
+        }
+      ],
+      "workKey": "16:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Tokyo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "2000",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not measure ridership, access or actual fares.",
+          "recordHash": "f86e73f5b1b142e67bf639e365a73eec04a13b02aaaf59d684a79fde790ac823",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Oedo Line opening commemorative T-card set",
+          "url": "https://museumcollection.tokyo/en/works/6992256/"
+        }
+      ],
+      "workKey": "16:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Tokyo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "3 Sep 2025 notice · effective 3 Oct",
+          "claim": "The notice sets a regional legal minimum of ¥1,226 per hour.",
+          "institution": "Tokyo Labour Bureau",
+          "limits": "A legal minimum is not actual pay, household income or a wealth percentile.",
+          "recordHash": "49bb20b98c6987b924a7cfeee373b9af69aaa72c2e524d31c8de96557ad04985",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "A regional wage floor",
+          "url": "https://jsite.mhlw.go.jp/tokyo-roudoukyoku/content/contents/002373215.pdf#page=1"
+        }
+      ],
+      "workKey": "16:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Shanghai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1368–1449",
+          "claim": null,
+          "institution": null,
+          "limits": "An earlier artifact from a religious structure, not an everyday object or 1475 household.",
+          "recordHash": "e7e772439d25afe1a5831d33682c8124ffdd064892500fbac3b50076494ddc60",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "A guardian from Songjiang’s Yuanying Pagoda",
+          "url": "https://www.shanghaimuseum.net/mu/frontend/pg/article/id/CI00160507"
+        }
+      ],
+      "workKey": "17:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Shanghai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "April 1849",
+          "claim": "An English-language map published in New York charts foreign residences in Shanghai.",
+          "institution": "Bull, Nye & Co. / Virtual Shanghai, Harvard Library original",
+          "limits": "Selective map from a nearby year, not a census of Chinese households or a measure of housing access or wealth.",
+          "recordHash": "b482e9425772fe9d355770b0303b65d8485ff0f5cb91952dae2965727dff628c",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Mapping foreign residences in Shanghai",
+          "url": "https://www.virtualshanghai.net/Maps/Collection?ID=1851"
+        }
+      ],
+      "workKey": "17:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Shanghai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "July 1873–1874 (archive estimate)",
+          "claim": "A photograph from Hongkou shows the Garden Bridge, Public Garden, and buildings identified by the archive.",
+          "institution": "Historical Photographs of China / University of Bristol and Shanghai Jiao Tong University",
+          "limits": "A nearby-year estimate, not exact 1875 or evidence of housing, wages, or who could enter the garden.",
+          "recordHash": "80b0f14c7fe7c34d788a3b5c701fc32748a1891d6a62ce11bf30caffbbf9bda6",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Looking across Suzhou Creek to the Bund",
+          "url": "https://www.hpcbristol.sjtu.edu.cn/visual/hd-s30"
+        }
+      ],
+      "workKey": "17:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Shanghai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "2 June 1925",
+          "claim": "A photograph dated in its album shows shops, pedestrians, rickshaws, and a motorcar sharing Nanjing Road.",
+          "institution": "University of Bristol Historical Photographs of China / Shanghai Jiao Tong University mirror",
+          "limits": "One view does not show typical traffic, fares, working conditions, or who could afford a car. Copyright Hutchinson Family; link only.",
+          "recordHash": "a17ac0ad38a2d6b894bd0a201100b255646773768827de94b3dc7b202ae46333",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Shops and street traffic on Nanjing Road",
+          "url": "https://www.hpcbristol.sjtu.edu.cn/visual/Hn06-215"
+        }
+      ],
+      "workKey": "17:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Shanghai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Dec 1948",
+          "claim": null,
+          "institution": null,
+          "limits": "One event does not establish individual finances, distribution outcomes or 1950 purchasing power.",
+          "recordHash": "9183d2ecdbd1d9320ad8d32f2d5fb4e4dc6846dd41b7dcd5a476a13402b53a43",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "A crowd waits for gold in Shanghai",
+          "url": "https://www.metmuseum.org/art/collection/search/285099"
+        }
+      ],
+      "workKey": "17:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Shanghai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Published in 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "The selection does not establish individual camera dates or describe all workers, wages, or living conditions.",
+          "recordHash": "a29aceb4f4e075f022d456b85267f1e931af63bcae67e99c9463571da68402bd",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "Workers’ amateur photography in print",
+          "url": "https://www.virtualshanghai.net/texts/e-library?ID=1617"
+        }
+      ],
+      "workKey": "17:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Shanghai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Mar 2000 photo; later article",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not establish income, prevalence or passenger counts.",
+          "recordHash": "8a3713845128fa3cabb3f3307c902fcadfd9ea36eb12ac73a466702ab55e20ea",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "A newspaper seller at a metro station",
+          "url": "https://touch.shio.gov.cn/jsp/jrsh_detail.jsp?id=20230604193264688"
+        }
+      ],
+      "workKey": "17:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Shanghai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Signed 11 Jul 2025 · effective 1 Jul",
+          "claim": "The notice sets distinct minimum rates for full-time monthly and part-time hourly work.",
+          "institution": "Shanghai Human Resources and Social Security Bureau",
+          "limits": "It is not actual pay or household wealth; the covered groups and units differ.",
+          "recordHash": "9e072760d4a6b47653fc8911a41b465698676bcadb7ff051e9135b33244a419c",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "A municipal wage circular",
+          "url": "https://www.shanghai.gov.cn/gwk/search/content/t0035_1434097"
+        }
+      ],
+      "workKey": "17:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mumbai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "After 1431; modern account of earlier foundation and later repairs",
+          "claim": null,
+          "institution": null,
+          "limits": "Modern account only; no verified original artifact, surviving fabric or exact construction date.",
+          "recordHash": "0ce576879ff276a1d32293132915e4a401c29eba0eb375337ada3652105c1a3c",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "A mosque and shrine at Mahim",
+          "url": "https://www.gazetteers.maharashtra.gov.in/cultural.maharashtra.gov.in/english/gazetteer/greater_bombay/places.html"
+        }
+      ],
+      "workKey": "18:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mumbai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1512–1515 account, 1944 edition",
+          "claim": null,
+          "institution": null,
+          "limits": "This is a Portuguese observer’s nearby-period list, not an exact 1500 record, a founding date, trade volumes or evidence of household conditions.",
+          "recordHash": "5ea21d195e352102aaed068194e6712be41c294726f6db103c5f8690232e1efa",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Mahim in an early port list",
+          "url": "https://public-content.library.mcgill.ca/digitization/136385.pdf#page=158"
+        }
+      ],
+      "workKey": "18:1500",
+      "year": 1500
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mumbai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Completed to 1855",
+          "claim": "A city plan shows streets and built blocks in the area identified by its period title as the ‘native town’ of Bombay.",
+          "institution": "Library of Congress, Geography and Map Division",
+          "limits": "The title uses colonial terminology. The nearby 1855 map does not show all residents, owners, or living standards.",
+          "recordHash": "ff52a720a708cb3d57ee6254e769405b6140a059a52f7494e1ab48b52a27943c",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Streets of nineteenth-century Bombay",
+          "url": "https://www.loc.gov/item/2015588078/"
+        }
+      ],
+      "workKey": "18:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mumbai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1875–1876 (royal tour album)",
+          "claim": "A photograph in the Prince of Wales tour album looks toward Bombay from Colaba lighthouse.",
+          "institution": "Bourne & Shepherd / Royal Collection Trust",
+          "limits": "A colonial royal-tour record and one viewpoint, not an exact exposure date or typical household conditions.",
+          "recordHash": "3d16f32f546948ef52e2535d226a628cdd0d63672e535a1ed77143b6fad4a7bb",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Bombay seen from Colaba lighthouse",
+          "url": "https://www.rct.uk/collection/2701604/bombay-from-colaba-light-house-prince-of-wales-tour-of-india-1875-6"
+        }
+      ],
+      "workKey": "18:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mumbai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "3 February 1925 (opening)",
+          "claim": "Indian Railways records the opening of India’s first electric train service between Bombay Victoria Terminus and Kurla Harbour, alongside a photograph captioned as the inaugural train.",
+          "institution": "Indian Railways",
+          "limits": "Opening one route does not establish fares, passenger access, travel-time savings, or household outcomes.",
+          "recordHash": "4dbe10f95bcc1869c613c09fcd1fa57418b752b3e4e575c1789c9ecd5435c696",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "The first electric railway service",
+          "url": "https://indianrailways.gov.in/Indian%20Railways%20Whistling%20Ahead-%20%20Story%20of%20Growth%20and%20Modernisation-Booklet.pdf#page=7"
+        }
+      ],
+      "workKey": "18:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mumbai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1951",
+          "claim": null,
+          "institution": null,
+          "limits": "Interpretive art, not a photographic inventory, price list, footfall or wealth measure.",
+          "recordHash": "530b77b049419147d70687959088b4909be618dc472bdebac2eedbb157fffb1a",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Crawford Market through a painter’s eyes",
+          "url": "https://artsandculture.google.com/asset/street-scene-bombay-baburao-sadwelkar/FQFauTWAHIlnHw?hl=en"
+        }
+      ],
+      "workKey": "18:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mumbai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1975",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not establish universal access, cost of living, or attendance.",
+          "recordHash": "c41363dc501b510e7da48aca23e469e018b97206d437b3a0d789e7cd6efe8d95",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "Chowpatty Beach, Bombay",
+          "url": "https://artplatform.go.jp/collections/W925597"
+        }
+      ],
+      "workKey": "18:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mumbai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "12 Dec 2000 decision; later appendix",
+          "claim": null,
+          "institution": null,
+          "limits": "The policy is not proof of payments, outcomes or universal coverage.",
+          "recordHash": "3bf593f5c24f792668b67dc015409694567eca3d5a68f5d1e75ce71932b08018",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "A transport resettlement policy",
+          "url": "https://www.mmrda.maharashtra.gov.in/sites/default/files/2021-09/Metro_2A_Final_SIA_Report.pdf#page=99"
+        }
+      ],
+      "workKey": "18:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mumbai",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "FY 2025–26 report · June 2025",
+          "claim": "The BMC-only budget table identifies capital allocations intended for climate-aligned activities.",
+          "institution": "Brihanmumbai Municipal Corporation (BMC)",
+          "limits": "A budget is not spending already incurred or evidence of individual household benefits.",
+          "recordHash": "62caa42854fa49f03f49f857783c0fcd2553ddf2f9e7d385c1eb2bb1c1b1da20",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "Climate spending in the city budget",
+          "url": "https://mcap.mcgm.gov.in/wp-content/uploads/2025/06/English_CB-Report-2025-26_digital.pdf#page=56"
+        }
+      ],
+      "workKey": "18:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Manila",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "14th–15th century context for Santa Ana finds",
+          "claim": null,
+          "institution": null,
+          "limits": "The museum page’s shipwreck illustrations do not show the Santa Ana finds; no exact 1475 date or specific trade route is established.",
+          "recordHash": "d94017283d052dcca88687a0a40a7ff1d6e90a53b29f75bc5d150cc3a28a5092",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Comparing glass bead types from Santa Ana",
+          "url": "https://www.nationalmuseum.gov.ph/our-collections/maritime-and-underwater-cultural-heritage/kanduli-shoal/"
+        }
+      ],
+      "workKey": "19:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Manila",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1847",
+          "claim": "Lozano depicts the Plaza Mayor in an album of Philippine views and costume studies.",
+          "institution": "José Honorato Lozano / Biblioteca Nacional de España",
+          "limits": "An artist’s view from three years earlier, not a photograph or an inventory of who visited.",
+          "recordHash": "2fca8620683db3e17e770cc4d547ac2c39df2481e07e12b8a06eca4c7377c2bf",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "The Plaza Mayor in watercolor",
+          "url": "https://www.flickr.com/photos/bibliotecabne/8219320037"
+        }
+      ],
+      "workKey": "19:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Manila",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "10 June 1875 (plan approval); printed in 1878",
+          "claim": "An engineering plate maps proposed water lines using the route approved by royal order in 1875.",
+          "institution": "Revista de Obras Públicas, series 3, plate 71",
+          "limits": "The plate does not show whether construction was complete or who had household taps.",
+          "recordHash": "ae0009ca30dd58c9e4065ded283c268e94e865703ccc533f567cf44f49b32174",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Mapping Manila’s water lines",
+          "url": "https://quickclick.es/rop/pdf/publico/1878/1878_tomoI_13_03.pdf#page=6"
+        }
+      ],
+      "workKey": "19:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Manila",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "October 1925 (publication; exposure date not given)",
+          "claim": "A government commerce journal published a panoramic photograph showing Manila’s old city walls and buildings, with part of the golf links and Malecon Drive in the foreground.",
+          "institution": "Bureau of Commerce and Industry / University of the Philippines Diliman Main Library",
+          "limits": "A trade journal’s selected view is not evidence of typical housing, who could use the golf links, or household wealth.",
+          "recordHash": "3f85894923ff285f05034e2f2bed5aa753b580d331fd35667ae51d4f5be9dcfd",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A panorama of the Walled City",
+          "url": "https://repository.mainlib.upd.edu.ph/omekas/files/original/2d974cde70d9933829f04e605f12839a0eaac33e.pdf#page=1"
+        }
+      ],
+      "workKey": "19:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Manila",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "c. 1950",
+          "claim": null,
+          "institution": null,
+          "limits": "Does not establish the completion date, attendance, access, funding or citywide recovery.",
+          "recordHash": "52b21f2ed595a9c4c83339ed58d337d0e815f6d2fa87e7a6bb7608b4e004d674",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Rebuilding Philippine Normal College",
+          "url": "https://www.trumanlibrary.gov/photograph-records/70-3204"
+        }
+      ],
+      "workKey": "19:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Manila",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Filed in 1975; photo date unconfirmed",
+          "claim": null,
+          "institution": null,
+          "limits": "One selected photograph does not establish tenure, a poverty rate, an exact capture date, or typical housing.",
+          "recordHash": "6dd2b73b6a2d4e7d1fd214bf17d6a7bbf7c6b5a3936a704ac4b1ebf67b8732a8",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "Tondo housing in Ford’s trip file",
+          "url": "https://s3.amazonaws.com/NARAprodstorage/lz/presidential-libraries/ford/grf-0126/644394/42219872.pdf"
+        }
+      ],
+      "workKey": "19:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Manila",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Census 1 May 2000",
+          "claim": null,
+          "institution": null,
+          "limits": "Household counts do not measure incomes or net wealth.",
+          "recordHash": "95cad150f23f2c8e24fefd8f0882e6d1ab5eaa8c91d6b5c0994852ec4eb0ec86",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Counting households in the City of Manila",
+          "url": "https://psa.gov.ph/system/files/main-publication/2000%2520Census%2520of%2520Population%2520Rpt%2520No.%25201-N%2520CAR.pdf#page=60"
+        }
+      ],
+      "workKey": "19:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Manila",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "7 Aug 2025 resolution",
+          "claim": "The resolution records July disruptions and calls for a local flood-control program.",
+          "institution": "City Council of Manila",
+          "limits": "It does not establish completed work or count all affected households.",
+          "recordHash": "d6ba3d97f891bff0a114f77cf03bbff3bfb98ead6bf9bac66302436c183ba58a",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "A council responds to flooding",
+          "url": "https://citycouncilofmanila.com.ph/wp-content/uploads/2025/08/RESOLUTION-NO.-211-2025.pdf#page=2"
+        }
+      ],
+      "workKey": "19:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Seoul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1422 repair phase",
+          "claim": null,
+          "institution": null,
+          "limits": "Later rebuilding means these records do not establish that any particular surviving section is original; no wages or household spending are measured.",
+          "recordHash": "a5dc40f0f0a2fea3af9814660fe73a7ae5d281da4bd79c87e75747ca939d1a46",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "The stone wall of Hanyang",
+          "url": "https://seoulcitywall.seoul.go.kr/en/content/53.do"
+        }
+      ],
+      "workKey": "20:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Seoul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1840s (map design; print edition not stated)",
+          "claim": "The Suseon jeondo, a woodblock city map attributed to Kim Jeong-ho, shows roads, waterways, and walls.",
+          "institution": "National Library of Korea / Library of Congress World Digital Library",
+          "limits": "The design is nearby context, not exact 1850. It does not measure household access, property, or wealth.",
+          "recordHash": "0627d196f7d22ca7933dcd87d902020e99c1077b618875262592820744e9d36b",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Roads and walls of the Joseon capital",
+          "url": "https://www.loc.gov/item/2021668266/"
+        }
+      ],
+      "workKey": "20:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Seoul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1883–1887 (catalog date)",
+          "claim": "A Korean-language woodblock map shows how the Joseon capital and terrain were represented later in the nineteenth century.",
+          "institution": "American Geographical Society Library / University of Wisconsin–Milwaukee",
+          "limits": "A later map, not exact 1875 conditions, property ownership, or household wealth.",
+          "recordHash": "621abeec1ee9d7199f21dc9a953bd30a3cdf787a5ee132b311d26d228e036e6a",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A woodblock map of Seoul",
+          "url": "https://collections.lib.uwm.edu/cdm/compoundobject/id/607/collection/agdm/show/606"
+        }
+      ],
+      "workKey": "20:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Seoul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1925 (18 July flood surveyed)",
+          "claim": "A 1:10,000 survey map records water-depth measurements and categories of housing damage around Yongsan and Mapo after the Hangang overflowed.",
+          "institution": "Seoul Museum of History, Seoul History Archive, 서14226",
+          "limits": "The surveyed locations show where flooding was mapped, not how many households lost homes citywide or how wealth affected recovery.",
+          "recordHash": "da717704df405e3c4bd7385ed8f7d13618759f39939584faeb771ab09819f656",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Mapping the Hangang flood",
+          "url": "https://museum.seoul.go.kr/archive/archiveNew/NR_archiveView.do?ctgryId=CTGRY785&fileId=H-TRNS-67544-785&fileSn=300&type=C&upperNodeId=CTGRY785"
+        }
+      ],
+      "workKey": "20:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Seoul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "c. 1950",
+          "claim": null,
+          "institution": null,
+          "limits": "Does not establish his occupation, how common this was, costs, or wealth. Catalog public domain; pixel/alt review not done.",
+          "recordHash": "42b9f788dccb15580661c5a8cc5af575c957effe8045406cac1872d118298648",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "A cart and cars on a Seoul street",
+          "url": "https://www.trumanlibrary.gov/photograph-records/2017-200"
+        }
+      ],
+      "workKey": "20:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Seoul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "15 Dec 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "A ceremony does not reveal prices, sales, shopping access, or wealth.",
+          "recordHash": "926c397c0840c7e615bb8a7b59eef85c721b45f0089dde29f8e3d80ce6e63b47",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "Opening of Sinchon Market",
+          "url": "https://archives.seoul.go.kr/item/649"
+        }
+      ],
+      "workKey": "20:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Seoul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "2000 photograph; 2016 retrospective",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not establish ridership, ownership, or citywide living conditions.",
+          "recordHash": "20d32263881d481f27c25969d35197b9d55095eadb96e604be263b0c9e55f47d",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Yongsan Station in a municipal photo survey",
+          "url": "https://mediahub.seoul.go.kr/archives/1034552"
+        }
+      ],
+      "workKey": "20:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Seoul",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "27 Jun 2025 policy archive",
+          "claim": "The archive lists prices for the two transit pass options, one including public bikes.",
+          "institution": "Seoul Metropolitan Government",
+          "limits": "Prices for covered services do not prove savings, low-income take-up or full network coverage.",
+          "recordHash": "cf0b17b493b2c3bb21f70f7e1b93ed409c666dde4c95ec5acccdd5ccb3c7dc6a",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "What a Climate Card pass cost",
+          "url": "https://english.seoul.go.kr/seoul-policy-archive/climate-card/"
+        }
+      ],
+      "workKey": "20:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mexico City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Stage IVb; INAH associates it with 1469, within Axayácatl’s reign",
+          "claim": null,
+          "institution": null,
+          "limits": "The stage association does not prove manufacture in 1475 or describe typical household possessions.",
+          "recordHash": "5b444143a6eb8e698401e460dc16815b42c93bdffc1e9a8a4d7e5b850539eb51",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "A stone carving in Tenochtitlan",
+          "url": "https://www.arqueologia.inah.gob.mx/publico/especifico.php?id=NTk%3D"
+        }
+      ],
+      "workKey": "21:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mexico City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1850",
+          "claim": "A. Gallice’s print of Plazuela de Guardiola was issued in an album of Mexican places and monuments.",
+          "institution": "The Metropolitan Museum of Art, 46.46.74(1)",
+          "limits": "The catalog provides no image. One selected urban view is not a survey of homes or livelihoods.",
+          "recordHash": "346bfb18a0357f54358e73bdfc6766a17489e9e6abcee697895151585c06d9ff",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A printed view of Plazuela de Guardiola",
+          "url": "https://www.metmuseum.org/art/collection/search/840331"
+        }
+      ],
+      "workKey": "21:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mexico City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1875",
+          "claim": "The digitized facsimile shows an 1875 map of the city street grid and surroundings.",
+          "institution": "Biblioteca Nacional de México / UNAM",
+          "limits": "Not a survey of housing quality, individual residents, or household wealth.",
+          "recordHash": "bad0ece8cf3d423f81c11c363752e765bf5ccf0f770228842f4c1232798ec2c2",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "V. Debray’s map of Mexico City",
+          "url": "https://bnm.iib.unam.mx/files/iib/libros-electronicos/Planos_Alameda_Ciudad_Mexico.pdf#page=25"
+        }
+      ],
+      "workKey": "21:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mexico City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1925",
+          "claim": "Tina Modotti photographed open doors in the Mexico City flat she shared with Edward Weston, framing a study of space and angles.",
+          "institution": "J. Paul Getty Museum, 86.XM.722.5",
+          "limits": "One artist’s interior, not evidence of typical housing, rent, or household wealth.",
+          "recordHash": "a9085db39467137f72218fca1ff08a25f8e88ed3fd8cf6b0f5e228f3ee52f7c8",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Open Doors, Mexico City",
+          "url": "https://www.getty.edu/art/collection/object/104E7V"
+        }
+      ],
+      "workKey": "21:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mexico City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "17 Jun 1950",
+          "claim": null,
+          "institution": null,
+          "limits": "One view does not establish affordability, market trade levels, or wealth. Link-only until independent review.",
+          "recordHash": "0abc7af3b8a6462aec5672687609e19cd4be352753d664e64f5fb413b0902860",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Mercado Juárez, Chapultepec and Bucareli",
+          "url": "https://www.flickr.com/photos/140660272@N07/31678385661/"
+        }
+      ],
+      "workKey": "21:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mexico City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "25 Oct 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "Not an image of the accident or independent evidence of its cause or system safety.",
+          "recordHash": "16e011161c52121dd3e662a436824ad78aa6d0f68323eacd92ac8a7fd3b1195f",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "City officials report on a Metro accident",
+          "url": "https://repositorio-inehrm.cultura.gob.mx/fototeca/informe-sobre-un-accidente-en-el-metro/"
+        }
+      ],
+      "workKey": "21:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mexico City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "12 Mar 2000",
+          "claim": null,
+          "institution": null,
+          "limits": "One photograph does not establish attendance, income, or representation of all residents.",
+          "recordHash": "b771c7926ea6a476c6ffddf960db81536ba96c673c9227a1963bfc4b40d59120",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Mariachi fair in the Zócalo",
+          "url": "https://www.flickr.com/photos/140660272@N07/31794584175"
+        }
+      ],
+      "workKey": "21:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Mexico City",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "30 Dec 2025 city statement",
+          "claim": "The city reported handing over 60 homes in one reconstruction project, 16 for original residents.",
+          "institution": "Mexico City Government",
+          "limits": "One building is not evidence of results, income or wealth across the city.",
+          "recordHash": "ee630e947471e1ffd98862835f4f186127dbff425cb23aebc3bb777967e6edc0",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "Housing returned after an earthquake",
+          "url": "https://www.jefaturadegobierno.cdmx.gob.mx/comunicacion/nota/mensaje-de-la-jefa-de-gobierno-clara-brugada-molina-y-del-secretario-de-vivienda-inti-munoz-santini-en-la-entrega-de-vivienda-por-el-programa-de-reconstruccion-por-el-sismo-de-2017-en-avenida-san-antonio-abad-39-en-la-colonia-obrera"
+        }
+      ],
+      "workKey": "21:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lima",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Ichma–Inca phase approx. 1450–1532",
+          "claim": null,
+          "institution": null,
+          "limits": "The regional phase is not an individual date in 1475, and the architecture does not measure typical households or wealth.",
+          "recordHash": "60834d86774386924bae6fdf86d09638b74bd8f132e195efa9ebdfed694f94c8",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Inca reoccupation of Mateo Salado",
+          "url": "https://consultasenlinea.mincetur.gob.pe/fichaInventario/index.aspx?cod_Ficha=4811"
+        }
+      ],
+      "workKey": "22:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lima",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Between 1835 and 1849",
+          "claim": "Pancho Fierro’s watercolor depicts a woman selling milk in Lima, showing how a local artist pictured everyday work.",
+          "institution": "Biblioteca Nacional del Perú",
+          "limits": "The library dates the work before 1850. One depiction does not establish typical earnings or the prevalence of the occupation.",
+          "recordHash": "f04d70d08166a46c4fe4709aa01f677ff145f556eb4be38ea2d83d03b9d06c5c",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Lechera: selling milk in Lima",
+          "url": "https://repositoriodigital.bnp.gob.pe/bnp/recursos/2/html/nayra-y-bari-un-viaje-a-la-memoria-/"
+        }
+      ],
+      "workKey": "22:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lima",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1872–1875 (catalog range)",
+          "claim": "A period photograph documents an ecclesiastical garden in Lima.",
+          "institution": "Cooper Hewitt, Smithsonian Design Museum",
+          "limits": "The exposure date is a range. A palace garden is not evidence of ordinary housing or public access.",
+          "recordHash": "4865e046db9439c5a0ee644eedfc7fdd6cf0525882313b51aa25a28d749bd7fd",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A stereograph from Lima",
+          "url": "https://www.si.edu/es/object/stereograph-garden-bishops-palace-lima-peru%3Achndm_1931-81-443"
+        }
+      ],
+      "workKey": "22:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lima",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "9 February 1925 (newspaper photo caption)",
+          "claim": "Peru’s Geophysical Institute reproduces a newspaper photograph captioned as floodwater on Calle Totorita in Lima’s Rímac district.",
+          "institution": "El Comercio / Instituto Geofísico del Perú, report p. 82",
+          "limits": "One block and event, not the total damage, household costs, or displacement across Lima.",
+          "recordHash": "edfe5a3d2126ce90a8d1c71d2295bea246b470f197f8f3a12b8c4350ef94638b",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Floodwater on Calle Totorita",
+          "url": "https://sigrid.cenepred.gob.pe/sigridv3/storage/biblioteca/14490_analisis-y-evaluacion-historica-del-fenomeno-el-nino-en-lima-metropolitana-un-aporte-a-la-gestion-del-riesgo-de-desastres-informe-tecnico-n0027-2022ig.pdf#page=83"
+        }
+      ],
+      "workKey": "22:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lima",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1950",
+          "claim": null,
+          "institution": null,
+          "limits": "The sponsor’s map does not establish service access or household income.",
+          "recordHash": "9537235dd86689e1ef4ddf0111a98855b464b06d0c7693deb9b47e60c69a6421",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Lima and its surroundings",
+          "url": "https://collections.lib.uwm.edu/digital/collection/agdm/id/20604"
+        }
+      ],
+      "workKey": "22:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lima",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "13 Oct 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "One building view does not establish rents, residents or citywide housing.",
+          "recordHash": "3a2ef9812e159adbbde638fa4134bb053ad574024907c336109868ecd6a8b682",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "Casona El Buque in Barrios Altos",
+          "url": "https://andina.pe/agencia/galeria-postales-lima-5386.aspx"
+        }
+      ],
+      "workKey": "22:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lima",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "26 Jul 2000",
+          "claim": null,
+          "institution": null,
+          "limits": "One photograph does not establish views of all residents or the outcome of the demonstration.",
+          "recordHash": "3f0b0dc30a032a75bd1a8c70ba0860a645279fea5055d7f17d96ecabc644dd74",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "A photograph of the Four Quarters March",
+          "url": "https://elcomercio.pe/blog/huellasdigitales/2013/07/cuatro-suyos/"
+        }
+      ],
+      "workKey": "22:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lima",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "14 Jul 2025",
+          "claim": "The city publicly exhibited train cars in Parque La Muralla.",
+          "institution": "Municipal Government of Lima",
+          "limits": "An exhibition is not the start of passenger service or evidence of savings.",
+          "recordHash": "8a9eb3f0bcc997cb6e3cd1c17487952933e745b79807c9f4ab599d39c4273939",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "Rolling stock goes on public display",
+          "url": "https://www.gob.pe/institucion/munilima/noticias/1208832-el-tren-lima-fue-presentado-oficialmente-en-el-parque-la-muralla"
+        }
+      ],
+      "workKey": "22:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "São Paulo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "c. 1290 in MAE-USP synthesis; no period-matched record verified",
+          "claim": null,
+          "institution": null,
+          "limits": "This is too early to fill the 1475 checkpoint by itself; do not count or infer exact community identity.",
+          "recordHash": "687bbf30e2d037000a078df46e6b167b85d24278f28fae6115f0429cc29f9205",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Before São Paulo: an earlier Jaraguá occupation",
+          "url": "https://revistas.usp.br/revmae/pt_BR/article/view/137279"
+        }
+      ],
+      "workKey": "23:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "São Paulo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1554 letter, reproduced in 1933 edition",
+          "claim": null,
+          "institution": null,
+          "limits": "One missionary’s account four years after the checkpoint, not a neutral description of Indigenous life, the start of local settlement, or household wealth.",
+          "recordHash": "3bfe76881731ca697eb56c5f908f677c0e8224a4168f47339ba946fede4874db",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "One house, many uses in Piratininga",
+          "url": "https://objdigital.bn.br/objdigital2/acervo_digital/div_obrasraras/or84081/or84081.pdf#page=43"
+        }
+      ],
+      "workKey": "23:1550",
+      "year": 1550
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "São Paulo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1846",
+          "claim": "C. A. Bresser’s manuscript map marks public places and traces routes of Emperor Pedro II’s visit.",
+          "institution": "Biblioteca Nacional do Brasil, cart225740",
+          "limits": "Made four years before the checkpoint for an official purpose. Mapped institutions do not show who could use them or how people lived.",
+          "recordHash": "9e8e611b9a758cd72a496c0bdf43d87e84d974f21321cd23ceaa02e1d5c70cb2",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "The city’s streets and public institutions on a plan",
+          "url": "https://acervo.bn.gov.br/sophia_web/acervo/detalhe/964702?i=1"
+        }
+      ],
+      "workKey": "23:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "São Paulo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "July 1877",
+          "claim": "Fernando de Albuquerque and Jules Martin mark neighborhoods, public buildings, and railway links including Santos and Jundiaí.",
+          "institution": "Biblioteca Nacional do Brasil, cart168239",
+          "limits": "Made two years after the checkpoint. It does not show service frequency, fares, or which households benefited.",
+          "recordHash": "81f48a1016d2e2bc26cf159db0ab3508b7378008e18eb89bf73881d07a523b4f",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A pictorial map of the provincial capital",
+          "url": "https://bdlb.bn.gov.br/acervo/handle/20.500.12156.3/16951"
+        }
+      ],
+      "workKey": "23:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "São Paulo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Circa 1925",
+          "claim": "Photographer Guilherme Gaensly recorded the Álvares Penteado commerce school in São Paulo around 1925.",
+          "institution": "Instituto Moreira Salles",
+          "limits": "One view documents a place of education, not who could enroll or whether schooling improved earnings. Catalog date approximate.",
+          "recordHash": "d0e5e165791572a61c3ea730f23e3896050b12922b248bd8fc5e92a2b8003307",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Escola de Comércio Álvares Penteado",
+          "url": "https://ims.com.br/titular-colecao/guilherme-gaensly/?catalog_1%5Bletra%5D=&catalog_1%5Bpagina%5D=2&catalog_1%5Btax%5D=&catalog_1%5Btermo%5D=&catalog_1%5Btipo%5D=&catalog_1%5Bvisualizacao%5D=cards"
+        }
+      ],
+      "workKey": "23:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "São Paulo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "9 Jul 1950",
+          "claim": null,
+          "institution": null,
+          "limits": "One press portrayal is not citywide construction totals or household ownership.",
+          "recordHash": "61b1e354837f51f4db949df90f19086d2d111088f0682816168fb07b51f7385b",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "A growing São Paulo skyline",
+          "url": "https://hemeroteca-pdf.bn.gov.br/583138/per583138_1950_01291.pdf#page=8"
+        }
+      ],
+      "workKey": "23:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "São Paulo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "16 Nov 1975",
+          "claim": null,
+          "institution": null,
+          "limits": "It is not evidence of any displacement rate, affordability or effects of transit investment.",
+          "recordHash": "4cf92b139ff5680025a031dd5d99a70674029a1de8f7b0ab8646089067645531",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "A building comes down at Praça da Sé",
+          "url": "https://artsandculture.google.com/asset/implosion-of-the-mendes-caldeira-building-first-implosion-in-latin-america-11-16-75-author-unknown/lgHLIrolj6H-Zg?hl=en"
+        }
+      ],
+      "workKey": "23:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "São Paulo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "2000 census; 2001 preliminary publication",
+          "claim": null,
+          "institution": null,
+          "limits": "Population counts do not measure wealth and the municipality is not the whole metro area.",
+          "recordHash": "0bd2c2c411991a043538b899f272fbd009c481c46b736c4c21bf6256ec4d66d0",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "The census records São Paulo as a municipality",
+          "url": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/308/cd_2000_v7.pdf#page=32"
+        }
+      ],
+      "workKey": "23:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "São Paulo",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "8 Dec 2025",
+          "claim": "The city reported delivering 224 apartments in the Luiz Gama development.",
+          "institution": "Prefeitura de São Paulo",
+          "limits": "One development does not establish a citywide distribution or a wealth rank.",
+          "recordHash": "226f27602fff57ae16a48167a1f7e8f1ee6d3c3da64466fa8c7c1b490e40c600",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "A housing development hands over keys",
+          "url": "https://prefeitura.sp.gov.br/web/prefeitura-de-sao-paulo/w/prefeitura-entrega-224-apartamentos-a-fam%C3%ADlias-de-baixa-renda-na-zona-norte"
+        }
+      ],
+      "workKey": "23:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lagos",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "c. 1472 (catalog date)",
+          "claim": null,
+          "institution": null,
+          "limits": "A mariner’s coastal place-name is not a founding date, residents, livelihoods or modern boundaries.",
+          "recordHash": "c657917342a31c3ebd60bd0917317ca402b953e19e2887ce472b54d770e07e1e",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Lagos River on a Portuguese sea chart",
+          "url": "https://bibliotecaestense.cultura.gov.it/info/img/geo/i-mo-beu-c.g.a.5.c.html"
+        }
+      ],
+      "workKey": "24:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lagos",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "26 December 1851 (museum date)",
+          "claim": "John Corbett’s graphite-and-wash drawing records shipping at anchor on the Lagos River.",
+          "institution": "Royal Museums Greenwich, PAI1415",
+          "limits": "The date field gives 1851, while the title tentatively transcribes 1852. A naval observer’s view does not establish local earnings, ownership, or trade volume.",
+          "recordHash": "7d088cd19cff03f4323f7a9345776a04c91df202761446db710cb89a635a5b82",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Ships at anchor on the Lagos River",
+          "url": "https://www.rmg.co.uk/collections/objects/rmgc-object-151355"
+        }
+      ],
+      "workKey": "24:1850",
+      "year": 1850
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lagos",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Between 1877 and 1895",
+          "claim": "A photograph in the Smithsonian’s West African collection records a dock in Lagos Harbor.",
+          "institution": "Smithsonian National Museum of African Art, Eliot Elisofon Photographic Archives",
+          "limits": "Later date range, not 1875. The view cannot establish trade volumes, crew pay, or household wealth.",
+          "recordHash": "d54e81da03767935f5e865ffba093c683a67fc9b18a70b1a4799bd2b618ed9f6",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "A dock in Lagos Harbor",
+          "url": "https://www.si.edu/object/archives/components/sova-eepa-1995-017-ref534"
+        }
+      ],
+      "workKey": "24:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lagos",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Circa 1923–25",
+          "claim": "A print in the Igbo Photographic Album records the Marina’s main street in Lagos under British colonial rule.",
+          "institution": "Smithsonian National Museum of African Art, Eliot Elisofon Photographic Archives",
+          "limits": "One street view does not measure traffic, pay, or typical household conditions. Date approximate; reproduction requires permission.",
+          "recordHash": "7f2c5c9b2d1561b43527a2ec1dca0cc6f24a18fc87b7867eae2ca9a357043ef4",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Main street of Lagos Marina",
+          "url": "https://sova.si.edu/record/eepa.1997-006/ref712"
+        }
+      ],
+      "workKey": "24:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lagos",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1950",
+          "claim": null,
+          "institution": null,
+          "limits": "It does not establish citywide supply, shop prices, or incomes. Catalog CC BY-SA 4.0; link-only draft.",
+          "recordHash": "227853944a26712fd3f9fb8f1a824742bfb9c1d399693689e481e29adf7e2842",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "Goods for sale in Lagos",
+          "url": "https://digitalcommons.acu.edu/coc_missions_photos/1536/"
+        }
+      ],
+      "workKey": "24:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lagos",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1975",
+          "claim": null,
+          "institution": null,
+          "limits": "A selected image does not establish household income or how most residents dressed.",
+          "recordHash": "56d5c20ba9c21ce1b3842080c1f34dc1aa1f99c083f0081b01149830aff4593d",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "Anthony Village through a Lagos studio",
+          "url": "https://autograph.org.uk/online-galleries/abi-morocco-photos-spirit-of-lagos-old"
+        }
+      ],
+      "workKey": "24:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lagos",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "21 Nov 2000 listing",
+          "claim": null,
+          "institution": null,
+          "limits": "A state law listing is not a city-only measure or evidence of enforcement, coverage or household costs.",
+          "recordHash": "b29e3d69658d8e5816d07ad1949351566d23700710d6a66f8633f19e9f754fe2",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "An environmental sanitation law",
+          "url": "https://www.lawrecom.lg.gov.ng/laws.php?page=9"
+        }
+      ],
+      "workKey": "24:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Lagos",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "Report dated 17 Feb 2025",
+          "claim": "The state records the commissioning of the Abule Egba bus terminal.",
+          "institution": "Lagos State Government",
+          "limits": "The report does not measure fares, ridership or journey-time savings.",
+          "recordHash": "6bea05377086f382fe2e25e2874e7245d76ee38469841a8fdfc5df2143941633",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "A bus terminal by the Red Line",
+          "url": "https://lagosstate.gov.ng/news/Projects%20And%20Construction%20/view/67b4e62b984d6e2dadbcbfc3"
+        }
+      ],
+      "workKey": "24:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Kinshasa",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "c. 13th–15th century",
+          "claim": null,
+          "institution": null,
+          "limits": "No exact date, maker, user or proof the modern city already existed.",
+          "recordHash": "d2297eb2421236948e4933a4ab996e06cf7f05bb99a3b63c1dfdf9299545ba70",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1475-candidate-ledger.json"
+          ],
+          "title": "Potsherds excavated at Kingabwa",
+          "url": "https://www.afrikamuseum.be/sites/default/files/media/about-us/annual-reports/doc/19.034_AFRICAMUSEUM_Jaarverslag2018_EN_ONLINE_03.pdf#page=24"
+        }
+      ],
+      "workKey": "25:1475",
+      "year": 1475
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Kinshasa",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1877 encounter; later publication",
+          "claim": "Stanley’s Congo account names Nshasa, Nkunda, and Ntamo as already populated settlements on the left bank of the pool.",
+          "institution": "Henry M. Stanley / Library of Congress World Digital Library",
+          "limits": "A colonial outsider’s account of a nearby encounter, not local testimony or evidence of household conditions in 1875.",
+          "recordHash": "49bab2c79dd09a1e2e5ac6cfd9c8d4d47914d3821fc8dfdb9d5f7dd80a52615e",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "Settlements along Pool Malebo",
+          "url": "https://www.loc.gov/resource/gdcwdl.wdl_07770/?st=gallery"
+        }
+      ],
+      "workKey": "25:1875",
+      "year": 1875
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Kinshasa",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "30 May 1925",
+          "claim": "The archive catalogs a patriotic and artistic evening programme for Prince Léopold’s visit at the Hôtel A.B.C. in Léopoldville.",
+          "institution": "AfricaMuseum Archives, HA.02.0068.87",
+          "limits": "An elite colonial event record, not a photograph or attendance list. It cannot represent Congolese residents’ everyday lives or beliefs.",
+          "recordHash": "d1891962e15b173783888f14fc195b74e242a9dda20165a990c476a1b0f4bf63",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1850-1875-1925-sources.json"
+          ],
+          "title": "An evening programme at the Hôtel A.B.C.",
+          "url": "https://archives.africamuseum.be/repositories/6/archival_objects/20642"
+        }
+      ],
+      "workKey": "25:1925",
+      "year": 1925
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Kinshasa",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "9 Feb 1950",
+          "claim": null,
+          "institution": null,
+          "limits": "Do not convert stated design capacity into actual output; no wages or labor conditions.",
+          "recordHash": "25be033d64780728b6cfb47cc08df3d1843ce98d4fdbc44a1f3b0921a242eac2",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1950-candidate-ledger.json"
+          ],
+          "title": "A bottle factory opens in colonial Léopoldville",
+          "url": "https://findingaids.library.northwestern.edu/repositories/4/archival_objects/66486"
+        }
+      ],
+      "workKey": "25:1950",
+      "year": 1950
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Kinshasa",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "1975 conditions in a later 1987 study",
+          "claim": null,
+          "institution": null,
+          "limits": "It is not a complete record of informal and industrial work, earnings, or household access.",
+          "recordHash": "b2c52c789b50733afe7abdc598309160c4a0ef28eeb24152b2d4de922eba7481",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-1975-candidate-ledger.json"
+          ],
+          "title": "The mapped geography of markets",
+          "url": "https://www.documentation.ird.fr/hor/fdi:23982"
+        }
+      ],
+      "workKey": "25:1975",
+      "year": 1975
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Kinshasa",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "5 May 2000 meeting; 11 May 2000 report",
+          "claim": null,
+          "institution": null,
+          "limits": "A delegation’s record is not a representative survey or evidence of policy outcomes or household circumstances.",
+          "recordHash": "8ab050e02fe1b065ab2ac962bccc5947193576c54bf030df7292333c71c486c5",
+          "reuseMarker": null,
+          "sourcePaths": [
+            "project/global-2000-and-early-sources.json"
+          ],
+          "title": "Civil society meets a U.N. delegation",
+          "url": "https://digitallibrary.un.org/record/414002/files/S_2000_416-FR.pdf#page=3"
+        }
+      ],
+      "workKey": "25:2000",
+      "year": 2000
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "Kinshasa",
+      "scope": "city",
+      "sourceEvidence": [
+        {
+          "actualDate": "30 Sep 2025 procurement-plan approval",
+          "claim": "The plan includes labor-intensive work to clean small channels, gutters and collectors.",
+          "institution": "World Bank",
+          "limits": "Procurement is not completed work, jobs delivered or proof of lower flood risk.",
+          "recordHash": "e1cdebdd1b2fa412bc56924de0c953c2a12ca83a6b361af1e6d442afb6b3ffbf",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "A procurement plan for drainage",
+          "url": "https://documents1.worldbank.org/curated/en/099103025120534831/pdf/P508410-13e96f6b-61c7-46e0-a811-b8a8e5d6167c.pdf#page=4"
+        }
+      ],
+      "workKey": "25:2025",
+      "year": 2025
+    },
+    {
+      "existingReceipts": [],
+      "nextGate": "research",
+      "place": "New York",
+      "scope": "state",
+      "sourceEvidence": [
+        {
+          "actualDate": "2 Oct 2025",
+          "claim": "The city published a strategy to address housing discrimination, segregation and access.",
+          "institution": "NYC Housing Preservation & Development",
+          "limits": "It does not show whether a family could afford rent or whether the plan succeeded.",
+          "recordHash": "ac9a243fe7e688a11f185a66a50a1be9b9c982c62efca8c2bec3b171b04f2ad7",
+          "reuseMarker": "link-only",
+          "sourcePaths": [
+            "project/global-starter-source-ledger.json"
+          ],
+          "title": "A city publishes a fair-housing plan",
+          "url": "https://www.nyc.gov/site/hpd/news/066-25/city-new-york-releases-final-where-we-live-nyc-2025-fair-housing-plan"
+        }
+      ],
+      "workKey": "30:2025",
+      "year": 2025
+    }
+  ],
+  "localWorktreeDrafts": [
+    "project/handoffs/G25-06-1750-C.md",
+    "project/handoffs/G25-07-1750-C.md",
+    "project/handoffs/G25-09-1750-C.md"
+  ],
+  "mappedKeys": 185,
+  "note": "Existing candidate citations only; nextGate is a queue hint, not source verification, rights clearance, or Q approval.",
+  "schemaVersion": 1
+}

@@ -1,0 +1,111 @@
+{
+  "$schema": "./washington-import.schema.json",
+  "schemaVersion": 1,
+  "templateOnly": true,
+  "generatedFromCommit": "2790416ae1b2e2eedc373433231bd4df7d3d6b1b",
+  "queueSources": {
+    "candidateReview": "scripts/checkpoint_dashboard.py -> gapQueues.candidateReview",
+    "sourceResearch": "scripts/checkpoint_dashboard.py -> gapQueues.sourceResearch",
+    "sourceAndImagery": "project/ATLAS_MATRIX.md",
+    "candidateEvidence": "project/global-*-candidate-ledger.json and project/global-*-sources.json",
+    "deduplication": "scripts/source-batch.py and scripts/production_report.py"
+  },
+  "priorityTargets": {
+    "candidateReviewCount": 185,
+    "heldKeysExcluded": [
+      "25:1850"
+    ],
+    "city1825": [
+      "06:1825",
+      "07:1825",
+      "08:1825",
+      "09:1825",
+      "10:1825",
+      "11:1825",
+      "12:1825",
+      "13:1825",
+      "14:1825",
+      "15:1825",
+      "16:1825",
+      "17:1825",
+      "18:1825",
+      "19:1825",
+      "20:1825",
+      "21:1825",
+      "22:1825",
+      "23:1825",
+      "24:1825",
+      "25:1825"
+    ],
+    "city1750": [
+      {
+        "workKey": "06:1750",
+        "nextGate": "creative",
+        "existingReceipt": "project/handoffs/G25-06-1750-R.md",
+        "currentDraft": "project/handoffs/G25-06-1750-C.md"
+      },
+      {
+        "workKey": "07:1750",
+        "nextGate": "creative",
+        "existingReceipt": "project/handoffs/G25-07-1750-R.md",
+        "currentDraft": "project/handoffs/G25-07-1750-C.md"
+      },
+      {
+        "workKey": "08:1750",
+        "nextGate": "research",
+        "existingCandidate": "project/global-1750-candidate-ledger.json"
+      },
+      {
+        "workKey": "09:1750",
+        "nextGate": "creative",
+        "existingReceipt": "project/handoffs/G25-09-1750-R.md",
+        "currentDraft": "project/handoffs/G25-09-1750-C.md"
+      }
+    ],
+    "michigan": {
+      "registryId": "44",
+      "stateFips": "26",
+      "sourceListedYears": [
+        1900,
+        1925,
+        1950,
+        1975,
+        2000,
+        2025
+      ],
+      "sourceMissingYears": [
+        1475,
+        1500,
+        1525,
+        1550,
+        1575,
+        1600,
+        1625,
+        1650,
+        1675,
+        1700,
+        1725,
+        1750,
+        1775,
+        1800,
+        1825,
+        1850,
+        1875
+      ],
+      "existingOpportunityProgramIds": [
+        "mi-grcc-community-college-guarantee",
+        "mi-reconnect",
+        "mi-west-works-ascend",
+        "mi-training-connect",
+        "mi-registered-apprenticeship",
+        "mi-newcomer-resource-hub",
+        "mi-bridges"
+      ]
+    }
+  },
+  "records": {
+    "historicalCandidates": [],
+    "stateMetrics": [],
+    "opportunityPrograms": []
+  }
+}
