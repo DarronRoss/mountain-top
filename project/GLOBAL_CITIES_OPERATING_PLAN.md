@@ -4,6 +4,8 @@
 
 Run `python3 scripts/checkpoint_dashboard.py --contract-test-status pass --contract-test-reference "local test commands" --browser-test-status pass --browser-test-reference "run URL and SHA" --json-output /tmp/mountain-top-checkpoints.json --markdown-output /tmp/mountain-top-checkpoints.md` to regenerate the private local dashboard. It covers every 25 × 23 city and 50 × 23 state position. Use test statuses only with their evidence references. Do not publish the generated dashboard or infer source, rights, historical acceptance, checkpoint testing, or state deployment from inventory markers.
 
+Run `python3 scripts/private_dashboard.py --output /tmp/mountain-top-private-dashboard.html` for the offline visual dashboard: city-by-city stage percentages, city/state timeline heatmaps, candidate/source queues, Q approval indicators, and explicit untracked rights/testing/deployment measures. The output contains owner-private deployment keys; keep it local and do not commit, upload, publish, or serve it.
+
 **December 20, 2026 · Washington** — Apply the [current profile runbook](PROFILE_RUNBOOK.md) first for scope, chronology, controls and handoffs. Keep earlier specialist requirements and release gates. Older counts and coordinator names are historical.
 
 **Sponsor update · Dec. 19, 11:22 a.m. ET.** Continue city coverage and open the U.S. Opportunity Lab and state-evidence build in parallel in the same Mountaintop app. This does not waive independent historical, evidence, QA, privacy, or release gates. Treat v16 as a baseline; derive current numbers from the deployment ledger.

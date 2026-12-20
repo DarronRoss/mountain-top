@@ -20,9 +20,25 @@ The candidate index joins each canonical work key to source paths, record hashes
 
 For an evidence-mapped queue, join each `gapQueues.candidateReview` key to candidate-index rows whose `workKeys` contains that exact key; preserve `recordHash`, `sourcePaths`, date, title, URL, claim and limits. Do not join by city label alone.
 
+## Validate and stage Washington packages
+
+```sh
+python3 scripts/ingest_washington.py --packages-dir /path/to/washington-packages --report-output /tmp/washington-ingestion-report.json --normalized-output /tmp/washington-normalized.json
+```
+
+The importer validates against `washington-import.schema.json` with the Python standard library (no package install), reconciles exact city IDs/years and state FIPS/names against the checked-in rosters, checks source links against the existing candidate index and program catalog, and emits package hashes, record hashes, citations, rights status, duplicate matches, and explicit null-value reasons. `duplicateOf` references use `sha256:<existing record hash>`, `program-id:<id>`, or `package:<filename>#records.<collection>[<index>]`. Same-URL reuse across different checkpoints is flagged for human date/scope review; exact key/source duplicates are excluded from normalized output.
+
+`ready-for-independent-review` means schema and roster checks passed, not research acceptance or rights clearance. `blocked` emits no normalized records. The importer never updates candidate ledgers, program data, deployment records, or the app. A reviewer must resolve warnings and approve records before a separate integration task.
+
+Run `python3 -m unittest discover -s scripts -p 'test_*.py'` for the offline ingestion, deduplication, and dashboard contract tests.
+
+## Private visual dashboard
+
+Run `python3 scripts/private_dashboard.py --output /tmp/mountain-top-private-dashboard.html`. The offline HTML covers 25 cities × 23 checkpoints and 50 states × 23 checkpoints, shows independent route-level percentages and timeline heatmaps, and separates candidate/source queues, Q receipts, implementation, tests, imagery, rights, and private deployment. Keep the output on a trusted local device; it includes owner-private deployment status.
+
 ## Evidence requirements
 
-- Historical records need the exact `CC:YYYY` key, historical geography, source title/institution, item URL and locator, actual record date, checked date, claim, limits, and topic. A nearby-period artifact must not be presented as an exact-year observation.
+- Historical records need the exact `PP:YYYY` key, where `PP` is the canonical two-digit city or state registry ID (not state FIPS), historical geography, source title/institution, item URL and locator, actual record date, checked date, claim, limits, and topic. A nearby-period artifact must not be presented as an exact-year observation.
 - Rights are item-specific. Default to `unverified` and `link-only`; record the exact rights/advisory URL, credit, license and asset URL only when checked. Never infer reuse permission from public access.
 - State metrics need FIPS, geography/boundary vintage, population and denominator, metric/unit, observation period, source table or item locator, method, uncertainty and limitations. Preserve nulls and their reasons. Do not infer a state P10 from a national aggregate.
 - Opportunity-program records need the official operator, current check date, service geography, eligibility caveats and source URLs. A directory listing is not a confirmed opening, award or eligibility decision. Use no personal data.

@@ -16,37 +16,6 @@
     "schemaVersion": {
       "const": 1
     },
-    "allOf": [
-      {
-        "if": {
-          "properties": {
-            "templateOnly": {
-              "const": true
-            }
-          },
-          "required": [
-            "templateOnly"
-          ]
-        },
-        "then": {
-          "properties": {
-            "records": {
-              "properties": {
-                "historicalCandidates": {
-                  "maxItems": 0
-                },
-                "stateMetrics": {
-                  "maxItems": 0
-                },
-                "opportunityPrograms": {
-                  "maxItems": 0
-                }
-              }
-            }
-          }
-        }
-      }
-    ],
     "templateOnly": {
       "type": "boolean"
     },
@@ -90,6 +59,37 @@
       }
     }
   },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "templateOnly": {
+            "const": true
+          }
+        },
+        "required": [
+          "templateOnly"
+        ]
+      },
+      "then": {
+        "properties": {
+          "records": {
+            "properties": {
+              "historicalCandidates": {
+                "maxItems": 0
+              },
+              "stateMetrics": {
+                "maxItems": 0
+              },
+              "opportunityPrograms": {
+                "maxItems": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
   "$defs": {
     "source": {
       "type": "object",
