@@ -17,7 +17,7 @@ Mountaintop is an evidence-first history carousel for students and families. It 
 
 - From the QA branch root, run `node scripts/check-global-preview.mjs` for all unfilled city/year keys and the deployment-derived counts. For a five-city research shard, run `node scripts/check-global-preview.mjs --shard 06-10`; the other expansion shards are `11-15`, `16-20`, and `21-25`. Assign distinct keys to workers in small batches. A single Progress owner serializes integration and updates the deployed coverage ledger only after checking exact-version proof.
 - Before writing, check for the existing `project/handoffs/G25-{cityId}-{year}-{R|C|Q|I}.md` and candidate ledgers listed in `project/GLOBAL_CITIES_OPERATING_PLAN.md`. Reuse good source work; do not claim a held lead, draft or role receipt is already a deployed exhibit. Temporary parallel research does not authorize extra spend, changes to existing schedules, or auto-deployment.
-- Run `node --test scripts/check-global-preview.test.mjs`, `node scripts/check-global-cities.mjs`, and the Wave 1 check as relevant. At 575 viewable, verify every route and shared date independently before opening state production; the queue never authorizes release or substitutes for source/rights review.
+- Run `node --test scripts/check-global-preview.test.mjs`, `node scripts/check-global-cities.mjs`, and the Wave 1 check as relevant. Before declaring the city route complete at 575/575, verify every route and shared date independently. State data and the Opportunity Lab may proceed in parallel under their separate evidence/release gates; the queue never authorizes release or substitutes for source/rights review.
 
 ## First-wave contract
 

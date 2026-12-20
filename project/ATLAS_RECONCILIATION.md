@@ -5,8 +5,8 @@ A student should be able to choose a place, keep a second place fixed, and ask w
 ## Boundaries between deliverables
 
 - The [original operating brief](PROFILE_RUNBOOK.md) controls the question and the standards. The [master handoff](../WASHINGTON_MASTER_HANDOFF.md) identifies recovered materials and unresolved archival gaps.
-- The private file uses the shared QA carousel plus owner v23 materials at source 3e628212b74c032b49d3b2d89bec95d7998f5954. [All 1,725 keys](ATLAS_MATRIX.md) are tracked separately from the [deployment ledger](global-preview-coverage.json). No owner imagery or private file is committed to this branch.
-- The combined file is a private research view. Its 711 linked positions include nearby years, historical estimates, suppression notices and study references. They cannot be credited as new reviewed chapters or deployed content. The deployed city count remains 295.
+- The source matrix includes the earlier v23 owner-material snapshot at source 3e628212b74c032b49d3b2d89bec95d7998f5954. [All 1,725 keys](ATLAS_MATRIX.md) are tracked separately from the [deployment ledger](global-preview-coverage.json). No owner imagery or private preview files are committed to this branch.
+- The combined matrix is a research inventory. Its 711 listed source positions include nearby years, historical estimates, suppression notices and study references. They cannot be credited as new reviewed chapters or deployed content. The v25 owner-private deployment ledger records 319/575 city checkpoints viewable and 256 not viewable.
 - All three household lenses are selectable. The 69 London scenario labels come from data/london-chapters.js. Its 1,173 household cells (69 × 17) are null. The area data and wealth bounds do not populate these. The chief editorial gap is still household budgets, choices, constraints and outcomes.
 
 ## What was joined

@@ -4,9 +4,9 @@ December 19, 2026 · QA only · Sponsor update: continue all 575 city checkpoint
 
 ## Exact backlog and routing
 
-At hosted private v23, the exact [deployment ledger](global-preview-coverage.json) has 295 unique city checkpoints viewable and 280 missing; those are drafts, not historical approvals. The [combined file](ATLAS_RECONCILIATION.md) lists 326 city and 385 state source positions with 119 packaged image positions, not hosted progress. Profiles, comparable numeric metrics, rights-cleared visuals, and accepted claims have their own denominators. Before claiming a packet rerun `node scripts/check-global-preview.mjs --shard <range>`, subtract latest deployed keys, then check [candidate ledgers and role receipts](GLOBAL_CITIES_OPERATING_PLAN.md). Treat counts below as a reproducible v23 snapshot, not a fixed queue after deployment.
+At hosted private v25, the exact [deployment ledger](global-preview-coverage.json) has 319 of 575 city checkpoints viewable and 256 not viewable; these are drafts, not historical approvals. The [combined file](ATLAS_RECONCILIATION.md) lists 326 city and 385 state source positions and 119 packaged city images, not hosted progress. State checkpoints have no deployment ledger. Historical validation, implementation receipts, testing, profiles, comparable metrics and rights-cleared visuals have separate denominators. Before claiming a packet, run the [checkpoint dashboard](GLOBAL_CITIES_OPERATING_PLAN.md), rerun `node scripts/check-global-preview.mjs --shard <range>`, and check [candidate ledgers and role receipts](GLOBAL_CITIES_OPERATING_PLAN.md). Packet scopes below are planning shards, not the current unassigned queue.
 
-| Packet | Owner lane | Boundaries and first deliverable | v23 scope |
+| Packet | Owner lane | Boundaries and first deliverable | Original planning scope |
 | --- | --- | --- | ---: |
 | 01 | City research A | IDs 06–10, 1500–1575; jurisdiction and archive leads | 20 keys |
 | 02 | City research A | IDs 06–10, 1600–1675; period locality and historic boundaries | 20 keys |
@@ -34,7 +34,7 @@ At hosted private v23, the exact [deployment ledger](global-preview-coverage.jso
 | 24 | Progress / Engineering (single integrator) | Same-app private map and textual selector, paired state/metro panels, explainable filters, source flyout, keyboard/reduced-motion/TV QA | 1 accessible private vertical slice |
 | 25 | Independent Review | Test claim/source/rights, correct city/date IDs, data isolation and exact UI revision; reconcile stage counts | Per-batch review; one reference receipt |
 
-Packets 01–17 cover every missing hosted key once: 277 era keys plus 3 hard cases. Claim no more than five keys at a time inside a packet. The 20 existing [1825 candidates](global-1825-candidate-ledger.json) are inside packets 04/08/12/16, not 20 extra keys. At 1750 check `G25-06-1750-R`, `G25-07-1750-R`, and `G25-09-1750-R` before any duplicate research. Reserve keys before discovery; keep a held key held unless new evidence meets the gate.
+Packets 01–17 are historical routing shards; their original counts do not equal current missing keys. Claim no more than five currently unassigned keys at a time. The 20 existing [1825 candidates](global-1825-candidate-ledger.json) are inside packets 04/08/12/16, not 20 extra keys. At 1750 check `G25-06-1750-R`, `G25-07-1750-R`, and `G25-09-1750-R` before any duplicate research. Reserve keys before discovery; keep a held key held unless new evidence meets the gate.
 
 ## Capacity and execution
 

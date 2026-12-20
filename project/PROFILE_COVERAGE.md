@@ -1,10 +1,10 @@
 # Place and year evidence inventory · 19 December 2026
 
-**December 19 · Combined review file** — See the [source reconciliation](ATLAS_RECONCILIATION.md) and [all-place matrix](ATLAS_MATRIX.md). Use 326 city and 385 state positions for private file source availability only. Retain the separate hosted v23 count and historical approval gates.
+**December 20 · Combined review file** — The source matrix lists 326/575 city and 385/1,150 state positions; it is not deployed or independently accepted coverage. The separate v25 city deployment ledger records 319/575 viewable private drafts. Retain independent historical, image-rights and human release gates.
 
 Each symbol covers one 25-year stop, ordered from 1475 to 2025. The machine-readable [roster](../data/wealth-validation-queue.json) supplies every key. The [deployment ledger](global-preview-coverage.json) records city additions.
 
-City cells show private v23 source and image coverage. **I** = linked draft with image, **D** = linked draft without lead image, **·** = no draft. Counts concern the first displayed item and packaged image references. No independent image or historical approval inferred.
+City cells show combined-file source and image inventory. **I** = source listed with a packaged image, **D** = source listed without packaged imagery, **·** = no source listed. These counts are not deployment status. No independent image-rights or historical approval is inferred.
 
 State cells show QA data only. **C** = census data for that stop, **R** = dated related evidence including suppressed estimates, **·** = no entry in these series. All 50 areas still need historical visual research. State identifiers crosswalk to original S numbers by subtracting 25.
 

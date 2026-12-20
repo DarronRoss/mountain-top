@@ -2,7 +2,7 @@
 
 Each column is one stop. I means packaged image and source, S indicates a listed source, and · marks an open position. Nearby observations and withheld estimates are context. Symbols say nothing about historical acceptance or a complete family record. The matrix is calculated for the combined file, separate from the [hosted version](PROFILE_COVERAGE.md).
 
-326 city and 385 state positions list sources. 119 have packaged images. 249 city and 765 state positions have no listed source. 456 city and 1,150 state positions lack packaged imagery.
+The combined source inventory lists 326 city and 385 state positions. 119 city positions have packaged images. 249 city and 765 state positions have no listed source. 456 city and all 1,150 state positions lack packaged imagery. Separately, the v25 owner-private deployment ledger records 319/575 city drafts viewable; this matrix is not a deployment or acceptance ledger.
 
 |ID|Route or area|Sources at stops|Images at stops|1475|1500|1525|1550|1575|1600|1625|1650|1675|1700|1725|1750|1775|1800|1825|1850|1875|1900|1925|1950|1975|2000|2025|
 |---|---|---:|---:|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|

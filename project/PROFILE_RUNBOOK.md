@@ -1,6 +1,6 @@
 # Mountaintop | Family opportunity and the historical atlas
 
-**December 19 · Combined review file** — See the [source reconciliation](ATLAS_RECONCILIATION.md) and [all-place matrix](ATLAS_MATRIX.md). Use 326 city and 385 state positions for private file source availability only. Retain the separate hosted v23 count and historical approval gates.
+**December 20 · Reconciled snapshot** — The v25 city deployment ledger records 319/575 viewable drafts. The combined source inventory separately lists 326 city and 385 state positions and 119 packaged city images. See the [checkpoint dashboard](CONSOLIDATED_PROGRESS_2026-12-20.md), [source reconciliation](ATLAS_RECONCILIATION.md), and [all-place matrix](ATLAS_MATRIX.md). None is a historical acceptance or release count.
 Operating revision · December 19, 2026 · Washington · QA only
 
 ## What a visitor should learn
